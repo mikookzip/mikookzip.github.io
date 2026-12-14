@@ -1,5 +1,5 @@
 [Slickdeals] 글 25개
-[Slickdeals] 아마존 딜 14개 (https://slickdeals.net/newsearch.php?mode=frontpage&searchar)
+[Slickdeals] 아마존 딜 16개 (https://slickdeals.net/newsearch.php?mode=frontpage&searchar)
 [Slickdeals] 글 25개
 [Slickdeals] 아마존 딜 22개 (https://slickdeals.net/newsearch.php?q=amazon&searcharea=dea)
 [DealNews] 글 50개
@@ -9,7 +9,7 @@
 [Reddit] 피드 실패: HTTP Error 404: Not Found
 [Reddit] 피드 실패: HTTP Error 429: Too Many Requests
 [Slickdeals] 글 25개
-[Slickdeals] 아마존 딜 9개 (https://slickdeals.net/newsearch.php?mode=popdeals&searchare)
+[Slickdeals] 아마존 딜 8개 (https://slickdeals.net/newsearch.php?mode=popdeals&searchare)
 [Slickdeals] 글 25개
 [Slickdeals] 아마존 딜 12개 (https://slickdeals.net/newsearch.php?q=promo%20code&searchar)
 [Slickdeals] 글 25개
@@ -53,11 +53,11 @@
 [Slickdeals] 글 25개
 [Slickdeals] 아마존 딜 12개 (https://slickdeals.net/newsearch.php?q=50%25%20off%20code&se)
 [Slickdeals] 글 25개
-[Slickdeals] 아마존 딜 0개 (https://slickdeals.net/newsearch.php?q=amazon&searcharea=dea)
+[Slickdeals] 아마존 딜 1개 (https://slickdeals.net/newsearch.php?q=amazon&searcharea=dea)
 [Slickdeals] 글 25개
-[Slickdeals] 아마존 딜 20개 (https://slickdeals.net/newsearch.php?q=amazon&searcharea=dea)
+[Slickdeals] 아마존 딜 19개 (https://slickdeals.net/newsearch.php?q=amazon&searcharea=dea)
 [Slickdeals] 글 25개
-[Slickdeals] 아마존 딜 22개 (https://slickdeals.net/newsearch.php?q=amazon&searcharea=dea)
+[Slickdeals] 아마존 딜 21개 (https://slickdeals.net/newsearch.php?q=amazon&searcharea=dea)
 [Slickdeals] 글 25개
 [Slickdeals] 아마존 딜 22개 (https://slickdeals.net/newsearch.php?q=skincare%20amazon&sea)
 [Slickdeals] 글 25개
@@ -374,23 +374,20 @@
 [Slickdeals] 글 25개
 [Slickdeals] 아마존 딜 6개 (https://slickdeals.net/newsearch.php?q=d%27alba%20white%20tr)
 나눠서 확인한 상품 페이지: 0개
-차트 빈 페이지 gp/new-releases/home-garden (3781자)
-차트 빈 페이지 gp/new-releases/home-garden (3781자)
-차트 빈 페이지 gp/new-releases/home-garden (3781자)
-차트 gp/new-releases/home-garden: 0개
-차트 빈 페이지 gp/bestsellers/kitchen (3781자)
-차트 빈 페이지 gp/bestsellers/kitchen (3781자)
-차트 빈 페이지 gp/bestsellers/kitchen (3781자)
-차트 gp/bestsellers/kitchen: 0개
-차트 빈 페이지 gp/movers-and-shakers/kitchen (332917자)
-차트 빈 페이지 gp/movers-and-shakers/kitchen (332936자)
+차트 gp/new-releases/home-garden: 50개
+차트 gp/bestsellers/kitchen: 50개
 차트 빈 페이지 gp/movers-and-shakers/kitchen (3781자)
+차트 빈 페이지 gp/movers-and-shakers/kitchen (3781자)
+차트 빈 페이지 gp/movers-and-shakers/kitchen (333098자)
 차트 gp/movers-and-shakers/kitchen: 0개
 차트 빈 페이지 gp/bestsellers/home-garden/1063252 (3781자)
 차트 빈 페이지 gp/bestsellers/home-garden/1063252 (3781자)
 차트 빈 페이지 gp/bestsellers/home-garden/1063252 (3781자)
 차트 gp/bestsellers/home-garden/1063252: 0개
-차트 gp/bestsellers/appliances: 50개
+차트 빈 페이지 gp/bestsellers/appliances (3781자)
+차트 빈 페이지 gp/bestsellers/appliances (3781자)
+차트 빈 페이지 gp/bestsellers/appliances (3781자)
+차트 gp/bestsellers/appliances: 0개
 차트 빈 페이지 gp/bestsellers/beauty?pg=2 (3781자)
 차트 빈 페이지 gp/bestsellers/beauty?pg=2 (3781자)
 차트 빈 페이지 gp/bestsellers/beauty?pg=2 (3781자)
@@ -404,7 +401,7 @@
 짧은 링크 https://link.amazon/B09GWypiL → https://www.amazon.com/dp/B09Q6YX6CW/ref=cm_sw_r_as_gl_api_gl_i_dl_W4JHRVDX6KZAEKCXJGWD?linkCode=ml1&tag=mikookzip-20&li
 짧은 링크 https://link.amazon/B02llTjs1 → https://www.amazon.com/dp/B0D14X267B/ref=cm_sw_r_as_gl_api_gl_i_PA01TYT600PQPSZDA1DQ?linkCode=ml1&tag=mikookzip-20&linkI
 [지켜보는 상품] 7개 중 지금 할인 중 7개
-아마존 확인: 14개 (9초), 남은 것 2486개
+아마존 확인: 13개 (13초), 남은 것 2487개
 번역 실패 (gemini-flash-latest): HTTP Error 402: Payment Required
 번역 실패 (gemini-flash-lite-latest): HTTP Error 402: Payment Required
 번역 실패 (gemini-flash-latest): HTTP Error 402: Payment Required
@@ -430,12 +427,12 @@
 번역 실패 (gemini-flash-latest): HTTP Error 402: Payment Required
 번역 실패 (gemini-flash-lite-latest): HTTP Error 402: Payment Required
 번역/분류: 0개
-사이트에 보이는 딜: 76
-빠진 이유: {"지금은 할인 아님": 24, "카테고리 제외": 677, "AI 판정 대기": 426, "딜 글에 정가/할인가 없음": 229, "정가 부풀리기 의심": 58, "할인 없음": 300, "별점 4.0 미만 또는 리뷰 50개 미만": 234, "정기배송 할인이라 제외": 7, "할인 작음": 45, "구린 상품 (AI 판정)": 26, "트렌디하지 않은 패션": 7, "핫하지 않은 전자기기": 1, "코드 할인 금액 모름": 3, "인기 생활템 아님": 3, "중복": 1}
+사이트에 보이는 딜: 75
+빠진 이유: {"지금은 할인 아님": 24, "딜 글에 정가/할인가 없음": 231, "별점 4.0 미만 또는 리뷰 50개 미만": 235, "카테고리 제외": 677, "AI 판정 대기": 420, "정가 부풀리기 의심": 59, "할인 없음": 298, "정기배송 할인이라 제외": 7, "할인 작음": 44, "구린 상품 (AI 판정)": 26, "트렌디하지 않은 패션": 7, "핫하지 않은 전자기기": 1, "코드 할인 금액 모름": 3, "인기 생활템 아님": 3, "중복": 1}
 
-링크추적 590794자, 아마존 35개 ['amazon.com', 'amazon.com']: https://slickdeals.net/f/20518491-las-palmas-red-or-green-ch
-링크추적 568410자, 아마존 18개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20503494-18-inch-greenpan-ceramic-n
-링크추적 658806자, 아마존 18개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20511555-grace-karin-women-s-trench
+링크추적 573572자, 아마존 18개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20528256-melissa-doug-on-the-go-col
+링크추적 578917자, 아마존 27개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20528271-metaphor-refantazio-launch
+링크추적 660733자, 아마존 18개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20511555-grace-karin-women-s-trench
 
 아마존 언급했지만 상품번호 못 찾은 글:
 Slickdeals: Pearl eRoadshow Electronic Drum Set $200 + Free S&H w/ Prime | https://slickdeals.net/f/20524920-pearl-eroadshow-ers1000-5-piece-mesh-electronic-drum-set-w-throne-headphones-199-99-fr
