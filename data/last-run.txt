@@ -5,7 +5,7 @@
 [DealNews] 글 49개
 [DealNews] 아마존 딜 0개 (https://www.dealnews.com/?rss=1)
 [camelcamelcamel] 글 20개
-[camelcamelcamel] 아마존 딜 6개 (https://camelcamelcamel.com/top_drops/feed)
+[camelcamelcamel] 아마존 딜 7개 (https://camelcamelcamel.com/top_drops/feed)
 [Reddit] 피드 실패: HTTP Error 404: Not Found
 [Reddit] 피드 실패: HTTP Error 429: Too Many Requests
 [Slickdeals] 글 25개
@@ -77,7 +77,7 @@
 [Slickdeals] 글 25개
 [Slickdeals] 아마존 딜 20개 (https://slickdeals.net/newsearch.php?q=snack%20amazon&search)
 [Slickdeals] 글 25개
-[Slickdeals] 아마존 딜 17개 (https://slickdeals.net/newsearch.php?q=grocery%20amazon&sear)
+[Slickdeals] 아마존 딜 16개 (https://slickdeals.net/newsearch.php?q=grocery%20amazon&sear)
 [Slickdeals] 글 25개
 [Slickdeals] 아마존 딜 19개 (https://slickdeals.net/newsearch.php?q=coffee%20amazon&searc)
 [Slickdeals] 글 25개
@@ -305,14 +305,14 @@
 [MojoSavings] 아마존 딜 39개 (https://www.mojosavings.com/feed)
 [BensBargains] 글 20개
 [BensBargains] 아마존 딜 0개 (https://www.bensbargains.com/rss/)
-[DealNews] 글 36개
+[DealNews] 글 37개
 [DealNews] 아마존 딜 0개 (https://www.dealnews.com/c142/Health-Beauty/?rss=1)
-[DealNews] 글 46개
+[DealNews] 글 45개
 [DealNews] 아마존 딜 0개 (https://www.dealnews.com/c202/Clothing-Accessories/?rss=1)
 [DealNews] 글 47개
 [DealNews] 아마존 딜 0개 (https://www.dealnews.com/c196/Home-Garden/?rss=1)
-[DealNews] 글 46개
-[DealNews] 아마존 딜 0개 (https://www.dealnews.com/s313/Amazon/?rss=1)
+[DealNews] 글 47개
+[DealNews] 아마존 딜 1개 (https://www.dealnews.com/s313/Amazon/?rss=1)
 [Slickdeals] 글 25개
 [Slickdeals] 아마존 딜 7개 (https://slickdeals.net/newsearch.php?q=bose%20quietcomfort&s)
 [Slickdeals] 글 25개
@@ -374,22 +374,15 @@
 [Slickdeals] 글 25개
 [Slickdeals] 아마존 딜 12개 (https://slickdeals.net/newsearch.php?q=fairlife&searcharea=d)
 나눠서 확인한 상품 페이지: 0개
-차트 빈 페이지 gp/movers-and-shakers/home-garden (346915자)
 차트 빈 페이지 gp/movers-and-shakers/home-garden (3781자)
-차트 빈 페이지 gp/movers-and-shakers/home-garden (3781자)
-차트 gp/movers-and-shakers/home-garden: 0개
-차트 빈 페이지 gp/new-releases/home-garden (3781자)
-차트 빈 페이지 gp/new-releases/home-garden (3781자)
-차트 빈 페이지 gp/new-releases/home-garden (3781자)
-차트 gp/new-releases/home-garden: 0개
+차트 gp/movers-and-shakers/home-garden: 2개
+차트 gp/new-releases/home-garden: 50개
 차트 gp/bestsellers/kitchen: 50개
 차트 빈 페이지 gp/movers-and-shakers/kitchen (3781자)
-차트 빈 페이지 gp/movers-and-shakers/kitchen (3781자)
+차트 빈 페이지 gp/movers-and-shakers/kitchen (344567자)
 차트 빈 페이지 gp/movers-and-shakers/kitchen (3781자)
 차트 gp/movers-and-shakers/kitchen: 0개
-차트 빈 페이지 gp/bestsellers/home-garden/1063252 (3781자)
-차트 gp/bestsellers/home-garden/1063252: 50개
-차트 빈 페이지 gp/bestsellers/appliances (3781자)
+차트 gp/bestsellers/home-garden/1063252: 52개
 차트 gp/bestsellers/appliances: 50개
 차트로 감시 목록 추가: 0개 (전체 3222개)
 짧은 링크 https://link.amazon/B0dCXK3Mv → https://www.amazon.com/dp/B00ICT8JRC/ref=cm_sw_r_as_gl_api_gl_i_C2PR739Q2H8PSB51HKXP?linkCode=ml1&tag=mikookzip-20&linkI
@@ -398,7 +391,7 @@
 [인스타템] 37개 중 지금 할인 중 10개
 [지켜보는 상품] 사이트에서 추가한 상품 6개
 [지켜보는 상품] 7개 중 지금 할인 중 6개
-아마존 확인: 9개 (7초), 남은 것 2491개
+아마존 확인: 8개 (9초), 남은 것 2492개
 번역 실패 (gemini-flash-latest): HTTP Error 402: Payment Required
 번역 실패 (gemini-flash-lite-latest): HTTP Error 402: Payment Required
 번역 실패 (gemini-flash-latest): HTTP Error 402: Payment Required
@@ -424,48 +417,49 @@
 번역 실패 (gemini-flash-latest): HTTP Error 402: Payment Required
 번역 실패 (gemini-flash-lite-latest): HTTP Error 402: Payment Required
 번역/분류: 0개
-사이트에 보이는 딜: 84
-빠진 이유: {"지금은 할인 아님": 28, "딜 글에 정가/할인가 없음": 363, "정가 부풀리기 의심": 76, "AI 판정 대기": 474, "카테고리 제외": 895, "정기배송 할인이라 제외": 20, "할인 작음": 62, "별점 4.0 미만 또는 리뷰 50개 미만": 298, "할인 없음": 375, "구린 상품 (AI 판정)": 74, "트렌디하지 않은 패션": 8, "인기 생활템 아님": 2, "핫하지 않은 전자기기": 3, "코드 할인 금액 모름": 1, "중복": 1}
+사이트에 보이는 딜: 83
+빠진 이유: {"지금은 할인 아님": 28, "정가 부풀리기 의심": 76, "카테고리 제외": 894, "AI 판정 대기": 476, "할인 없음": 371, "딜 글에 정가/할인가 없음": 365, "정기배송 할인이라 제외": 21, "할인 작음": 62, "별점 4.0 미만 또는 리뷰 50개 미만": 296, "구린 상품 (AI 판정)": 74, "트렌디하지 않은 패션": 8, "인기 생활템 아님": 2, "핫하지 않은 전자기기": 3, "코드 할인 금액 모름": 1, "중복": 1}
 
-링크추적 570222자, 아마존 18개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20545593-at-a-glance-2027-dayminder
-링크추적 597218자, 아마존 66개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20545560-12-pack-10-5-oz-campbell-s
-링크추적 585365자, 아마존 45개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20545551-dewalt-4-1-2-general-purpo
-링크추적 573708자, 아마존 12개 ['amazon.com', 'amazon.com']: https://slickdeals.net/f/20536131-women-s-off-shoulder-mini-
-링크추적 573984자, 아마존 12개 ['amazon.com', 'amazon.com']: https://slickdeals.net/f/20536116-kids-waterproof-winter-sno
-링크추적 572322자, 아마존 12개 ['amazon.com', 'amazon.com']: https://slickdeals.net/f/20536113-8-pack-christmas-gnome-orn
-링크추적 571904자, 아마존 12개 ['amazon.com', 'amazon.com']: https://slickdeals.net/f/20536110-polarized-night-driving-gl
-링크추적 571478자, 아마존 12개 ['amazon.com', 'amazon.com']: https://slickdeals.net/f/20536101-women-s-buffalo-plaid-flan
-링크추적 572524자, 아마존 12개 ['amazon.com', 'amazon.com']: https://slickdeals.net/f/20536095-women-s-cashmere-blend-qua
-링크추적 571439자, 아마존 12개 ['amazon.com', 'amazon.com']: https://slickdeals.net/f/20536086-men-s-2-piece-sherpa-fleec
-링크추적 571625자, 아마존 12개 ['amazon.com', 'amazon.com']: https://slickdeals.net/f/20536083-women-s-fluffy-fleece-paja
-링크추적 574973자, 아마존 18개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20536068-soccer-reusable-jelly-stic
-링크추적 618822자, 아마존 12개 ['amazon.com', 'amazon.com']: https://slickdeals.net/f/20536065-2-pack-tsa-approved-luggag
-링크추적 571716자, 아마존 12개 ['amazon.com', 'amazon.com']: https://slickdeals.net/f/20536059-15-in-1-hammer-multitool-g
-링크추적 572942자, 아마존 12개 ['amazon.com', 'amazon.com']: https://slickdeals.net/f/20536050-3-2qt-rectangular-cast-iro
-링크추적 576631자, 아마존 24개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20536044-slow-rising-squishy-fidget
-링크추적 570970자, 아마존 12개 ['amazon.com', 'amazon.com']: https://slickdeals.net/f/20536020-buddha-flip-statue-unexpec
-링크추적 583891자, 아마존 27개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20510229-1-01-oz-medicube-one-day-e
-링크추적 704224자, 아마존 78개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20502285-4-piece-neutrogena-hydro-b
-링크추적 627998자, 아마존 39개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20502081-3-count-laneige-water-bank
-링크추적 815119자, 아마존 37개 ['amazon.com', 'amazon.com']: https://slickdeals.net/f/20485800-sns-ac-4-88-or-4-18-8-oz-n
-링크추적 625301자, 아마존 27개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20483265-neutrogena-holiday-hero-sk
-링크추적 709759자, 아마존 23개 ['amazon.com', 'amazon.com']: https://slickdeals.net/f/20465676-amazon-w-ss-neutrogena-7-d
-링크추적 596517자, 아마존 66개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20463552-paula-s-choice-pro-collage
-링크추적 893794자, 아마존 24개 ['amazon.com', 'amazon.com']: https://slickdeals.net/f/20380254-15ml-donginbi-1899-signatu
-링크추적 608243자, 아마존 66개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20435877-60-count-biodance-collagen
-링크추적 700266자, 아마존 30개 ['amazon.com', 'amazon.com']: https://slickdeals.net/f/20096775-70-count-benton-guava-70-h
-링크추적 594456자, 아마존 39개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20119221-prime-5-4-oz-belif-jelly-h
-링크추적 722859자, 아마존 18개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20053920-1-69-oz-medicube-pdrn-pink
-링크추적 581958자, 아마존 18개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/19934577-3-pack-1-01-oz-eqqualberry
-링크추적 754240자, 아마존 28개 ['amazon.com', 'amazon.com']: https://slickdeals.net/f/19895292-1-69-oz-biodance-caviar-pd
-링크추적 833181자, 아마존 18개 ['amazon.com', 'amazon.com']: https://slickdeals.net/f/19756833-goodal-heartleaf-hydrating
-링크추적 586061자, 아마존 51개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20526390-8-oz-olly-renew-mood-skin-
-링크추적 968545자, 아마존 0개 []: https://slickdeals.net/f/20526375-are-there-any-deals-at-sto
+링크추적 570130자, 아마존 18개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20545593-at-a-glance-2027-dayminder
+링크추적 596963자, 아마존 66개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20545560-12-pack-10-5-oz-campbell-s
+링크추적 585072자, 아마존 45개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20545551-dewalt-4-1-2-general-purpo
+링크추적 573270자, 아마존 12개 ['amazon.com', 'amazon.com']: https://slickdeals.net/f/20536131-women-s-off-shoulder-mini-
+링크추적 573554자, 아마존 12개 ['amazon.com', 'amazon.com']: https://slickdeals.net/f/20536116-kids-waterproof-winter-sno
+링크추적 572170자, 아마존 12개 ['amazon.com', 'amazon.com']: https://slickdeals.net/f/20536113-8-pack-christmas-gnome-orn
+링크추적 571764자, 아마존 12개 ['amazon.com', 'amazon.com']: https://slickdeals.net/f/20536110-polarized-night-driving-gl
+링크추적 571455자, 아마존 12개 ['amazon.com', 'amazon.com']: https://slickdeals.net/f/20536101-women-s-buffalo-plaid-flan
+링크추적 572552자, 아마존 12개 ['amazon.com', 'amazon.com']: https://slickdeals.net/f/20536095-women-s-cashmere-blend-qua
+링크추적 571292자, 아마존 12개 ['amazon.com', 'amazon.com']: https://slickdeals.net/f/20536086-men-s-2-piece-sherpa-fleec
+링크추적 571504자, 아마존 12개 ['amazon.com', 'amazon.com']: https://slickdeals.net/f/20536083-women-s-fluffy-fleece-paja
+링크추적 574989자, 아마존 18개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20536068-soccer-reusable-jelly-stic
+링크추적 618658자, 아마존 12개 ['amazon.com', 'amazon.com']: https://slickdeals.net/f/20536065-2-pack-tsa-approved-luggag
+링크추적 571393자, 아마존 12개 ['amazon.com', 'amazon.com']: https://slickdeals.net/f/20536059-15-in-1-hammer-multitool-g
+링크추적 572973자, 아마존 12개 ['amazon.com', 'amazon.com']: https://slickdeals.net/f/20536050-3-2qt-rectangular-cast-iro
+링크추적 576323자, 아마존 24개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20536044-slow-rising-squishy-fidget
+링크추적 570881자, 아마존 12개 ['amazon.com', 'amazon.com']: https://slickdeals.net/f/20536020-buddha-flip-statue-unexpec
+링크추적 583727자, 아마존 27개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20510229-1-01-oz-medicube-one-day-e
+링크추적 704093자, 아마존 78개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20502285-4-piece-neutrogena-hydro-b
+링크추적 627856자, 아마존 39개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20502081-3-count-laneige-water-bank
+링크추적 815287자, 아마존 37개 ['amazon.com', 'amazon.com']: https://slickdeals.net/f/20485800-sns-ac-4-88-or-4-18-8-oz-n
+링크추적 624955자, 아마존 27개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20483265-neutrogena-holiday-hero-sk
+링크추적 709869자, 아마존 23개 ['amazon.com', 'amazon.com']: https://slickdeals.net/f/20465676-amazon-w-ss-neutrogena-7-d
+링크추적 596238자, 아마존 66개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20463552-paula-s-choice-pro-collage
+링크추적 893612자, 아마존 24개 ['amazon.com', 'amazon.com']: https://slickdeals.net/f/20380254-15ml-donginbi-1899-signatu
+링크추적 608114자, 아마존 66개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20435877-60-count-biodance-collagen
+링크추적 700121자, 아마존 30개 ['amazon.com', 'amazon.com']: https://slickdeals.net/f/20096775-70-count-benton-guava-70-h
+링크추적 594169자, 아마존 39개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20119221-prime-5-4-oz-belif-jelly-h
+링크추적 722833자, 아마존 18개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20053920-1-69-oz-medicube-pdrn-pink
+링크추적 581823자, 아마존 18개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/19934577-3-pack-1-01-oz-eqqualberry
+링크추적 754218자, 아마존 28개 ['amazon.com', 'amazon.com']: https://slickdeals.net/f/19895292-1-69-oz-biodance-caviar-pd
+링크추적 833025자, 아마존 18개 ['amazon.com', 'amazon.com']: https://slickdeals.net/f/19756833-goodal-heartleaf-hydrating
+링크추적 585964자, 아마존 51개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20526390-8-oz-olly-renew-mood-skin-
+링크추적 560793자, 아마존 14개 ['amazon.com/promotion/...t_collapse', 'amazon.com/promotion/...t_collapse']: https://slickdeals.net/f/20545638-amazon-prime-member-exclus
+링크추적 969070자, 아마존 0개 []: https://slickdeals.net/f/20526375-are-there-any-deals-at-sto
 
 아마존 언급했지만 상품번호 못 찾은 글:
 DealNews: Beyn Hydrogen Water Generator Bottle for $30 w/ Prime + free | https://www.dealnews.com/Beyn-Hydrogen-Water-Generator-Bottle-for-30-w-Prime-free-shipping/22509319.html?iref=rss
-DealNews: Woot Daily Deals Promo Code: Extra 20% to 30% off + free shi | https://www.dealnews.com/Woot-Daily-Deals-Promo-Code-Extra-20-to-30-off-free-shipping-w-Prime/22508490.html?iref=rss
 DealNews: Keurig My K-Cup Universal Reusable Coffee Filter for $6 + fr | https://www.dealnews.com/Keurig-My-K-Cup-Universal-Reusable-Coffee-Filter-for-6-free-shipping-w-Prime/22509271.html?iref
+DealNews: Woot Daily Deals Promo Code: Extra 20% to 30% off + free shi | https://www.dealnews.com/Woot-Daily-Deals-Promo-Code-Extra-20-to-30-off-free-shipping-w-Prime/22508490.html?iref=rss
 DealNews: 4-in-1 Himalayan Salt Lamp Essential Oil Diffuser for $23 +  | https://www.dealnews.com/4-in-1-Himalayan-Salt-Lamp-Essential-Oil-Diffuser-for-23-free-shipping-w-Prime/22509210.html?ir
 DealNews: Waterless Essential Oil Diffuser w/ App & Remote Control for | https://www.dealnews.com/Waterless-Essential-Oil-Diffuser-w-App-Remote-Control-for-73-free-shipping/22509208.html?iref=r
 DealNews: AquaSonic Aqua Flosser Cordless Water Flosser for $24 + free | https://www.dealnews.com/products/Aqua-Sonic/Aqua-Sonic-Aqua-Flosser-Cordless-Water-Flosser/573180.html?iref=rss
