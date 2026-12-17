@@ -1,15 +1,15 @@
 [Slickdeals] 글 25개
-[Slickdeals] 아마존 딜 11개 (https://slickdeals.net/newsearch.php?mode=frontpage&searchar)
+[Slickdeals] 아마존 딜 10개 (https://slickdeals.net/newsearch.php?mode=frontpage&searchar)
 [Slickdeals] 글 25개
-[Slickdeals] 아마존 딜 22개 (https://slickdeals.net/newsearch.php?q=amazon&searcharea=dea)
+[Slickdeals] 아마존 딜 23개 (https://slickdeals.net/newsearch.php?q=amazon&searcharea=dea)
 [DealNews] 글 50개
 [DealNews] 아마존 딜 0개 (https://www.dealnews.com/?rss=1)
 [camelcamelcamel] 글 20개
-[camelcamelcamel] 아마존 딜 8개 (https://camelcamelcamel.com/top_drops/feed)
+[camelcamelcamel] 아마존 딜 4개 (https://camelcamelcamel.com/top_drops/feed)
 [Reddit] 피드 실패: HTTP Error 404: Not Found
 [Reddit] 피드 실패: HTTP Error 429: Too Many Requests
 [Slickdeals] 글 25개
-[Slickdeals] 아마존 딜 10개 (https://slickdeals.net/newsearch.php?mode=popdeals&searchare)
+[Slickdeals] 아마존 딜 13개 (https://slickdeals.net/newsearch.php?mode=popdeals&searchare)
 [Slickdeals] 글 25개
 [Slickdeals] 아마존 딜 17개 (https://slickdeals.net/newsearch.php?q=promo%20code&searchar)
 [Slickdeals] 글 25개
@@ -45,7 +45,7 @@
 [Slickdeals] 글 25개
 [Slickdeals] 아마존 딜 20개 (https://slickdeals.net/newsearch.php?q=clip%20coupon&searcha)
 [Slickdeals] 글 25개
-[Slickdeals] 아마존 딜 14개 (https://slickdeals.net/newsearch.php?q=clip%20coupon&searcha)
+[Slickdeals] 아마존 딜 13개 (https://slickdeals.net/newsearch.php?q=clip%20coupon&searcha)
 [Slickdeals] 글 25개
 [Slickdeals] 아마존 딜 5개 (https://slickdeals.net/newsearch.php?q=50%25%20off%20code&se)
 [Slickdeals] 글 25개
@@ -55,9 +55,9 @@
 [Slickdeals] 글 25개
 [Slickdeals] 아마존 딜 0개 (https://slickdeals.net/newsearch.php?q=amazon&searcharea=dea)
 [Slickdeals] 글 25개
-[Slickdeals] 아마존 딜 16개 (https://slickdeals.net/newsearch.php?q=amazon&searcharea=dea)
+[Slickdeals] 아마존 딜 15개 (https://slickdeals.net/newsearch.php?q=amazon&searcharea=dea)
 [Slickdeals] 글 25개
-[Slickdeals] 아마존 딜 23개 (https://slickdeals.net/newsearch.php?q=amazon&searcharea=dea)
+[Slickdeals] 아마존 딜 24개 (https://slickdeals.net/newsearch.php?q=amazon&searcharea=dea)
 [Slickdeals] 글 25개
 [Slickdeals] 아마존 딜 20개 (https://slickdeals.net/newsearch.php?q=skincare%20amazon&sea)
 [Slickdeals] 글 25개
@@ -83,7 +83,7 @@
 [Slickdeals] 글 25개
 [Slickdeals] 아마존 딜 13개 (https://slickdeals.net/newsearch.php?q=protein%20amazon&sear)
 [Slickdeals] 글 25개
-[Slickdeals] 아마존 딜 16개 (https://slickdeals.net/newsearch.php?q=women%27s%20amazon&se)
+[Slickdeals] 아마존 딜 15개 (https://slickdeals.net/newsearch.php?q=women%27s%20amazon&se)
 [Slickdeals] 글 25개
 [Slickdeals] 아마존 딜 11개 (https://slickdeals.net/newsearch.php?q=men%27s%20amazon&sear)
 [Slickdeals] 글 25개
@@ -259,9 +259,9 @@
 [Slickdeals] 글 25개
 [Slickdeals] 아마존 딜 0개 (https://slickdeals.net/newsearch.php?q=coupon%20code%20amazo)
 [Slickdeals] 글 25개
-[Slickdeals] 아마존 딜 16개 (https://slickdeals.net/newsearch.php?q=amazon%20promo&search)
+[Slickdeals] 아마존 딜 15개 (https://slickdeals.net/newsearch.php?q=amazon%20promo&search)
 [Slickdeals] 글 25개
-[Slickdeals] 아마존 딜 4개 (https://slickdeals.net/newsearch.php?q=amazon%20promo&search)
+[Slickdeals] 아마존 딜 5개 (https://slickdeals.net/newsearch.php?q=amazon%20promo&search)
 [Slickdeals] 글 25개
 [Slickdeals] 아마존 딜 3개 (https://slickdeals.net/newsearch.php?q=amazon%20promo&search)
 [Slickdeals] 글 25개
@@ -273,7 +273,7 @@
 [Slickdeals] 글 25개
 [Slickdeals] 아마존 딜 0개 (https://slickdeals.net/newsearch.php?q=code&forumchoice%5B%5)
 [Hip2Save] 글 100개
-[Hip2Save] 아마존 딜 40개 (https://hip2save.com/feed/)
+[Hip2Save] 아마존 딜 39개 (https://hip2save.com/feed/)
 [Hip2Save] 피드 실패: HTTP Error 404: Not Found
 [Hip2Save] 피드 실패: not well-formed (invalid token): line 1, column 0
 [KrazyCouponLady] 피드 실패: not well-formed (invalid token): line 58, column 123
@@ -377,17 +377,14 @@
 차트 빈 페이지 gp/bestsellers/appliances?pg=2 (3781자)
 차트 gp/bestsellers/appliances?pg=2: 50개
 차트 빈 페이지 gp/bestsellers/beauty (3781자)
-차트 빈 페이지 gp/bestsellers/beauty (3781자)
-차트 빈 페이지 gp/bestsellers/beauty (3781자)
-차트 gp/bestsellers/beauty: 0개
-차트 빈 페이지 gp/movers-and-shakers/beauty (349382자)
-차트 빈 페이지 gp/movers-and-shakers/beauty (349465자)
-차트 빈 페이지 gp/movers-and-shakers/beauty (349565자)
+차트 gp/bestsellers/beauty: 50개
+차트 빈 페이지 gp/movers-and-shakers/beauty (349944자)
+차트 빈 페이지 gp/movers-and-shakers/beauty (3781자)
+차트 빈 페이지 gp/movers-and-shakers/beauty (350232자)
 차트 gp/movers-and-shakers/beauty: 0개
-차트 빈 페이지 gp/new-releases/beauty (3781자)
-차트 gp/new-releases/beauty: 50개
+차트 gp/new-releases/beauty: 52개
 차트 gp/bestsellers/beauty/11060451: 50개
-차트 빈 페이지 gp/movers-and-shakers/beauty/11060451 (351481자)
+차트 빈 페이지 gp/movers-and-shakers/beauty/11060451 (3781자)
 차트 빈 페이지 gp/movers-and-shakers/beauty/11060451 (3781자)
 차트 빈 페이지 gp/movers-and-shakers/beauty/11060451 (3781자)
 차트 gp/movers-and-shakers/beauty/11060451: 0개
@@ -398,7 +395,7 @@
 [인스타템] 37개 중 지금 할인 중 11개
 [지켜보는 상품] 사이트에서 추가한 상품 6개
 [지켜보는 상품] 7개 중 지금 할인 중 6개
-아마존 확인: 11개 (8초), 남은 것 2489개
+아마존 확인: 23개 (12초), 남은 것 2477개
 번역 실패 (gemini-flash-latest): HTTP Error 402: Payment Required
 번역 실패 (gemini-flash-lite-latest): HTTP Error 402: Payment Required
 번역 실패 (gemini-flash-latest): HTTP Error 402: Payment Required
@@ -425,21 +422,22 @@
 번역 실패 (gemini-flash-lite-latest): HTTP Error 402: Payment Required
 번역/분류: 0개
 사이트에 보이는 딜: 91
-빠진 이유: {"지금은 할인 아님": 27, "딜 글에 정가/할인가 없음": 373, "카테고리 제외": 880, "AI 판정 대기": 491, "정가 부풀리기 의심": 71, "별점 4.0 미만 또는 리뷰 50개 미만": 303, "정기배송 할인이라 제외": 19, "할인 없음": 372, "할인 작음": 62, "트렌디하지 않은 패션": 9, "구린 상품 (AI 판정)": 74, "인기 생활템 아님": 3, "중복": 2, "핫하지 않은 전자기기": 3, "코드 할인 금액 모름": 1}
+빠진 이유: {"지금은 할인 아님": 27, "카테고리 제외": 878, "딜 글에 정가/할인가 없음": 374, "AI 판정 대기": 487, "별점 4.0 미만 또는 리뷰 50개 미만": 301, "할인 없음": 373, "정가 부풀리기 의심": 70, "할인 작음": 62, "트렌디하지 않은 패션": 9, "구린 상품 (AI 판정)": 74, "정기배송 할인이라 제외": 17, "인기 생활템 아님": 3, "중복": 2, "핫하지 않은 전자기기": 3, "코드 할인 금액 모름": 1}
 
-링크추적 584574자, 아마존 45개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20546898-klein-tools-modbox-compact
-링크추적 569533자, 아마존 15개 ['amazon.com/Melissa-Do...B0D7P5V8FY', 'amazon.com/Melissa-Do...B0D7P5V8FY']: https://slickdeals.net/f/20546892-melissa-doug-blockables-sa
-링크추적 568472자, 아마존 15개 ['amazon.com/Melissa-Do...B09D41WW44', 'amazon.com/Melissa-Do...B09D41WW44']: https://slickdeals.net/f/20546883-melissa-doug-let-s-explore
-링크추적 588906자, 아마존 45개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20546880-thermalright-wonder-vision
-링크추적 568313자, 아마존 15개 ['amazon.com/Melissa-Do...B0D7NKNJDG', 'amazon.com/Melissa-Do...B0D7NKNJDG']: https://slickdeals.net/f/20546877-melissa-doug-blockables-to
-링크추적 598304자, 아마존 75개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20546871-select-accounts-6-count-7-
-링크추적 568243자, 아마존 15개 ['amazon.com/Melissa-Do...B00JBJCCSY', 'amazon.com/Melissa-Do...B00JBJCCSY']: https://slickdeals.net/f/20546865-melissa-doug-school-time-c
-링크추적 585730자, 아마존 45개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20546862-15w-esr-halolock-magsafe-w
-링크추적 568552자, 아마존 15개 ['amazon.com/Melissa-Do...B00005RF5C', 'amazon.com/Melissa-Do...B00005RF5C']: https://slickdeals.net/f/20546859-melissa-doug-band-in-a-box
-링크추적 583939자, 아마존 45개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20546856-27l-the-north-face-vault-l
-링크추적 568132자, 아마존 15개 ['amazon.com/Melissa-Do...B072PY2WZG', 'amazon.com/Melissa-Do...B072PY2WZG']: https://slickdeals.net/f/20546853-melissa-doug-star-diner-re
-링크추적 568577자, 아마존 15개 ['amazon.com/Melissa-Do...B075KX9NS7', 'amazon.com/Melissa-Do...B075KX9NS7']: https://slickdeals.net/f/20546847-melissa-doug-top-bake-wood
-링크추적 568118자, 아마존 12개 ['amazon.com', 'amazon.com']: https://slickdeals.net/f/20537439-2-pack-6000lm-6-head-solar
+링크추적 585773자, 아마존 45개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20546904-3-piece-secureelastic-8-el
+링크추적 585189자, 아마존 45개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20546898-klein-tools-modbox-compact
+링크추적 570516자, 아마존 15개 ['amazon.com/Melissa-Do...B0D7P5V8FY', 'amazon.com/Melissa-Do...B0D7P5V8FY']: https://slickdeals.net/f/20546892-melissa-doug-blockables-sa
+링크추적 569100자, 아마존 15개 ['amazon.com/Melissa-Do...B09D41WW44', 'amazon.com/Melissa-Do...B09D41WW44']: https://slickdeals.net/f/20546883-melissa-doug-let-s-explore
+링크추적 589704자, 아마존 45개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20546880-thermalright-wonder-vision
+링크추적 569126자, 아마존 15개 ['amazon.com/Melissa-Do...B0D7NKNJDG', 'amazon.com/Melissa-Do...B0D7NKNJDG']: https://slickdeals.net/f/20546877-melissa-doug-blockables-to
+링크추적 599219자, 아마존 75개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20546871-select-accounts-6-count-7-
+링크추적 569018자, 아마존 15개 ['amazon.com/Melissa-Do...B00JBJCCSY', 'amazon.com/Melissa-Do...B00JBJCCSY']: https://slickdeals.net/f/20546865-melissa-doug-school-time-c
+링크추적 586542자, 아마존 45개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20546862-15w-esr-halolock-magsafe-w
+링크추적 569365자, 아마존 15개 ['amazon.com/Melissa-Do...B00005RF5C', 'amazon.com/Melissa-Do...B00005RF5C']: https://slickdeals.net/f/20546859-melissa-doug-band-in-a-box
+링크추적 584702자, 아마존 45개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20546856-27l-the-north-face-vault-l
+링크추적 568926자, 아마존 15개 ['amazon.com/Melissa-Do...B072PY2WZG', 'amazon.com/Melissa-Do...B072PY2WZG']: https://slickdeals.net/f/20546853-melissa-doug-star-diner-re
+링크추적 569562자, 아마존 15개 ['amazon.com/Melissa-Do...B075KX9NS7', 'amazon.com/Melissa-Do...B075KX9NS7']: https://slickdeals.net/f/20546847-melissa-doug-top-bake-wood
+링크추적 568939자, 아마존 12개 ['amazon.com', 'amazon.com']: https://slickdeals.net/f/20537439-2-pack-6000lm-6-head-solar
 링크추적 403: https://dealsfinders.com/ntonpower-gan-ultra-65w-pink-charging-station
 링크추적 403: https://dealsfinders.com/wueaoa-heated-hoodie-amazon-deal/
 링크추적 403: https://dealsfinders.com/feppo-electric-warming-tray-buffet-warmer-dea
@@ -448,8 +446,8 @@
 Slickdeals: Woot! STANLEY & Hydro Flask: 32-Oz Hydro Flask Water Bottle  | https://slickdeals.net/f/20540667-woot-stanley-hydro-flask-cups-32oz-hydro-flask-bottle-pink-15-99-more-f-s-with-prime?u
 Slickdeals: $21.99: Galvanized Raised Garden Bed, 4x2x1ft, Oval, 2 Pack  | https://slickdeals.net/f/20546736-21-99-galvanized-raised-garden-bed-4x2x1ft-oval-2-pack-at-woot?utm_source=rss&utm_cont
 Slickdeals: $99.99: Bissell CleanView XR Pet 300W Cordless Vacuum w/ Rem | https://slickdeals.net/f/20546730-99-99-bissell-cleanview-xr-pet-300w-cordless-vacuum-w-removable-battery-at-woot?utm_so
-Slickdeals: $19.99: Formula Legends: Legacy Edition (PS5) at Woot! | https://slickdeals.net/f/20546715-19-99-formula-legends-legacy-edition-ps5-at-woot?utm_source=rss&utm_content=def&utm_me
 DealNews: Oreo Reese's Peanut Cookies 12.35-oz. Pack for $2.99 via Sub | https://www.dealnews.com/Oreo-Reeses-Peanut-Cookies-12-35-oz-Pack-for-2-99-via-Sub-Save-free-shipping-w-Prime/22509436.h
 DealNews: Amazon Basics Extra Thick Exercise Yoga Mat w/ Carrying Stra | https://www.dealnews.com/Amazon-Basics-Extra-Thick-Exercise-Yoga-Mat-w-Carrying-Strap-for-20-free-shipping-w-Prime/22509
 DealNews: Amazon Essentials Men's Flannel Pajama Pants for $11 + free  | https://www.dealnews.com/Amazon-Essentials-Mens-Flannel-Pajama-Pants-for-11-free-shipping-w-Prime/22509417.html?iref=rss
 DealNews: Beyn Hydrogen Water Generator Bottle for $30 w/ Prime + free | https://www.dealnews.com/Beyn-Hydrogen-Water-Generator-Bottle-for-30-w-Prime-free-shipping/22509319.html?iref=rss
+DealNews: Keurig My K-Cup Universal Reusable Coffee Filter for $6 + fr | https://www.dealnews.com/Keurig-My-K-Cup-Universal-Reusable-Coffee-Filter-for-6-free-shipping-w-Prime/22509271.html?iref
