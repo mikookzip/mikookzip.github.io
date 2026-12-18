@@ -1,11 +1,11 @@
 [Slickdeals] 글 25개
-[Slickdeals] 아마존 딜 14개 (https://slickdeals.net/newsearch.php?mode=frontpage&searchar)
+[Slickdeals] 아마존 딜 13개 (https://slickdeals.net/newsearch.php?mode=frontpage&searchar)
 [Slickdeals] 글 25개
 [Slickdeals] 아마존 딜 24개 (https://slickdeals.net/newsearch.php?q=amazon&searcharea=dea)
 [DealNews] 글 50개
 [DealNews] 아마존 딜 0개 (https://www.dealnews.com/?rss=1)
 [camelcamelcamel] 글 20개
-[camelcamelcamel] 아마존 딜 4개 (https://camelcamelcamel.com/top_drops/feed)
+[camelcamelcamel] 아마존 딜 3개 (https://camelcamelcamel.com/top_drops/feed)
 [Reddit] 피드 실패: HTTP Error 404: Not Found
 [Reddit] 피드 실패: HTTP Error 429: Too Many Requests
 [Slickdeals] 글 25개
@@ -233,7 +233,7 @@
 [Slickdeals] 글 4개
 [Slickdeals] 아마존 딜 3개 (https://slickdeals.net/newsearch.php?q=crz%20yoga&searcharea)
 [Slickdeals] 글 25개
-[Slickdeals] 아마존 딜 9개 (https://slickdeals.net/newsearch.php?q=amazon%20essentials&s)
+[Slickdeals] 아마존 딜 10개 (https://slickdeals.net/newsearch.php?q=amazon%20essentials&s)
 [Slickdeals] 글 25개
 [Slickdeals] 아마존 딜 19개 (https://slickdeals.net/newsearch.php?q=hanes&searcharea=deal)
 [Slickdeals] 글 25개
@@ -259,7 +259,7 @@
 [Slickdeals] 글 25개
 [Slickdeals] 아마존 딜 0개 (https://slickdeals.net/newsearch.php?q=coupon%20code%20amazo)
 [Slickdeals] 글 25개
-[Slickdeals] 아마존 딜 9개 (https://slickdeals.net/newsearch.php?q=amazon%20promo&search)
+[Slickdeals] 아마존 딜 10개 (https://slickdeals.net/newsearch.php?q=amazon%20promo&search)
 [Slickdeals] 글 25개
 [Slickdeals] 아마존 딜 9개 (https://slickdeals.net/newsearch.php?q=amazon%20promo&search)
 [Slickdeals] 글 25개
@@ -374,12 +374,18 @@
 [Slickdeals] 글 2개
 [Slickdeals] 아마존 딜 2개 (https://slickdeals.net/newsearch.php?q=peripera%20ink%20velv)
 나눠서 확인한 상품 페이지: 0개
-차트 gp/bestsellers/beauty/11060451?pg=2: 50개
+차트 빈 페이지 gp/bestsellers/beauty/11060451?pg=2 (3781자)
+차트 빈 페이지 gp/bestsellers/beauty/11060451?pg=2 (3781자)
+차트 빈 페이지 gp/bestsellers/beauty/11060451?pg=2 (3781자)
+차트 gp/bestsellers/beauty/11060451?pg=2: 0개
 차트 gp/bestsellers/beauty/11058281?pg=2: 50개
 차트 gp/bestsellers/beauty/11057241?pg=2: 50개
-차트 gp/bestsellers/beauty/11062741?pg=2: 50개
-차트 gp/bestsellers/grocery?pg=2: 50개
-차트 gp/bestsellers/grocery/16322721?pg=2: 52개
+차트 gp/bestsellers/beauty/11062741?pg=2: 52개
+차트 빈 페이지 gp/bestsellers/grocery?pg=2 (3781자)
+차트 gp/bestsellers/grocery?pg=2: 52개
+차트 빈 페이지 gp/bestsellers/grocery/16322721?pg=2 (3781자)
+차트 빈 페이지 gp/bestsellers/grocery/16322721?pg=2 (3781자)
+차트 gp/bestsellers/grocery/16322721?pg=2: 50개
 차트로 감시 목록 추가: 0개 (전체 3361개)
 짧은 링크 https://link.amazon/B0dCXK3Mv → https://www.amazon.com/dp/B00ICT8JRC/ref=cm_sw_r_as_gl_api_gl_i_C2PR739Q2H8PSB51HKXP?linkCode=ml1&tag=mikookzip-20&linkI
 [PICK] 내 추천 딜 1개
@@ -387,7 +393,7 @@
 [인스타템] 37개 중 지금 할인 중 11개
 [지켜보는 상품] 사이트에서 추가한 상품 6개
 [지켜보는 상품] 7개 중 지금 할인 중 6개
-아마존 확인: 7개 (11초), 남은 것 2493개
+아마존 확인: 11개 (5초), 남은 것 2489개
 번역 실패 (gemini-flash-latest): HTTP Error 402: Payment Required
 번역 실패 (gemini-flash-lite-latest): HTTP Error 402: Payment Required
 번역 실패 (gemini-flash-latest): HTTP Error 402: Payment Required
@@ -413,18 +419,21 @@
 번역 실패 (gemini-flash-latest): HTTP Error 402: Payment Required
 번역 실패 (gemini-flash-lite-latest): HTTP Error 402: Payment Required
 번역/분류: 0개
-사이트에 보이는 딜: 69
-빠진 이유: {"지금은 할인 아님": 27, "딜 글에 정가/할인가 없음": 523, "정가 부풀리기 의심": 89, "카테고리 제외": 838, "할인 작음": 46, "정기배송 할인이라 제외": 44, "AI 판정 대기": 318, "할인 없음": 253, "별점 4.0 미만 또는 리뷰 50개 미만": 227, "구린 상품 (AI 판정)": 178, "인기 생활템 아님": 5, "트렌디하지 않은 패션": 6, "중복": 1, "코드 할인 금액 모름": 1}
+사이트에 보이는 딜: 70
+빠진 이유: {"지금은 할인 아님": 27, "딜 글에 정가/할인가 없음": 526, "정가 부풀리기 의심": 88, "카테고리 제외": 837, "할인 작음": 45, "할인 없음": 250, "AI 판정 대기": 321, "정기배송 할인이라 제외": 43, "별점 4.0 미만 또는 리뷰 50개 미만": 223, "구린 상품 (AI 판정)": 178, "인기 생활템 아님": 5, "트렌디하지 않은 패션": 6, "중복": 1, "코드 할인 금액 모름": 1}
 
-링크추적 567732자, 아마존 18개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20552754-makita-6-stringer-bead-twi
-링크추적 570085자, 아마존 12개 ['amazon.com', 'amazon.com']: https://slickdeals.net/f/20552745-ti-84-evo-graphing-calcula
-링크추적 600787자, 아마존 84개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20552742-2-piece-ekouaer-women-s-sa
-링크추적 612187자, 아마존 18개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20552721-eufy-security-smart-lock-c
-링크추적 568509자, 아마존 18개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20536158-1523-pc-mattel-brick-shop-
-링크추적 569082자, 아마존 12개 ['amazon.com', 'amazon.com']: https://slickdeals.net/f/20543526-solar-camera-wireless-outd
-링크추적 677744자, 아마존 12개 ['amazon.com', 'amazon.com']: https://slickdeals.net/f/20543514-rgb-cct-smart-floor-lamp-6
-링크추적 568355자, 아마존 12개 ['amazon.com', 'amazon.com']: https://slickdeals.net/f/20543499-ice-scraper-and-snow-brush
-링크추적 601168자, 아마존 81개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20552757-longyuan-women-s-long-slee
+링크추적 567806자, 아마존 15개 ['amazon.com/Texas-Inst...B000PDFQ6K', 'amazon.com/Texas-Inst...B000PDFQ6K']: https://slickdeals.net/f/20552763-texas-instruments-ti-30xs-
+링크추적 601426자, 아마존 81개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20552757-longyuan-women-s-long-slee
+링크추적 567977자, 아마존 18개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20552754-makita-6-stringer-bead-twi
+링크추적 570141자, 아마존 12개 ['amazon.com', 'amazon.com']: https://slickdeals.net/f/20552745-ti-84-evo-graphing-calcula
+링크추적 601063자, 아마존 84개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20552742-2-piece-ekouaer-women-s-sa
+링크추적 612218자, 아마존 18개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20552721-eufy-security-smart-lock-c
+링크추적 568444자, 아마존 18개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20536158-1523-pc-mattel-brick-shop-
+링크추적 569123자, 아마존 12개 ['amazon.com', 'amazon.com']: https://slickdeals.net/f/20543526-solar-camera-wireless-outd
+링크추적 678126자, 아마존 12개 ['amazon.com', 'amazon.com']: https://slickdeals.net/f/20543514-rgb-cct-smart-floor-lamp-6
+링크추적 568597자, 아마존 12개 ['amazon.com', 'amazon.com']: https://slickdeals.net/f/20543499-ice-scraper-and-snow-brush
+링크추적 403: https://dealsfinders.com/kindra-menorelief-bundle-amazon-deal/
+링크추적 403: https://dealsfinders.com/zip-n-bear-pretty-peacock-pajamas-girls-sale/
 링크추적 403: https://dealsfinders.com/dinosaur-talking-flash-cards-toddler-toy-deal
 
 아마존 언급했지만 상품번호 못 찾은 글:
@@ -434,5 +443,5 @@ DealNews: Oreo Lovers Variety Pack Cookies & Snack Cakes 20-Pack for $ | https:/
 DealNews: Redragon K668 108-Key Hot-Swappable RGB Wired Mechanical Gam | https://www.dealnews.com/products/Redragon/Redragon-K668-108-Key-Hot-Swappable-RGB-Wired-Mechanical-Gaming-Keyboard/5736
 DealNews: Pocket Journaling Notebooks w/ Pens 3-Pack for $10 + free sh | https://www.dealnews.com/Pocket-Journaling-Notebooks-w-Pens-3-Pack-for-10-free-shipping-w-Prime/22513126.html?iref=rss
 DealNews: Vorspack Water Resistant Travel Toiletry Bag for $9 + free s | https://www.dealnews.com/Vorspack-Water-Resistant-Travel-Toiletry-Bag-for-9-free-shipping-w-Prime/22513125.html?iref=rss
+DealNews: Angel X2 700 GPD Tankless Reverse Osmosis System for $256 +  | https://www.dealnews.com/Angel-X2-700-GPD-Tankless-Reverse-Osmosis-System-for-256-free-shipping-w-Prime/22512372.html?ir
 DealNews: My Arcade Atari Gamestation Mega Retro Tabletop Arcade Machi | https://www.dealnews.com/My-Arcade-Atari-Gamestation-Mega-Retro-Tabletop-Arcade-Machine-w-200-Games-for-210-free-shippin
-DealNews: BOSS Katana-50 Gen 3 50-Watt Combo Guitar Amplifier for $300 | https://www.dealnews.com/products/Boss/BOSS-Katana-50-Gen-3-50-Watt-Combo-Guitar-Amplifier/573664.html?iref=rss
