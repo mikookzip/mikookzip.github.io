@@ -1,15 +1,15 @@
 [Slickdeals] 글 25개
-[Slickdeals] 아마존 딜 14개 (https://slickdeals.net/newsearch.php?mode=frontpage&searchar)
+[Slickdeals] 아마존 딜 13개 (https://slickdeals.net/newsearch.php?mode=frontpage&searchar)
 [Slickdeals] 글 25개
 [Slickdeals] 아마존 딜 25개 (https://slickdeals.net/newsearch.php?q=amazon&searcharea=dea)
 [DealNews] 글 42개
 [DealNews] 아마존 딜 0개 (https://www.dealnews.com/?rss=1)
 [camelcamelcamel] 글 20개
-[camelcamelcamel] 아마존 딜 11개 (https://camelcamelcamel.com/top_drops/feed)
+[camelcamelcamel] 아마존 딜 7개 (https://camelcamelcamel.com/top_drops/feed)
 [Reddit] 피드 실패: HTTP Error 404: Not Found
 [Reddit] 피드 실패: HTTP Error 429: Too Many Requests
 [Slickdeals] 글 25개
-[Slickdeals] 아마존 딜 11개 (https://slickdeals.net/newsearch.php?mode=popdeals&searchare)
+[Slickdeals] 아마존 딜 10개 (https://slickdeals.net/newsearch.php?mode=popdeals&searchare)
 [Slickdeals] 글 25개
 [Slickdeals] 아마존 딜 12개 (https://slickdeals.net/newsearch.php?q=promo%20code&searchar)
 [Slickdeals] 글 25개
@@ -55,9 +55,9 @@
 [Slickdeals] 글 25개
 [Slickdeals] 아마존 딜 0개 (https://slickdeals.net/newsearch.php?q=amazon&searcharea=dea)
 [Slickdeals] 글 25개
-[Slickdeals] 아마존 딜 18개 (https://slickdeals.net/newsearch.php?q=amazon&searcharea=dea)
+[Slickdeals] 아마존 딜 19개 (https://slickdeals.net/newsearch.php?q=amazon&searcharea=dea)
 [Slickdeals] 글 25개
-[Slickdeals] 아마존 딜 20개 (https://slickdeals.net/newsearch.php?q=amazon&searcharea=dea)
+[Slickdeals] 아마존 딜 21개 (https://slickdeals.net/newsearch.php?q=amazon&searcharea=dea)
 [Slickdeals] 글 25개
 [Slickdeals] 아마존 딜 20개 (https://slickdeals.net/newsearch.php?q=skincare%20amazon&sea)
 [Slickdeals] 글 25개
@@ -348,7 +348,7 @@
 [Slickdeals] 글 12개
 [Slickdeals] 아마존 딜 6개 (https://slickdeals.net/newsearch.php?q=freeze%20dried%20cand)
 [Slickdeals] 글 25개
-[Slickdeals] 아마존 딜 18개 (https://slickdeals.net/newsearch.php?q=sour%20patch%20kids&s)
+[Slickdeals] 아마존 딜 19개 (https://slickdeals.net/newsearch.php?q=sour%20patch%20kids&s)
 [Slickdeals] 글 25개
 [Slickdeals] 아마존 딜 7개 (https://slickdeals.net/newsearch.php?q=haribo&searcharea=dea)
 [Slickdeals] 글 25개
@@ -374,21 +374,17 @@
 [Slickdeals] 글 25개
 [Slickdeals] 아마존 딜 21개 (https://slickdeals.net/newsearch.php?q=amazon&searcharea=dea)
 나눠서 확인한 상품 페이지: 0개
-차트 gp/bestsellers/beauty/11062741: 50개
+차트 gp/bestsellers/beauty/11062741: 52개
 차트 gp/bestsellers/grocery: 50개
-차트 빈 페이지 gp/movers-and-shakers/grocery (337133자)
+차트 빈 페이지 gp/movers-and-shakers/grocery (331733자)
 차트 빈 페이지 gp/movers-and-shakers/grocery (3781자)
-차트 빈 페이지 gp/movers-and-shakers/grocery (3781자)
-차트 gp/movers-and-shakers/grocery: 0개
-차트 빈 페이지 gp/new-releases/grocery (345757자)
-차트 빈 페이지 gp/new-releases/grocery (337116자)
-차트 빈 페이지 gp/new-releases/grocery (3781자)
-차트 gp/new-releases/grocery: 0개
+차트 gp/movers-and-shakers/grocery: 2개
+차트 gp/new-releases/grocery: 2개
 차트 빈 페이지 gp/bestsellers/grocery/16322721 (3781자)
 차트 빈 페이지 gp/bestsellers/grocery/16322721 (3781자)
 차트 빈 페이지 gp/bestsellers/grocery/16322721 (3781자)
 차트 gp/bestsellers/grocery/16322721: 0개
-차트 gp/bestsellers/grocery/16310231: 50개
+차트 gp/bestsellers/grocery/16310231: 52개
 차트로 감시 목록 추가: 0개 (전체 3508개)
 짧은 링크 https://link.amazon/B0dCXK3Mv → https://www.amazon.com/dp/B00ICT8JRC/ref=cm_sw_r_as_gl_api_gl_i_C2PR739Q2H8PSB51HKXP?linkCode=ml1&tag=mikookzip-20&linkI
 [PICK] 내 추천 딜 1개
@@ -396,7 +392,7 @@
 [인스타템] 37개 중 지금 할인 중 12개
 [지켜보는 상품] 사이트에서 추가한 상품 6개
 [지켜보는 상품] 7개 중 지금 할인 중 6개
-아마존 확인: 9개 (6초), 남은 것 2491개
+아마존 확인: 10개 (7초), 남은 것 2490개
 번역 실패 (gemini-flash-latest): HTTP Error 402: Payment Required
 번역 실패 (gemini-flash-lite-latest): HTTP Error 402: Payment Required
 번역 실패 (gemini-flash-latest): HTTP Error 402: Payment Required
@@ -423,13 +419,14 @@
 번역 실패 (gemini-flash-lite-latest): HTTP Error 402: Payment Required
 번역/분류: 0개
 사이트에 보이는 딜: 100
-빠진 이유: {"지금은 할인 아님": 26, "카테고리 제외": 762, "정가 부풀리기 의심": 149, "딜 글에 정가/할인가 없음": 473, "할인 없음": 304, "AI 판정 대기": 433, "별점 4.0 미만 또는 리뷰 50개 미만": 199, "정기배송 할인이라 제외": 49, "코드 할인 금액 모름": 1, "할인 작음": 41, "트렌디하지 않은 패션": 3, "구린 상품 (AI 판정)": 77, "인기 생활템 아님": 4, "중복": 1}
+빠진 이유: {"지금은 할인 아님": 26, "카테고리 제외": 755, "딜 글에 정가/할인가 없음": 476, "정가 부풀리기 의심": 146, "할인 없음": 304, "AI 판정 대기": 430, "별점 4.0 미만 또는 리뷰 50개 미만": 198, "정기배송 할인이라 제외": 50, "코드 할인 금액 모름": 1, "할인 작음": 42, "트렌디하지 않은 패션": 3, "구린 상품 (AI 판정)": 75, "인기 생활템 아님": 4, "중복": 1}
 
-링크추적 584797자, 아마존 54개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20560980-saks-fifth-avenue-men-s-sh
-링크추적 581180자, 아마존 33개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20523660-lazora-all-in-one-makeup-g
-링크추적 638400자, 아마존 34개 ['amazon.com', 'amazon.com']: https://slickdeals.net/f/20523531-8-oz-olly-calm-mood-skin-b
-링크추적 704668자, 아마존 45개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20523552-nike-kids-stellar-ride-run
-링크추적 649824자, 아마존 18개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20523546-nike-kids-swoosh-1-essenti
+링크추적 589551자, 아마존 45개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20561004-10-piece-elmer-s-toy-story
+링크추적 582500자, 아마존 54개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20560980-saks-fifth-avenue-men-s-sh
+링크추적 578857자, 아마존 33개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20523660-lazora-all-in-one-makeup-g
+링크추적 636101자, 아마존 34개 ['amazon.com', 'amazon.com']: https://slickdeals.net/f/20523531-8-oz-olly-calm-mood-skin-b
+링크추적 702266자, 아마존 45개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20523552-nike-kids-stellar-ride-run
+링크추적 647326자, 아마존 18개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20523546-nike-kids-swoosh-1-essenti
 링크추적 403: https://dealsfinders.com/cincom-air-compression-leg-massager-deal/
 링크추적 403: https://dealsfinders.com/north-face-berkeley-field-bag-amazon-deal/
 
