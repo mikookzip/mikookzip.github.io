@@ -9,7 +9,7 @@
 [Reddit] 피드 실패: HTTP Error 404: Not Found
 [Reddit] 피드 실패: HTTP Error 429: Too Many Requests
 [Slickdeals] 글 25개
-[Slickdeals] 아마존 딜 11개 (https://slickdeals.net/newsearch.php?mode=popdeals&searchare)
+[Slickdeals] 아마존 딜 10개 (https://slickdeals.net/newsearch.php?mode=popdeals&searchare)
 [Slickdeals] 글 25개
 [Slickdeals] 아마존 딜 11개 (https://slickdeals.net/newsearch.php?q=promo%20code&searchar)
 [Slickdeals] 글 25개
@@ -45,11 +45,11 @@
 [Slickdeals] 글 25개
 [Slickdeals] 아마존 딜 21개 (https://slickdeals.net/newsearch.php?q=clip%20coupon&searcha)
 [Slickdeals] 글 25개
-[Slickdeals] 아마존 딜 18개 (https://slickdeals.net/newsearch.php?q=clip%20coupon&searcha)
+[Slickdeals] 아마존 딜 19개 (https://slickdeals.net/newsearch.php?q=clip%20coupon&searcha)
 [Slickdeals] 글 25개
 [Slickdeals] 아마존 딜 14개 (https://slickdeals.net/newsearch.php?q=50%25%20off%20code&se)
 [Slickdeals] 글 25개
-[Slickdeals] 아마존 딜 6개 (https://slickdeals.net/newsearch.php?q=50%25%20off%20code&se)
+[Slickdeals] 아마존 딜 7개 (https://slickdeals.net/newsearch.php?q=50%25%20off%20code&se)
 [Slickdeals] 글 25개
 [Slickdeals] 아마존 딜 19개 (https://slickdeals.net/newsearch.php?q=50%25%20off%20code&se)
 [Slickdeals] 글 25개
@@ -97,7 +97,7 @@
 [Slickdeals] 글 25개
 [Slickdeals] 아마존 딜 13개 (https://slickdeals.net/newsearch.php?q=home%20amazon&searcha)
 [Slickdeals] 글 25개
-[Slickdeals] 아마존 딜 16개 (https://slickdeals.net/newsearch.php?q=storage%20amazon&sear)
+[Slickdeals] 아마존 딜 17개 (https://slickdeals.net/newsearch.php?q=storage%20amazon&sear)
 [Slickdeals] 글 25개
 [Slickdeals] 아마존 딜 17개 (https://slickdeals.net/newsearch.php?q=bedding%20amazon&sear)
 [Slickdeals] 글 25개
@@ -241,7 +241,7 @@
 [Slickdeals] 글 25개
 [Slickdeals] 아마존 딜 1개 (https://slickdeals.net/newsearch.php?q=hoka&searcharea=deals)
 [Slickdeals] 글 25개
-[Slickdeals] 아마존 딜 14개 (https://slickdeals.net/newsearch.php?q=promo%20code%20amazon)
+[Slickdeals] 아마존 딜 13개 (https://slickdeals.net/newsearch.php?q=promo%20code%20amazon)
 [Slickdeals] 글 25개
 [Slickdeals] 아마존 딜 15개 (https://slickdeals.net/newsearch.php?q=promo%20code%20amazon)
 [Slickdeals] 글 25개
@@ -259,7 +259,7 @@
 [Slickdeals] 글 25개
 [Slickdeals] 아마존 딜 0개 (https://slickdeals.net/newsearch.php?q=coupon%20code%20amazo)
 [Slickdeals] 글 25개
-[Slickdeals] 아마존 딜 10개 (https://slickdeals.net/newsearch.php?q=amazon%20promo&search)
+[Slickdeals] 아마존 딜 11개 (https://slickdeals.net/newsearch.php?q=amazon%20promo&search)
 [Slickdeals] 글 25개
 [Slickdeals] 아마존 딜 3개 (https://slickdeals.net/newsearch.php?q=amazon%20promo&search)
 [Slickdeals] 글 25개
@@ -376,19 +376,14 @@
 나눠서 확인한 상품 페이지: 0개
 차트 빈 페이지 gp/bestsellers/beauty?pg=2 (3781자)
 차트 빈 페이지 gp/bestsellers/beauty?pg=2 (3781자)
-차트 빈 페이지 gp/bestsellers/beauty?pg=2 (3781자)
-차트 gp/bestsellers/beauty?pg=2: 0개
+차트 gp/bestsellers/beauty?pg=2: 50개
+차트 빈 페이지 gp/bestsellers/beauty/11060451?pg=2 (3781자)
 차트 gp/bestsellers/beauty/11060451?pg=2: 50개
 차트 빈 페이지 gp/bestsellers/beauty/11058281?pg=2 (3781자)
 차트 gp/bestsellers/beauty/11058281?pg=2: 50개
-차트 빈 페이지 gp/bestsellers/beauty/11057241?pg=2 (3781자)
-차트 빈 페이지 gp/bestsellers/beauty/11057241?pg=2 (3781자)
-차트 gp/bestsellers/beauty/11057241?pg=2: 50개
-차트 빈 페이지 gp/bestsellers/beauty/11062741?pg=2 (3781자)
+차트 gp/bestsellers/beauty/11057241?pg=2: 52개
 차트 빈 페이지 gp/bestsellers/beauty/11062741?pg=2 (3781자)
 차트 gp/bestsellers/beauty/11062741?pg=2: 50개
-차트 빈 페이지 gp/bestsellers/grocery?pg=2 (3781자)
-차트 빈 페이지 gp/bestsellers/grocery?pg=2 (3781자)
 차트 gp/bestsellers/grocery?pg=2: 50개
 차트로 감시 목록 추가: 1개 (전체 3499개)
 짧은 링크 https://link.amazon/B0dCXK3Mv → https://www.amazon.com/dp/B00ICT8JRC/ref=cm_sw_r_as_gl_api_gl_i_C2PR739Q2H8PSB51HKXP?linkCode=ml1&tag=mikookzip-20&linkI
@@ -397,7 +392,7 @@
 [인스타템] 37개 중 지금 할인 중 11개
 [지켜보는 상품] 사이트에서 추가한 상품 6개
 [지켜보는 상품] 7개 중 지금 할인 중 6개
-아마존 확인: 14개 (13초), 남은 것 2486개
+아마존 확인: 12개 (11초), 남은 것 2488개
 번역 실패 (gemini-flash-latest): HTTP Error 402: Payment Required
 번역 실패 (gemini-flash-lite-latest): HTTP Error 402: Payment Required
 번역 실패 (gemini-flash-latest): HTTP Error 402: Payment Required
@@ -424,14 +419,15 @@
 번역 실패 (gemini-flash-lite-latest): HTTP Error 402: Payment Required
 번역/분류: 0개
 사이트에 보이는 딜: 86
-빠진 이유: {"지금은 할인 아님": 27, "카테고리 제외": 824, "별점 4.0 미만 또는 리뷰 50개 미만": 203, "딜 글에 정가/할인가 없음": 588, "AI 판정 대기": 418, "정가 부풀리기 의심": 147, "할인 없음": 258, "할인 작음": 43, "정기배송 할인이라 제외": 73, "구린 상품 (AI 판정)": 136, "인기 생활템 아님": 4, "트렌디하지 않은 패션": 4}
+빠진 이유: {"지금은 할인 아님": 27, "별점 4.0 미만 또는 리뷰 50개 미만": 203, "카테고리 제외": 816, "할인 없음": 258, "딜 글에 정가/할인가 없음": 587, "정가 부풀리기 의심": 146, "AI 판정 대기": 414, "할인 작음": 44, "정기배송 할인이라 제외": 73, "구린 상품 (AI 판정)": 136, "인기 생활템 아님": 4, "트렌디하지 않은 패션": 4, "중복": 1}
 
-링크추적 585149자, 아마존 18개 ['amazon.com', 'amazon.com']: https://slickdeals.net/f/20483790-citizen-men-s-eco-drive-ca
-링크추적 565651자, 아마존 18개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20558901-4-50-mead-2027-wall-calend
-링크추적 579625자, 아마존 30개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20558886-farberware-13-nonstick-per
-링크추적 738108자, 아마존 21개 ['amazon.com', 'amazon.com']: https://slickdeals.net/f/20525859-6-pack-8-ounce-family-part
-링크추적 614796자, 아마존 18개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20549412-the-beatles-1-vinyl-38-99-
-링크추적 618211자, 아마존 18개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20549367-coostar-men-s-slip-on-walk
+링크추적 583236자, 아마존 18개 ['amazon.com', 'amazon.com']: https://slickdeals.net/f/20483790-citizen-men-s-eco-drive-ca
+링크추적 575301자, 아마존 30개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20558913-17-x-8-fleximounts-garage-
+링크추적 588741자, 아마존 66개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20558901-4-50-mead-2027-wall-calend
+링크추적 577681자, 아마존 30개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20558886-farberware-13-nonstick-per
+링크추적 613086자, 아마존 18개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20549412-the-beatles-1-vinyl-38-99-
+링크추적 616325자, 아마존 18개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20549367-coostar-men-s-slip-on-walk
+링크추적 403: https://dealsfinders.com/grace-karin-womens-tweed-bodycon-dress-sale/
 링크추적 403: https://dealsfinders.com/wiholl-womens-lounge-sets-amazon-deal/
 링크추적 403: https://dealsfinders.com/leopard-print-tops-women-amazon-deal/
 링크추적 403: https://dealsfinders.com/colorlife-warming-mat-food-warmer-amazon-deal
@@ -440,9 +436,9 @@
 아마존 언급했지만 상품번호 못 찾은 글:
 Slickdeals: $19.99: 1-Yr NordVPN Cybersecurity Software Subscription (10 | https://slickdeals.net/f/20558790-19-99-1-yr-nordvpn-cybersecurity-software-subscription-10-devices-digital-code-at-woot
 DealNews: Wonderful Christmas Red Velvet 5-Piece Quilt Set for $78 + f | https://www.dealnews.com/Wonderful-Christmas-Red-Velvet-5-Piece-Quilt-Set-for-78-free-shipping/22515992.html?iref=rss
-DealNews: Maywish 109" Modular Sectional Sofa for $561 + free shipping | https://www.dealnews.com/products/Maywish/Maywish-117-7-inch-Modular-U-Shape-Sectional-Sofa/572952.html?iref=rss
 DealNews: Yarbo Y40 Core Robot Lawn Mower and Snow Blower for $6,169 + | https://www.dealnews.com/products/Yarbo/Yarbo-Y40-Core-Robot-Lawn-Mower-and-Snow-Blower/574037.html?iref=rss
-DealNews: GinJee 809S and S12 Cordless Hair Clipper and Trimmer Set fo | https://www.dealnews.com/Gin-Jee-809-S-and-S12-Cordless-Hair-Clipper-and-Trimmer-Set-for-19-free-shipping-w-Prime/225161
+DealNews: Maywish 109" Modular Sectional Sofa for $561 + free shipping | https://www.dealnews.com/products/Maywish/Maywish-117-7-inch-Modular-U-Shape-Sectional-Sofa/572952.html?iref=rss
 DealNews: Obmedin Square Tufted Storage Ottoman for $100 + free shippi | https://www.dealnews.com/Obmedin-Square-Tufted-Storage-Ottoman-for-100-free-shipping/22515970.html?iref=rss
+DealNews: GinJee 809S and S12 Cordless Hair Clipper and Trimmer Set fo | https://www.dealnews.com/Gin-Jee-809-S-and-S12-Cordless-Hair-Clipper-and-Trimmer-Set-for-19-free-shipping-w-Prime/225161
 DealNews: Vitamix Nano Personal Blender w/ SmoothiePilot Technology fo | https://www.dealnews.com/products/Vitamix/Vitamix-Nano-Personal-Blender-w-Smoothie-Pilot-Technology/574138.html?iref=rss
 DealNews: Donner 61-Key Electric Keyboard Piano Kit w/ Stand, Bench, & | https://www.dealnews.com/products/Donner/Donner-61-Key-Electric-Keyboard-Piano-Kit-w-Stand-Bench-Microphone/574103.html?
