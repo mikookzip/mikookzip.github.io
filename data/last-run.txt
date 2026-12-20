@@ -5,11 +5,11 @@
 [DealNews] 글 46개
 [DealNews] 아마존 딜 0개 (https://www.dealnews.com/?rss=1)
 [camelcamelcamel] 글 20개
-[camelcamelcamel] 아마존 딜 10개 (https://camelcamelcamel.com/top_drops/feed)
+[camelcamelcamel] 아마존 딜 8개 (https://camelcamelcamel.com/top_drops/feed)
 [Reddit] 피드 실패: HTTP Error 404: Not Found
 [Reddit] 피드 실패: HTTP Error 429: Too Many Requests
 [Slickdeals] 글 25개
-[Slickdeals] 아마존 딜 12개 (https://slickdeals.net/newsearch.php?mode=popdeals&searchare)
+[Slickdeals] 아마존 딜 10개 (https://slickdeals.net/newsearch.php?mode=popdeals&searchare)
 [Slickdeals] 글 25개
 [Slickdeals] 아마존 딜 7개 (https://slickdeals.net/newsearch.php?q=promo%20code&searchar)
 [Slickdeals] 글 25개
@@ -45,7 +45,7 @@
 [Slickdeals] 글 25개
 [Slickdeals] 아마존 딜 9개 (https://slickdeals.net/newsearch.php?q=clip%20coupon&searcha)
 [Slickdeals] 글 25개
-[Slickdeals] 아마존 딜 20개 (https://slickdeals.net/newsearch.php?q=clip%20coupon&searcha)
+[Slickdeals] 아마존 딜 21개 (https://slickdeals.net/newsearch.php?q=clip%20coupon&searcha)
 [Slickdeals] 글 25개
 [Slickdeals] 아마존 딜 17개 (https://slickdeals.net/newsearch.php?q=50%25%20off%20code&se)
 [Slickdeals] 글 25개
@@ -273,7 +273,7 @@
 [Slickdeals] 글 25개
 [Slickdeals] 아마존 딜 0개 (https://slickdeals.net/newsearch.php?q=code&forumchoice%5B%5)
 [Hip2Save] 글 100개
-[Hip2Save] 아마존 딜 34개 (https://hip2save.com/feed/)
+[Hip2Save] 아마존 딜 33개 (https://hip2save.com/feed/)
 [Hip2Save] 피드 실패: HTTP Error 404: Not Found
 [Hip2Save] 피드 실패: not well-formed (invalid token): line 1, column 0
 [KrazyCouponLady] 피드 실패: not well-formed (invalid token): line 58, column 123
@@ -375,19 +375,15 @@
 [Slickdeals] 글 0개
 [Slickdeals] 아마존 딜 0개 (https://slickdeals.net/newsearch.php?q=kaine%20rosy%20cerami)
 나눠서 확인한 상품 페이지: 0개
-차트 gp/bestsellers/grocery/16310231?pg=2: 50개
-차트 빈 페이지 gp/bestsellers/fashion?pg=2 (3781자)
-차트 빈 페이지 gp/bestsellers/fashion?pg=2 (3781자)
+차트 빈 페이지 gp/bestsellers/grocery/16310231?pg=2 (3781자)
+차트 빈 페이지 gp/bestsellers/grocery/16310231?pg=2 (3781자)
+차트 빈 페이지 gp/bestsellers/grocery/16310231?pg=2 (3781자)
+차트 gp/bestsellers/grocery/16310231?pg=2: 0개
 차트 gp/bestsellers/fashion?pg=2: 50개
-차트 빈 페이지 gp/bestsellers/fashion/1040660?pg=2 (3781자)
-차트 gp/bestsellers/fashion/1040660?pg=2: 50개
-차트 빈 페이지 gp/bestsellers/fashion/679337011?pg=2 (3781자)
-차트 빈 페이지 gp/bestsellers/fashion/679337011?pg=2 (3781자)
+차트 gp/bestsellers/fashion/1040660?pg=2: 52개
 차트 gp/bestsellers/fashion/679337011?pg=2: 50개
-차트 빈 페이지 gp/bestsellers/fashion/15743631?pg=2 (3781자)
-차트 빈 페이지 gp/bestsellers/fashion/15743631?pg=2 (3781자)
-차트 빈 페이지 gp/bestsellers/fashion/15743631?pg=2 (3781자)
-차트 gp/bestsellers/fashion/15743631?pg=2: 0개
+차트 gp/bestsellers/fashion/15743631?pg=2: 50개
+차트 빈 페이지 gp/bestsellers/home-garden?pg=2 (3781자)
 차트 gp/bestsellers/home-garden?pg=2: 50개
 차트로 감시 목록 추가: 0개 (전체 3614개)
 짧은 링크 https://link.amazon/B0dCXK3Mv → https://www.amazon.com/dp/B00ICT8JRC/ref=cm_sw_r_as_gl_api_gl_i_C2PR739Q2H8PSB51HKXP?linkCode=ml1&tag=mikookzip-20&linkI
@@ -396,7 +392,7 @@
 [인스타템] 37개 중 지금 할인 중 12개
 [지켜보는 상품] 사이트에서 추가한 상품 6개
 [지켜보는 상품] 7개 중 지금 할인 중 6개
-아마존 확인: 8개 (9초), 남은 것 2492개
+아마존 확인: 12개 (5초), 남은 것 2488개
 번역 실패 (gemini-flash-latest): HTTP Error 402: Payment Required
 번역 실패 (gemini-flash-lite-latest): HTTP Error 402: Payment Required
 번역 실패 (gemini-flash-latest): HTTP Error 402: Payment Required
@@ -422,14 +418,17 @@
 번역 실패 (gemini-flash-latest): HTTP Error 402: Payment Required
 번역 실패 (gemini-flash-lite-latest): HTTP Error 402: Payment Required
 번역/분류: 0개
-사이트에 보이는 딜: 91
-빠진 이유: {"지금은 할인 아님": 26, "카테고리 제외": 713, "AI 판정 대기": 405, "정가 부풀리기 의심": 171, "할인 없음": 347, "딜 글에 정가/할인가 없음": 376, "별점 4.0 미만 또는 리뷰 50개 미만": 226, "정기배송 할인이라 제외": 21, "할인 작음": 33, "코드 할인 금액 모름": 2, "트렌디하지 않은 패션": 1, "구린 상품 (AI 판정)": 40, "핫하지 않은 전자기기": 1, "인기 생활템 아님": 3, "중복": 1}
+사이트에 보이는 딜: 89
+빠진 이유: {"지금은 할인 아님": 26, "카테고리 제외": 710, "AI 판정 대기": 404, "정가 부풀리기 의심": 169, "딜 글에 정가/할인가 없음": 372, "별점 4.0 미만 또는 리뷰 50개 미만": 225, "정기배송 할인이라 제외": 19, "할인 없음": 345, "할인 작음": 33, "코드 할인 금액 모름": 2, "트렌디하지 않은 패션": 1, "구린 상품 (AI 판정)": 40, "핫하지 않은 전자기기": 1, "인기 생활템 아님": 3, "중복": 1}
 
-링크추적 568373자, 아마존 18개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20549745-national-geographic-crysta
-링크추적 613397자, 아마존 18개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20528340-200-count-advil-ibuprofen-
-링크추적 573799자, 아마존 18개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20555220-adjustable-3-bands-pedal-r
-링크추적 570190자, 아마존 12개 ['amazon.com', 'amazon.com']: https://slickdeals.net/f/20555202-wormwood-black-walnut-drop
-링크추적 662928자, 아마존 18개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20555199-6-keemake-german-high-carb
+링크추적 569529자, 아마존 18개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20549745-national-geographic-crysta
+링크추적 616546자, 아마존 18개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20528340-200-count-advil-ibuprofen-
+링크추적 574637자, 아마존 18개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20555220-adjustable-3-bands-pedal-r
+링크추적 571075자, 아마존 12개 ['amazon.com', 'amazon.com']: https://slickdeals.net/f/20555202-wormwood-black-walnut-drop
+링크추적 662538자, 아마존 18개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20555199-6-keemake-german-high-carb
+링크추적 403: https://dealsfinders.com/ziploc-gallon-produce-storage-bags-sale/
+링크추적 403: https://dealsfinders.com/mrs-meyers-hand-soap-three-pack-deal/
+링크추적 403: https://dealsfinders.com/disney-spider-man-toddler-clogs-sale/
 
 아마존 언급했지만 상품번호 못 찾은 글:
 Slickdeals: Amazon Basics 25W Qi2.2 Magnetic Wireless Charging Pad (5 ft | https://slickdeals.net/f/20563236-amazon-basics-25w-qi2-2-magnetic-wireless-charging-pad-5-ft-cord-8-99-free-s-h-w-prime
