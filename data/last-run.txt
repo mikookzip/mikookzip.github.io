@@ -2,7 +2,7 @@
 [Slickdeals] 아마존 딜 14개 (https://slickdeals.net/newsearch.php?mode=frontpage&searchar)
 [Slickdeals] 글 25개
 [Slickdeals] 아마존 딜 20개 (https://slickdeals.net/newsearch.php?q=amazon&searcharea=dea)
-[DealNews] 글 42개
+[DealNews] 글 43개
 [DealNews] 아마존 딜 0개 (https://www.dealnews.com/?rss=1)
 [camelcamelcamel] 글 20개
 [camelcamelcamel] 아마존 딜 5개 (https://camelcamelcamel.com/top_drops/feed)
@@ -11,7 +11,7 @@
 [Slickdeals] 글 25개
 [Slickdeals] 아마존 딜 14개 (https://slickdeals.net/newsearch.php?mode=popdeals&searchare)
 [Slickdeals] 글 25개
-[Slickdeals] 아마존 딜 12개 (https://slickdeals.net/newsearch.php?q=promo%20code&searchar)
+[Slickdeals] 아마존 딜 11개 (https://slickdeals.net/newsearch.php?q=promo%20code&searchar)
 [Slickdeals] 글 25개
 [Slickdeals] 아마존 딜 17개 (https://slickdeals.net/newsearch.php?q=promo%20code&searchar)
 [Slickdeals] 글 25개
@@ -21,7 +21,7 @@
 [Slickdeals] 글 25개
 [Slickdeals] 아마존 딜 0개 (https://slickdeals.net/newsearch.php?q=code&searcharea=deals)
 [Slickdeals] 글 25개
-[Slickdeals] 아마존 딜 7개 (https://slickdeals.net/newsearch.php?q=code&searcharea=deals)
+[Slickdeals] 아마존 딜 8개 (https://slickdeals.net/newsearch.php?q=code&searcharea=deals)
 [Slickdeals] 글 25개
 [Slickdeals] 아마존 딜 0개 (https://slickdeals.net/newsearch.php?q=coupon%20code&searcha)
 [Slickdeals] 글 25개
@@ -55,9 +55,9 @@
 [Slickdeals] 글 25개
 [Slickdeals] 아마존 딜 0개 (https://slickdeals.net/newsearch.php?q=amazon&searcharea=dea)
 [Slickdeals] 글 25개
-[Slickdeals] 아마존 딜 21개 (https://slickdeals.net/newsearch.php?q=amazon&searcharea=dea)
+[Slickdeals] 아마존 딜 19개 (https://slickdeals.net/newsearch.php?q=amazon&searcharea=dea)
 [Slickdeals] 글 25개
-[Slickdeals] 아마존 딜 11개 (https://slickdeals.net/newsearch.php?q=amazon&searcharea=dea)
+[Slickdeals] 아마존 딜 14개 (https://slickdeals.net/newsearch.php?q=amazon&searcharea=dea)
 [Slickdeals] 글 25개
 [Slickdeals] 아마존 딜 20개 (https://slickdeals.net/newsearch.php?q=skincare%20amazon&sea)
 [Slickdeals] 글 25개
@@ -376,24 +376,19 @@
 [Slickdeals] 글 25개
 [Slickdeals] 아마존 딜 0개 (https://slickdeals.net/newsearch.php?q=liquid%20iv&searchare)
 나눠서 확인한 상품 페이지: 0개
-차트 빈 페이지 gp/movers-and-shakers/beauty (3781자)
+차트 빈 페이지 gp/movers-and-shakers/beauty (336298자)
 차트 빈 페이지 gp/movers-and-shakers/beauty (3781자)
 차트 빈 페이지 gp/movers-and-shakers/beauty (3781자)
 차트 gp/movers-and-shakers/beauty: 0개
 차트 빈 페이지 gp/new-releases/beauty (3781자)
-차트 빈 페이지 gp/new-releases/beauty (3781자)
-차트 빈 페이지 gp/new-releases/beauty (3781자)
-차트 gp/new-releases/beauty: 0개
-차트 빈 페이지 gp/bestsellers/beauty/11060451 (3781자)
-차트 빈 페이지 gp/bestsellers/beauty/11060451 (3781자)
-차트 빈 페이지 gp/bestsellers/beauty/11060451 (3781자)
-차트 gp/bestsellers/beauty/11060451: 0개
+차트 gp/new-releases/beauty: 50개
+차트 gp/bestsellers/beauty/11060451: 50개
+차트 빈 페이지 gp/movers-and-shakers/beauty/11060451 (342001자)
 차트 빈 페이지 gp/movers-and-shakers/beauty/11060451 (3781자)
-차트 빈 페이지 gp/movers-and-shakers/beauty/11060451 (3781자)
-차트 빈 페이지 gp/movers-and-shakers/beauty/11060451 (3781자)
+차트 빈 페이지 gp/movers-and-shakers/beauty/11060451 (339979자)
 차트 gp/movers-and-shakers/beauty/11060451: 0개
 차트 빈 페이지 gp/bestsellers/beauty/11058281 (3781자)
-차트 gp/bestsellers/beauty/11058281: 52개
+차트 gp/bestsellers/beauty/11058281: 50개
 차트 gp/bestsellers/beauty/11057241: 50개
 차트로 감시 목록 추가: 0개 (전체 3615개)
 짧은 링크 https://link.amazon/B0dCXK3Mv → https://www.amazon.com/dp/B00ICT8JRC/ref=cm_sw_r_as_gl_api_gl_i_C2PR739Q2H8PSB51HKXP?linkCode=ml1&tag=mikookzip-20&linkI
@@ -402,7 +397,7 @@
 [인스타템] 37개 중 지금 할인 중 12개
 [지켜보는 상품] 사이트에서 추가한 상품 6개
 [지켜보는 상품] 7개 중 지금 할인 중 6개
-아마존 확인: 18개 (6초), 남은 것 2482개
+아마존 확인: 11개 (6초), 남은 것 2489개
 번역 실패 (gemini-flash-latest): HTTP Error 402: Payment Required
 번역 실패 (gemini-flash-lite-latest): HTTP Error 402: Payment Required
 번역 실패 (gemini-flash-latest): HTTP Error 402: Payment Required
@@ -428,28 +423,32 @@
 번역 실패 (gemini-flash-latest): HTTP Error 402: Payment Required
 번역 실패 (gemini-flash-lite-latest): HTTP Error 402: Payment Required
 번역/분류: 0개
-사이트에 보이는 딜: 90
-빠진 이유: {"지금은 할인 아님": 26, "카테고리 제외": 670, "AI 판정 대기": 413, "정가 부풀리기 의심": 133, "딜 글에 정가/할인가 없음": 298, "할인 없음": 361, "별점 4.0 미만 또는 리뷰 50개 미만": 229, "할인 작음": 33, "트렌디하지 않은 패션": 3, "할인율 과장 의심 (70% 초과)": 2, "정기배송 할인이라 제외": 12, "핫하지 않은 전자기기": 2, "코드 할인 금액 모름": 2, "구린 상품 (AI 판정)": 19, "인기 생활템 아님": 3, "중복": 1}
+사이트에 보이는 딜: 91
+빠진 이유: {"지금은 할인 아님": 26, "AI 판정 대기": 415, "카테고리 제외": 672, "할인 없음": 357, "딜 글에 정가/할인가 없음": 300, "별점 4.0 미만 또는 리뷰 50개 미만": 229, "정가 부풀리기 의심": 131, "할인 작음": 32, "트렌디하지 않은 패션": 3, "할인율 과장 의심 (70% 초과)": 2, "정기배송 할인이라 제외": 11, "핫하지 않은 전자기기": 2, "코드 할인 금액 모름": 2, "구린 상품 (AI 판정)": 17, "인기 생활템 아님": 3, "중복": 1}
 
-링크추적 1137085자, 아마존 33개 ['amazon.com', 'amazon.com']: https://slickdeals.net/f/20516208-3-5-keemake-japanese-high-
-링크추적 1149916자, 아마존 58개 ['amazon.com', 'amazon.com']: https://slickdeals.net/f/20510475-oghom-1000w-2-in-1-portabl
-링크추적 587764자, 아마존 51개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20564031-6-pack-18-oz-nature-s-path
-링크추적 584836자, 아마존 51개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20564028-10-oz-laffy-taffy-assorted
-링크추적 579070자, 아마존 18개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20564019-ecovacs-deebot-n20e-robot-
-링크추적 572148자, 아마존 18개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20556036-2-pack-soloever-knee-compr
-링크추적 577319자, 아마존 27개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20527413-3-71-fl-oz-medicube-pdrn-p
-링크추적 578955자, 아마존 18개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20527116-covergirl-stranger-things-
-링크추적 590045자, 아마존 45개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20549625-nulas-3-pack-deep-carboniz
-링크추적 567527자, 아마존 23개 ['amazon.com/Amazon-Ess...111&amp;sr=8-1', 'amazon.com/Amazon-Ess...th=1&amp;psc=1']: https://slickdeals.net/f/20546268-amazon-essentials-men-s-lo
-링크추적 637581자, 아마존 51개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20546166-4-lb-oxiclean-triple-actio
+링크추적 1135850자, 아마존 33개 ['amazon.com', 'amazon.com']: https://slickdeals.net/f/20516208-3-5-keemake-japanese-high-
+링크추적 1023246자, 아마존 17개 ['amazon.com', 'amazon.com']: https://slickdeals.net/f/20516322-minikey-3k-solar-smart-bir
+링크추적 1148028자, 아마존 58개 ['amazon.com', 'amazon.com']: https://slickdeals.net/f/20510475-oghom-1000w-2-in-1-portabl
+링크추적 563123자, 아마존 0개 []: https://slickdeals.net/f/20564073-smartish-iphone-17-pro-max
+링크추적 569162자, 아마존 18개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20564067-shark-nv360-navigator-lift
+링크추적 561677자, 아마존 15개 ['amazon.com/gp/product...th=1&amp;psc=1', 'amazon.com/gp/product...th=1&amp;psc=1']: https://slickdeals.net/f/20564064-russell-athletic-men-s-dr-
+링크추적 585902자, 아마존 51개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20564031-6-pack-18-oz-nature-s-path
+링크추적 583029자, 아마존 51개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20564028-10-oz-laffy-taffy-assorted
+링크추적 577167자, 아마존 18개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20564019-ecovacs-deebot-n20e-robot-
+링크추적 572072자, 아마존 18개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20556036-2-pack-soloever-knee-compr
+링크추적 577423자, 아마존 27개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20527413-3-71-fl-oz-medicube-pdrn-p
+링크추적 579048자, 아마존 18개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20527116-covergirl-stranger-things-
+링크추적 590278자, 아마존 45개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20549625-nulas-3-pack-deep-carboniz
+링크추적 567772자, 아마존 23개 ['amazon.com/Amazon-Ess...111&amp;sr=8-1', 'amazon.com/Amazon-Ess...th=1&amp;psc=1']: https://slickdeals.net/f/20546268-amazon-essentials-men-s-lo
+링크추적 637838자, 아마존 51개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20546166-4-lb-oxiclean-triple-actio
 링크추적 403: https://go.magik.ly/ml/3ypsw/
 
 아마존 언급했지만 상품번호 못 찾은 글:
+Slickdeals: Smartish iPhone 17 Pro Max Wallet Case $8.99 | https://slickdeals.net/f/20564073-smartish-iphone-17-pro-max-wallet-case-8-99?utm_source=rss&utm_content=def&utm_medium=
 Slickdeals: Amazon Basics 65W Fast Charging GaN USB-C Wall Charger, 2-Po | https://slickdeals.net/f/20564001-amazon-basics-65w-fast-charging-gan-usb-c-wall-charger-2-port-14-99?utm_source=rss&utm
 Slickdeals: $8 FS PRIME WOOT Amazon Basic Care Wrist Blood Pressure Moni | https://slickdeals.net/f/20563860-8-fs-prime-woot-amazon-basic-care-wrist-blood-pressure-monitor-digital-bp-monitor-with
 Slickdeals: $9 FS PRIME WOOT Amazon Basics 25W max. Qi2.2 Certified Wire | https://slickdeals.net/f/20563851-9-fs-prime-woot-amazon-basics-25w-max-qi2-2-certified-wireless-charging-pad-with-kicks
 Slickdeals: $5 FS PRIME WOOT Amazon Basics MFi Certified USB-C OR USB-A  | https://slickdeals.net/f/20563839-5-fs-prime-woot-amazon-basics-mfi-certified-usb-c-or-usb-a-to-lightning-fast-charging-
-Slickdeals: OtterBox Samsung Galaxy S26 Ultra Defender Series Pro XT Cas | https://slickdeals.net/f/20563830-otterbox-samsung-galaxy-s26-ultra-defender-series-pro-xt-case-dark-side-black-14-99?ut
 DealNews: Amazon Holiday Sale: Up to 55% off + free shipping w/ Prime | https://www.dealnews.com/Amazon-Holiday-Sale-Up-to-55-off-free-shipping-w-Prime/22455423.html?iref=rss
 DealNews: Coffee Gator 6-Cup Moka Pot Stovetop Espresso Maker for $18  | https://www.dealnews.com/products/Coffee-Gator/Coffee-Gator-6-Cup-Moka-Pot-Stovetop-Espresso-Maker/467042.html?iref=rss
 DealNews: Samsung Essential G3 27" 1080p 144Hz IPS Curved Gaming Monit | https://www.dealnews.com/Samsung-Essential-G3-27-1080-p-144-Hz-IPS-Curved-Gaming-Monitor-for-110-free-shipping/22522819.
