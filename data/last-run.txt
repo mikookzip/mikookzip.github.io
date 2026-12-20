@@ -5,7 +5,7 @@
 [DealNews] 글 50개
 [DealNews] 아마존 딜 0개 (https://www.dealnews.com/?rss=1)
 [camelcamelcamel] 글 20개
-[camelcamelcamel] 아마존 딜 5개 (https://camelcamelcamel.com/top_drops/feed)
+[camelcamelcamel] 아마존 딜 8개 (https://camelcamelcamel.com/top_drops/feed)
 [Reddit] 피드 실패: HTTP Error 404: Not Found
 [Reddit] 피드 실패: HTTP Error 429: Too Many Requests
 [Slickdeals] 글 25개
@@ -43,9 +43,9 @@
 [Slickdeals] 글 25개
 [Slickdeals] 아마존 딜 17개 (https://slickdeals.net/newsearch.php?q=clip%20coupon&searcha)
 [Slickdeals] 글 25개
-[Slickdeals] 아마존 딜 11개 (https://slickdeals.net/newsearch.php?q=clip%20coupon&searcha)
+[Slickdeals] 아마존 딜 12개 (https://slickdeals.net/newsearch.php?q=clip%20coupon&searcha)
 [Slickdeals] 글 25개
-[Slickdeals] 아마존 딜 21개 (https://slickdeals.net/newsearch.php?q=clip%20coupon&searcha)
+[Slickdeals] 아마존 딜 20개 (https://slickdeals.net/newsearch.php?q=clip%20coupon&searcha)
 [Slickdeals] 글 25개
 [Slickdeals] 아마존 딜 15개 (https://slickdeals.net/newsearch.php?q=50%25%20off%20code&se)
 [Slickdeals] 글 25개
@@ -55,9 +55,9 @@
 [Slickdeals] 글 25개
 [Slickdeals] 아마존 딜 0개 (https://slickdeals.net/newsearch.php?q=amazon&searcharea=dea)
 [Slickdeals] 글 25개
-[Slickdeals] 아마존 딜 24개 (https://slickdeals.net/newsearch.php?q=amazon&searcharea=dea)
+[Slickdeals] 아마존 딜 25개 (https://slickdeals.net/newsearch.php?q=amazon&searcharea=dea)
 [Slickdeals] 글 25개
-[Slickdeals] 아마존 딜 16개 (https://slickdeals.net/newsearch.php?q=amazon&searcharea=dea)
+[Slickdeals] 아마존 딜 17개 (https://slickdeals.net/newsearch.php?q=amazon&searcharea=dea)
 [Slickdeals] 글 25개
 [Slickdeals] 아마존 딜 19개 (https://slickdeals.net/newsearch.php?q=skincare%20amazon&sea)
 [Slickdeals] 글 25개
@@ -101,7 +101,7 @@
 [Slickdeals] 글 25개
 [Slickdeals] 아마존 딜 15개 (https://slickdeals.net/newsearch.php?q=bedding%20amazon&sear)
 [Slickdeals] 글 25개
-[Slickdeals] 아마존 딜 10개 (https://slickdeals.net/newsearch.php?q=cleaning%20amazon&sea)
+[Slickdeals] 아마존 딜 11개 (https://slickdeals.net/newsearch.php?q=cleaning%20amazon&sea)
 [Slickdeals] 글 25개
 [Slickdeals] 아마존 딜 17개 (https://slickdeals.net/newsearch.php?q=owala&searcharea=deal)
 [Slickdeals] 글 25개
@@ -131,7 +131,7 @@
 [Slickdeals] 글 25개
 [Slickdeals] 아마존 딜 0개 (https://slickdeals.net/newsearch.php?q=medicube&searcharea=f)
 [Slickdeals] 글 25개
-[Slickdeals] 아마존 딜 15개 (https://slickdeals.net/newsearch.php?q=cerave&searcharea=dea)
+[Slickdeals] 아마존 딜 16개 (https://slickdeals.net/newsearch.php?q=cerave&searcharea=dea)
 [Slickdeals] 글 25개
 [Slickdeals] 아마존 딜 0개 (https://slickdeals.net/newsearch.php?q=cerave&searcharea=for)
 [Slickdeals] 글 25개
@@ -280,7 +280,7 @@
 [KrazyCouponLady] 글 1700개
 [KrazyCouponLady] 아마존 딜 0개 (https://thekrazycouponlady.com/rss)
 [KrazyCouponLady] 피드 실패: HTTP Error 404: Not Found
-[RainingHotCoupons] 피드 실패: mismatched tag: line 93, column 2
+[RainingHotCoupons] 피드 실패: HTTP Error 403: Forbidden
 [DealsFinders] 글 10개
 [DealsFinders] 아마존 딜 0개 (https://dealsfinders.com/feed/)
 [TheSavvyCouple] 글 11개
@@ -298,7 +298,8 @@
 [9to5Toys] 아마존 딜 17개 (https://9to5toys.com/guides/amazon/feed/)
 [PassionForSavings] 글 35개
 [PassionForSavings] 아마존 딜 6개 (https://passionforsavings.com/feed/)
-[LivingRichWithCoupons] 피드 실패: mismatched tag: line 93, column 2
+[LivingRichWithCoupons] 글 45개
+[LivingRichWithCoupons] 아마존 딜 0개 (https://www.livingrichwithcoupons.com/feed)
 [TheFreebieGuy] 글 40개
 [TheFreebieGuy] 아마존 딜 0개 (https://thefreebieguy.com/feed/)
 [MojoSavings] 글 40개
@@ -374,21 +375,19 @@
 [Slickdeals] 글 1개
 [Slickdeals] 아마존 딜 1개 (https://slickdeals.net/newsearch.php?q=efan%20women%20sweate)
 나눠서 확인한 상품 페이지: 0개
-차트 gp/bestsellers/beauty/11057241: 52개
+차트 gp/bestsellers/beauty/11057241: 50개
+차트 빈 페이지 gp/bestsellers/beauty/11062741 (3781자)
 차트 gp/bestsellers/beauty/11062741: 50개
 차트 gp/bestsellers/grocery: 50개
-차트 빈 페이지 gp/movers-and-shakers/grocery (337308자)
-차트 빈 페이지 gp/movers-and-shakers/grocery (338433자)
-차트 빈 페이지 gp/movers-and-shakers/grocery (333587자)
+차트 빈 페이지 gp/movers-and-shakers/grocery (346679자)
+차트 빈 페이지 gp/movers-and-shakers/grocery (336902자)
+차트 빈 페이지 gp/movers-and-shakers/grocery (3781자)
 차트 gp/movers-and-shakers/grocery: 0개
-차트 빈 페이지 gp/new-releases/grocery (336696자)
+차트 빈 페이지 gp/new-releases/grocery (337016자)
+차트 빈 페이지 gp/new-releases/grocery (339128자)
 차트 빈 페이지 gp/new-releases/grocery (3781자)
-차트 빈 페이지 gp/new-releases/grocery (336743자)
 차트 gp/new-releases/grocery: 0개
-차트 빈 페이지 gp/bestsellers/grocery/16322721 (3781자)
-차트 빈 페이지 gp/bestsellers/grocery/16322721 (3781자)
-차트 빈 페이지 gp/bestsellers/grocery/16322721 (3781자)
-차트 gp/bestsellers/grocery/16322721: 0개
+차트 gp/bestsellers/grocery/16322721: 50개
 차트로 감시 목록 추가: 0개 (전체 3615개)
 짧은 링크 https://link.amazon/B0dCXK3Mv → https://www.amazon.com/dp/B00ICT8JRC/ref=cm_sw_r_as_gl_api_gl_i_C2PR739Q2H8PSB51HKXP?linkCode=ml1&tag=mikookzip-20&linkI
 [PICK] 내 추천 딜 1개
@@ -396,7 +395,7 @@
 [인스타템] 37개 중 지금 할인 중 11개
 [지켜보는 상품] 사이트에서 추가한 상품 6개
 [지켜보는 상품] 7개 중 지금 할인 중 6개
-아마존 확인: 11개 (6초), 남은 것 2489개
+아마존 확인: 8개 (14초), 남은 것 2492개
 번역 실패 (gemini-flash-latest): HTTP Error 402: Payment Required
 번역 실패 (gemini-flash-lite-latest): HTTP Error 402: Payment Required
 번역 실패 (gemini-flash-latest): HTTP Error 402: Payment Required
@@ -423,26 +422,31 @@
 번역 실패 (gemini-flash-lite-latest): HTTP Error 402: Payment Required
 번역/분류: 0개
 사이트에 보이는 딜: 93
-빠진 이유: {"지금은 할인 아님": 27, "정가 부풀리기 의심": 133, "카테고리 제외": 682, "딜 글에 정가/할인가 없음": 304, "정기배송 할인이라 제외": 15, "별점 4.0 미만 또는 리뷰 50개 미만": 219, "할인 없음": 357, "AI 판정 대기": 404, "할인 작음": 32, "트렌디하지 않은 패션": 3, "할인율 과장 의심 (70% 초과)": 2, "코드 할인 금액 모름": 2, "구린 상품 (AI 판정)": 7, "핫하지 않은 전자기기": 1, "인기 생활템 아님": 3, "중복": 1}
+빠진 이유: {"지금은 할인 아님": 27, "카테고리 제외": 677, "딜 글에 정가/할인가 없음": 303, "AI 판정 대기": 404, "정가 부풀리기 의심": 133, "정기배송 할인이라 제외": 15, "할인 없음": 356, "별점 4.0 미만 또는 리뷰 50개 미만": 217, "할인 작음": 32, "트렌디하지 않은 패션": 3, "할인율 과장 의심 (70% 초과)": 2, "코드 할인 금액 모름": 2, "구린 상품 (AI 판정)": 7, "핫하지 않은 전자기기": 1, "인기 생활템 아님": 3, "중복": 1}
 
-링크추적 601346자, 아마존 78개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20564556-13-25-oz-mccormick-organic
-링크추적 614671자, 아마존 96개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20564517-10-count-air-wick-plug-in-
-링크추적 585706자, 아마존 48개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20553498-79-99-crkd-nitro-deck-2-ha
-링크추적 620009자, 아마존 18개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20556372-60-count-ekobrit-baby-bott
-링크추적 757038자, 아마존 36개 ['amazon.com', 'amazon.com']: https://slickdeals.net/f/20501745-3-pc-ytl-women-s-quilted-p
-링크추적 583076자, 아마존 18개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20519988-8-oz-drunk-elephant-t-l-c-
-링크추적 601930자, 아마존 78개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20537259-1-oz-neutrogena-rapid-wrin
-링크추적 572447자, 아마존 18개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20556375-xcutting-women-s-wireless-
-링크추적 617942자, 아마존 0개 []: https://slickdeals.net/f/20546736-21-99-galvanized-raised-ga
-링크추적 687540자, 아마존 18개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20511333-s-s-ac-12-55-acqua-panna-n
-링크추적 403: https://dealsfinders.com/national-tree-6-foot-pre-lit-flocked-christma
+링크추적 567561자, 아마존 18개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20564604-middle-earth-theatrical-co
+링크추적 587592자, 아마존 28개 ['amazon.com', 'amazon.com']: https://slickdeals.net/f/20564598-warrior-cats-clans-of-the-
+링크추적 570058자, 아마존 18개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20564592-256-pc-craftsman-sae-metri
+링크추적 570413자, 아마존 18개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20564583-samsung-galaxy-smarttag3-w
+링크추적 577527자, 아마존 30개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20553552-select-accounts-igloo-star
+링크추적 583147자, 아마존 48개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20553498-79-99-crkd-nitro-deck-2-ha
+링크추적 617248자, 아마존 18개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20556372-60-count-ekobrit-baby-bott
+링크추적 754300자, 아마존 36개 ['amazon.com', 'amazon.com']: https://slickdeals.net/f/20501745-3-pc-ytl-women-s-quilted-p
+링크추적 580421자, 아마존 18개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20519988-8-oz-drunk-elephant-t-l-c-
+링크추적 599147자, 아마존 78개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20537259-1-oz-neutrogena-rapid-wrin
+링크추적 569651자, 아마존 18개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20556375-xcutting-women-s-wireless-
+링크추적 615107자, 아마존 0개 []: https://slickdeals.net/f/20546736-21-99-galvanized-raised-ga
+링크추적 684994자, 아마존 18개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20511333-s-s-ac-12-55-acqua-panna-n
+링크추적 403: https://dealsfinders.com/resparked-engraving-pen-cordless-amazon-deal/
+링크추적 403: https://dealsfinders.com/ninja-creami-ice-cream-maker-deal/
+링크추적 403: https://dealsfinders.com/ugg-euphoria-throw-blanket-sale-amazon/
+링크추적 403: https://dealsfinders.com/sipaya-womens-mock-high-neck-silk-satin-dress
 
 아마존 언급했지만 상품번호 못 찾은 글:
+DealNews: Tineco Carpet One Spot DualHeat Spot Cleaner for $190 + free | https://www.dealnews.com/products/Tineco/Tineco-Carpet-One-Spot-Dual-Heat-Spot-Cleaner/560680.html?iref=rss
 DealNews: SenseRobot AI Chess Robot for $629 + free shipping | https://www.dealnews.com/Sense-Robot-AI-Chess-Robot-for-629-free-shipping/22437811.html?iref=rss
 DealNews: Amazon Holiday Sale: Up to 55% off + free shipping w/ Prime | https://www.dealnews.com/Amazon-Holiday-Sale-Up-to-55-off-free-shipping-w-Prime/22455423.html?iref=rss
 DealNews: Coffee Gator 6-Cup Moka Pot Stovetop Espresso Maker for $18  | https://www.dealnews.com/products/Coffee-Gator/Coffee-Gator-6-Cup-Moka-Pot-Stovetop-Espresso-Maker/467042.html?iref=rss
 DealNews: Samsung Essential G3 27" 1080p 144Hz IPS Curved Gaming Monit | https://www.dealnews.com/Samsung-Essential-G3-27-1080-p-144-Hz-IPS-Curved-Gaming-Monitor-for-110-free-shipping/22522819.
 DealNews: DJI Flip 4K Drone w/ RC 2 Controller for $449 + free shippin | https://www.dealnews.com/DJI-Flip-4-K-Drone-w-RC-2-Controller-for-449-free-shipping/22522818.html?iref=rss
 DealNews: Sugelary 5-oz. Mold Stain Cleaner Gel for $7.64 via Sub. & S | https://www.dealnews.com/Sugelary-5-oz-Mold-Stain-Cleaner-Gel-for-7-64-via-Sub-Save-free-shipping-w-Prime/22522806.html?
-DealNews: Pyle Passive Direct Injection Audio Box for $18 + free shipp | https://www.dealnews.com/Pyle-Passive-Direct-Injection-Audio-Box-for-18-free-shipping-w-Prime/22522805.html?iref=rss
-DealNews: Memoket Gem AI Note Taker – Last-Minute Christmas Gift Deal  | https://www.dealnews.com/products/Memoket/Memoket-Gem-Wearable-AI-Voice-Recorder/563722.html?iref=rss
