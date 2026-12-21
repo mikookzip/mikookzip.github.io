@@ -1,17 +1,17 @@
 [Slickdeals] 글 25개
-[Slickdeals] 아마존 딜 15개 (https://slickdeals.net/newsearch.php?mode=frontpage&searchar)
+[Slickdeals] 아마존 딜 16개 (https://slickdeals.net/newsearch.php?mode=frontpage&searchar)
 [Slickdeals] 글 25개
 [Slickdeals] 아마존 딜 19개 (https://slickdeals.net/newsearch.php?q=amazon&searcharea=dea)
-[DealNews] 글 50개
+[DealNews] 글 49개
 [DealNews] 아마존 딜 1개 (https://www.dealnews.com/?rss=1)
 [camelcamelcamel] 글 20개
-[camelcamelcamel] 아마존 딜 5개 (https://camelcamelcamel.com/top_drops/feed)
+[camelcamelcamel] 아마존 딜 4개 (https://camelcamelcamel.com/top_drops/feed)
 [Reddit] 피드 실패: HTTP Error 404: Not Found
 [Reddit] 피드 실패: HTTP Error 429: Too Many Requests
 [Slickdeals] 글 25개
 [Slickdeals] 아마존 딜 8개 (https://slickdeals.net/newsearch.php?mode=popdeals&searchare)
 [Slickdeals] 글 25개
-[Slickdeals] 아마존 딜 20개 (https://slickdeals.net/newsearch.php?q=promo%20code&searchar)
+[Slickdeals] 아마존 딜 22개 (https://slickdeals.net/newsearch.php?q=promo%20code&searchar)
 [Slickdeals] 글 25개
 [Slickdeals] 아마존 딜 10개 (https://slickdeals.net/newsearch.php?q=promo%20code&searchar)
 [Slickdeals] 글 25개
@@ -57,7 +57,7 @@
 [Slickdeals] 글 25개
 [Slickdeals] 아마존 딜 9개 (https://slickdeals.net/newsearch.php?q=amazon&searcharea=dea)
 [Slickdeals] 글 25개
-[Slickdeals] 아마존 딜 16개 (https://slickdeals.net/newsearch.php?q=amazon&searcharea=dea)
+[Slickdeals] 아마존 딜 15개 (https://slickdeals.net/newsearch.php?q=amazon&searcharea=dea)
 [Slickdeals] 글 25개
 [Slickdeals] 아마존 딜 20개 (https://slickdeals.net/newsearch.php?q=skincare%20amazon&sea)
 [Slickdeals] 글 25개
@@ -87,9 +87,9 @@
 [Slickdeals] 글 25개
 [Slickdeals] 아마존 딜 21개 (https://slickdeals.net/newsearch.php?q=men%27s%20amazon&sear)
 [Slickdeals] 글 25개
-[Slickdeals] 아마존 딜 15개 (https://slickdeals.net/newsearch.php?q=dress%20amazon&search)
+[Slickdeals] 아마존 딜 14개 (https://slickdeals.net/newsearch.php?q=dress%20amazon&search)
 [Slickdeals] 글 25개
-[Slickdeals] 아마존 딜 16개 (https://slickdeals.net/newsearch.php?q=jacket%20amazon&searc)
+[Slickdeals] 아마존 딜 17개 (https://slickdeals.net/newsearch.php?q=jacket%20amazon&searc)
 [Slickdeals] 글 25개
 [Slickdeals] 아마존 딜 15개 (https://slickdeals.net/newsearch.php?q=sneakers%20amazon&sea)
 [Slickdeals] 글 25개
@@ -97,9 +97,9 @@
 [Slickdeals] 글 25개
 [Slickdeals] 아마존 딜 19개 (https://slickdeals.net/newsearch.php?q=home%20amazon&searcha)
 [Slickdeals] 글 25개
-[Slickdeals] 아마존 딜 18개 (https://slickdeals.net/newsearch.php?q=storage%20amazon&sear)
+[Slickdeals] 아마존 딜 17개 (https://slickdeals.net/newsearch.php?q=storage%20amazon&sear)
 [Slickdeals] 글 25개
-[Slickdeals] 아마존 딜 17개 (https://slickdeals.net/newsearch.php?q=bedding%20amazon&sear)
+[Slickdeals] 아마존 딜 16개 (https://slickdeals.net/newsearch.php?q=bedding%20amazon&sear)
 [Slickdeals] 글 25개
 [Slickdeals] 아마존 딜 13개 (https://slickdeals.net/newsearch.php?q=cleaning%20amazon&sea)
 [Slickdeals] 글 25개
@@ -308,7 +308,7 @@
 [BensBargains] 아마존 딜 0개 (https://www.bensbargains.com/rss/)
 [DealNews] 글 25개
 [DealNews] 아마존 딜 0개 (https://www.dealnews.com/c142/Health-Beauty/?rss=1)
-[DealNews] 글 39개
+[DealNews] 글 40개
 [DealNews] 아마존 딜 0개 (https://www.dealnews.com/c202/Clothing-Accessories/?rss=1)
 [DealNews] 글 29개
 [DealNews] 아마존 딜 0개 (https://www.dealnews.com/c196/Home-Garden/?rss=1)
@@ -375,28 +375,22 @@
 [Slickdeals] 글 25개
 [Slickdeals] 아마존 딜 13개 (https://slickdeals.net/newsearch.php?q=pumpkin%20spice&searc)
 나눠서 확인한 상품 페이지: 0개
-차트 빈 페이지 gp/movers-and-shakers/beauty (3781자)
+차트 빈 페이지 gp/movers-and-shakers/beauty (357428자)
 차트 빈 페이지 gp/movers-and-shakers/beauty (3781자)
 차트 빈 페이지 gp/movers-and-shakers/beauty (3781자)
 차트 gp/movers-and-shakers/beauty: 0개
-차트 빈 페이지 gp/new-releases/beauty (3781자)
-차트 빈 페이지 gp/new-releases/beauty (3781자)
-차트 빈 페이지 gp/new-releases/beauty (3781자)
-차트 gp/new-releases/beauty: 0개
+차트 gp/new-releases/beauty: 50개
 차트 빈 페이지 gp/bestsellers/beauty/11060451 (3781자)
 차트 빈 페이지 gp/bestsellers/beauty/11060451 (3781자)
-차트 빈 페이지 gp/bestsellers/beauty/11060451 (3781자)
-차트 gp/bestsellers/beauty/11060451: 0개
-차트 빈 페이지 gp/movers-and-shakers/beauty/11060451 (354316자)
-차트 빈 페이지 gp/movers-and-shakers/beauty/11060451 (356218자)
+차트 gp/bestsellers/beauty/11060451: 50개
 차트 빈 페이지 gp/movers-and-shakers/beauty/11060451 (3781자)
+차트 빈 페이지 gp/movers-and-shakers/beauty/11060451 (355726자)
+차트 빈 페이지 gp/movers-and-shakers/beauty/11060451 (356455자)
 차트 gp/movers-and-shakers/beauty/11060451: 0개
-차트 빈 페이지 gp/bestsellers/beauty/11058281 (3781자)
-차트 gp/bestsellers/beauty/11058281: 50개
+차트 gp/bestsellers/beauty/11058281: 52개
 차트 빈 페이지 gp/bestsellers/beauty/11057241 (3781자)
 차트 빈 페이지 gp/bestsellers/beauty/11057241 (3781자)
-차트 빈 페이지 gp/bestsellers/beauty/11057241 (3781자)
-차트 gp/bestsellers/beauty/11057241: 0개
+차트 gp/bestsellers/beauty/11057241: 52개
 차트로 감시 목록 추가: 0개 (전체 3736개)
 짧은 링크 https://link.amazon/B0dCXK3Mv → https://www.amazon.com/dp/B00ICT8JRC/ref=cm_sw_r_as_gl_api_gl_i_C2PR739Q2H8PSB51HKXP?linkCode=ml1&tag=mikookzip-20&linkI
 [PICK] 내 추천 딜 1개
@@ -404,7 +398,7 @@
 [인스타템] 37개 중 지금 할인 중 11개
 [지켜보는 상품] 사이트에서 추가한 상품 6개
 [지켜보는 상품] 7개 중 지금 할인 중 6개
-아마존 확인: 13개 (8초), 남은 것 2487개
+아마존 확인: 7개 (9초), 남은 것 2493개
 번역 실패 (gemini-flash-latest): HTTP Error 402: Payment Required
 번역 실패 (gemini-flash-lite-latest): HTTP Error 402: Payment Required
 번역 실패 (gemini-flash-latest): HTTP Error 402: Payment Required
@@ -431,25 +425,33 @@
 번역 실패 (gemini-flash-lite-latest): HTTP Error 402: Payment Required
 번역/분류: 0개
 사이트에 보이는 딜: 80
-빠진 이유: {"지금은 할인 아님": 27, "딜 글에 정가/할인가 없음": 198, "카테고리 제외": 650, "AI 판정 대기": 358, "정기배송 할인이라 제외": 11, "할인 작음": 35, "할인 없음": 386, "별점 4.0 미만 또는 리뷰 50개 미만": 291, "정가 부풀리기 의심": 116, "인기 생활템 아님": 3, "구린 상품 (AI 판정)": 4, "할인율 과장 의심 (70% 초과)": 2, "코드 할인 금액 모름": 3, "트렌디하지 않은 패션": 2, "핫하지 않은 전자기기": 1}
+빠진 이유: {"지금은 할인 아님": 27, "카테고리 제외": 642, "딜 글에 정가/할인가 없음": 197, "AI 판정 대기": 355, "정기배송 할인이라 제외": 12, "할인 작음": 36, "정가 부풀리기 의심": 116, "할인 없음": 383, "별점 4.0 미만 또는 리뷰 50개 미만": 289, "인기 생활템 아님": 3, "구린 상품 (AI 판정)": 4, "할인율 과장 의심 (70% 초과)": 2, "코드 할인 금액 모름": 3, "트렌디하지 않은 패션": 2, "핫하지 않은 전자기기": 1}
 
-링크추적 1012764자, 아마존 21개 ['amazon.com', 'amazon.com']: https://slickdeals.net/f/20537298-longbay-men-s-memory-foam-
-링크추적 575437자, 아마존 18개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20568078-fractal-design-pop-xl-air-
-링크추적 565559자, 아마존 15개 ['amazon.com/dp/B0GHH3V...uage=en_US', 'amazon.com/dp/B0GHH3V...uage=en_US']: https://slickdeals.net/f/20568072-mccormick-finishing-salt-h
-링크추적 569860자, 아마존 18개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20568057-longbay-memory-foam-slippe
-링크추적 569020자, 아마존 18개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20568051-yeti-tundra-35-hard-cooler
-링크추적 562691자, 아마존 15개 ['amazon.com/dp/B0B8XRT...uage=en_US', 'amazon.com/dp/B0B8XRT...uage=en_US']: https://slickdeals.net/f/20568036-it-s-delish-gourmet-carame
-링크추적 618824자, 아마존 18개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20550000-asiilovi-bluetooth-beanie-
-링크추적 571788자, 아마존 18개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20568096-little-tikes-first-dishwas
+링크추적 1053259자, 아마존 30개 ['amazon.com', 'amazon.com']: https://slickdeals.net/f/20492052-12-makefit-filtered-rainfa
+링크추적 914753자, 아마존 18개 ['amazon.com', 'amazon.com']: https://slickdeals.net/f/20536185-ultrean-travel-luggage-sca
+링크추적 1017070자, 아마존 21개 ['amazon.com', 'amazon.com']: https://slickdeals.net/f/20537298-longbay-men-s-memory-foam-
+링크추적 757682자, 아마존 17개 ['amazon.com', 'amazon.com']: https://slickdeals.net/f/20567454-48-pack-orvelle-redenbache
+링크추적 400: https://slickdeals.net/f/20565657-ugreen-14-in-1-usb-c-docking-station
+링크추적 595586자, 아마존 54개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20568117-funwater-10-8-inflatable-s
+링크추적 616644자, 아마존 18개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20568096-little-tikes-first-dishwas
+링크추적 577376자, 아마존 18개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20568078-fractal-design-pop-xl-air-
+링크추적 567457자, 아마존 15개 ['amazon.com/dp/B0GHH3V...uage=en_US', 'amazon.com/dp/B0GHH3V...uage=en_US']: https://slickdeals.net/f/20568072-mccormick-finishing-salt-h
+링크추적 572964자, 아마존 18개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20568057-longbay-memory-foam-slippe
+링크추적 572122자, 아마존 18개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20568051-yeti-tundra-35-hard-cooler
+링크추적 607463자, 아마존 15개 ['amazon.com/dp/B0B8XRT...uage=en_US', 'amazon.com/dp/B0B8XRT...uage=en_US']: https://slickdeals.net/f/20568036-it-s-delish-gourmet-carame
+링크추적 926845자, 아마존 0개 []: https://www.dealnews.com/128-Piece-Anti-Gravity-Electric-Tra
+링크추적 622228자, 아마존 18개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20550000-asiilovi-bluetooth-beanie-
+링크추적 588389자, 아마존 45개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20568123-btfbm-women-s-sleeveless-v
+링크추적 403: https://dealsfinders.com/timberland-mens-waterproof-chukka-boot/
 링크추적 403: https://dealsfinders.com/5-in-1-baby-bottle-organizer/
 링크추적 403: https://dealsfinders.com/lepunuo-wide-leg-harem-pants-amazon-deal/
 
 아마존 언급했지만 상품번호 못 찾은 글:
+Slickdeals: UGREEN 14-in-1 USB-C Docking Station w/ Triple 4K Monitor Ou | https://slickdeals.net/f/20565657-ugreen-14-in-1-usb-c-docking-station-w-triple-4k-monitor-output-100w-charging-99-99-fr
+DealNews: 128-Piece Anti-Gravity Electric Train Set for $30 + free shi | https://www.dealnews.com/128-Piece-Anti-Gravity-Electric-Train-Set-for-30-free-shipping-w-Prime/22526426.html?iref=rss
 DealNews: 15.6" 1080p IPS Triple Portable Monitor for $189 + free ship | https://www.dealnews.com/15-6-1080-p-IPS-Triple-Portable-Monitor-for-189-free-shipping/22526378.html?iref=rss
 DealNews: 17" Heavy Duty Roasting Pan with Rack for $36 + free shippin | https://www.dealnews.com/17-Heavy-Duty-Roasting-Pan-with-Rack-for-36-free-shipping/22501040.html?iref=rss
 DealNews: WDFUT 11" 128GB Android Tablet Bundle w/ Keyboard & Case for | https://www.dealnews.com/products/WDFUT/WDFUT-11-128-GB-Android-Tablet-with-Keyboard/570898.html?iref=rss
 DealNews: SenseRobot AI Chess Robot for $629 + free shipping | https://www.dealnews.com/Sense-Robot-AI-Chess-Robot-for-629-free-shipping/22437811.html?iref=rss
 DealNews: Yeti Roadie 8 Hard Cooler for $107 + free shipping | https://www.dealnews.com/Yeti-Roadie-8-Hard-Cooler-for-107-free-shipping/22526326.html?iref=rss
 DealNews: Jaszdot 32" Touch Screen Kiosk for $769 + free shipping | https://www.dealnews.com/products/Jaszdot/Jaszdot-32-Touch-Screen-Kiosk/572149.html?iref=rss
-DealNews: Apple AirPods Max 2 for $399 + free shipping | https://www.dealnews.com/products/Apple/Apple-Air-Pods-Max-2/498076.html?iref=rss
-DealNews: Magnetic Levitating Desk Globe for $42 + free shipping | https://www.dealnews.com/products/Freeze2-Trim/Magnetic-Levitating-Desk-Globe/572083.html?iref=rss
