@@ -2,14 +2,14 @@
 [Slickdeals] 아마존 딜 5개 (https://slickdeals.net/newsearch.php?mode=frontpage&searchar)
 [Slickdeals] 글 25개
 [Slickdeals] 아마존 딜 21개 (https://slickdeals.net/newsearch.php?q=amazon&searcharea=dea)
-[DealNews] 글 50개
+[DealNews] 글 49개
 [DealNews] 아마존 딜 0개 (https://www.dealnews.com/?rss=1)
 [camelcamelcamel] 글 20개
-[camelcamelcamel] 아마존 딜 3개 (https://camelcamelcamel.com/top_drops/feed)
+[camelcamelcamel] 아마존 딜 4개 (https://camelcamelcamel.com/top_drops/feed)
 [Reddit] 피드 실패: HTTP Error 404: Not Found
 [Reddit] 피드 실패: HTTP Error 429: Too Many Requests
 [Slickdeals] 글 25개
-[Slickdeals] 아마존 딜 13개 (https://slickdeals.net/newsearch.php?mode=popdeals&searchare)
+[Slickdeals] 아마존 딜 5개 (https://slickdeals.net/newsearch.php?mode=popdeals&searchare)
 [Slickdeals] 글 25개
 [Slickdeals] 아마존 딜 19개 (https://slickdeals.net/newsearch.php?q=promo%20code&searchar)
 [Slickdeals] 글 25개
@@ -17,7 +17,7 @@
 [Slickdeals] 글 25개
 [Slickdeals] 아마존 딜 9개 (https://slickdeals.net/newsearch.php?q=promo%20code&searchar)
 [Slickdeals] 글 25개
-[Slickdeals] 아마존 딜 1개 (https://slickdeals.net/newsearch.php?q=code&searcharea=deals)
+[Slickdeals] 아마존 딜 0개 (https://slickdeals.net/newsearch.php?q=code&searcharea=deals)
 [Slickdeals] 글 25개
 [Slickdeals] 아마존 딜 4개 (https://slickdeals.net/newsearch.php?q=code&searcharea=deals)
 [Slickdeals] 글 25개
@@ -35,13 +35,13 @@
 [Slickdeals] 글 25개
 [Slickdeals] 아마존 딜 24개 (https://slickdeals.net/newsearch.php?q=w/%20code&searcharea=)
 [Slickdeals] 글 25개
-[Slickdeals] 아마존 딜 21개 (https://slickdeals.net/newsearch.php?q=amazon%20code&searcha)
+[Slickdeals] 아마존 딜 22개 (https://slickdeals.net/newsearch.php?q=amazon%20code&searcha)
 [Slickdeals] 글 25개
 [Slickdeals] 아마존 딜 25개 (https://slickdeals.net/newsearch.php?q=amazon%20code&searcha)
 [Slickdeals] 글 25개
 [Slickdeals] 아마존 딜 24개 (https://slickdeals.net/newsearch.php?q=amazon%20code&searcha)
 [Slickdeals] 글 25개
-[Slickdeals] 아마존 딜 15개 (https://slickdeals.net/newsearch.php?q=clip%20coupon&searcha)
+[Slickdeals] 아마존 딜 16개 (https://slickdeals.net/newsearch.php?q=clip%20coupon&searcha)
 [Slickdeals] 글 25개
 [Slickdeals] 아마존 딜 15개 (https://slickdeals.net/newsearch.php?q=clip%20coupon&searcha)
 [Slickdeals] 글 25개
@@ -51,13 +51,13 @@
 [Slickdeals] 글 25개
 [Slickdeals] 아마존 딜 15개 (https://slickdeals.net/newsearch.php?q=50%25%20off%20code&se)
 [Slickdeals] 글 25개
-[Slickdeals] 아마존 딜 7개 (https://slickdeals.net/newsearch.php?q=50%25%20off%20code&se)
+[Slickdeals] 아마존 딜 8개 (https://slickdeals.net/newsearch.php?q=50%25%20off%20code&se)
 [Slickdeals] 글 25개
-[Slickdeals] 아마존 딜 0개 (https://slickdeals.net/newsearch.php?q=amazon&searcharea=dea)
+[Slickdeals] 아마존 딜 1개 (https://slickdeals.net/newsearch.php?q=amazon&searcharea=dea)
 [Slickdeals] 글 25개
-[Slickdeals] 아마존 딜 16개 (https://slickdeals.net/newsearch.php?q=amazon&searcharea=dea)
+[Slickdeals] 아마존 딜 15개 (https://slickdeals.net/newsearch.php?q=amazon&searcharea=dea)
 [Slickdeals] 글 25개
-[Slickdeals] 아마존 딜 20개 (https://slickdeals.net/newsearch.php?q=amazon&searcharea=dea)
+[Slickdeals] 아마존 딜 21개 (https://slickdeals.net/newsearch.php?q=amazon&searcharea=dea)
 [Slickdeals] 글 25개
 [Slickdeals] 아마존 딜 19개 (https://slickdeals.net/newsearch.php?q=skincare%20amazon&sea)
 [Slickdeals] 글 25개
@@ -69,23 +69,23 @@
 [Slickdeals] 글 25개
 [Slickdeals] 아마존 딜 17개 (https://slickdeals.net/newsearch.php?q=serum%20amazon&search)
 [Slickdeals] 글 25개
-[Slickdeals] 아마존 딜 15개 (https://slickdeals.net/newsearch.php?q=makeup%20amazon&searc)
+[Slickdeals] 아마존 딜 16개 (https://slickdeals.net/newsearch.php?q=makeup%20amazon&searc)
 [Slickdeals] 글 25개
 [Slickdeals] 아마존 딜 17개 (https://slickdeals.net/newsearch.php?q=hair%20amazon&searcha)
 [Slickdeals] 글 25개
 [Slickdeals] 아마존 딜 17개 (https://slickdeals.net/newsearch.php?q=beauty%20amazon&searc)
 [Slickdeals] 글 25개
-[Slickdeals] 아마존 딜 23개 (https://slickdeals.net/newsearch.php?q=snack%20amazon&search)
+[Slickdeals] 아마존 딜 24개 (https://slickdeals.net/newsearch.php?q=snack%20amazon&search)
 [Slickdeals] 글 25개
 [Slickdeals] 아마존 딜 19개 (https://slickdeals.net/newsearch.php?q=grocery%20amazon&sear)
 [Slickdeals] 글 25개
-[Slickdeals] 아마존 딜 20개 (https://slickdeals.net/newsearch.php?q=coffee%20amazon&searc)
+[Slickdeals] 아마존 딜 21개 (https://slickdeals.net/newsearch.php?q=coffee%20amazon&searc)
 [Slickdeals] 글 25개
-[Slickdeals] 아마존 딜 16개 (https://slickdeals.net/newsearch.php?q=protein%20amazon&sear)
+[Slickdeals] 아마존 딜 17개 (https://slickdeals.net/newsearch.php?q=protein%20amazon&sear)
 [Slickdeals] 글 25개
 [Slickdeals] 아마존 딜 9개 (https://slickdeals.net/newsearch.php?q=women%27s%20amazon&se)
 [Slickdeals] 글 25개
-[Slickdeals] 아마존 딜 18개 (https://slickdeals.net/newsearch.php?q=men%27s%20amazon&sear)
+[Slickdeals] 아마존 딜 20개 (https://slickdeals.net/newsearch.php?q=men%27s%20amazon&sear)
 [Slickdeals] 글 25개
 [Slickdeals] 아마존 딜 10개 (https://slickdeals.net/newsearch.php?q=dress%20amazon&search)
 [Slickdeals] 글 25개
@@ -233,7 +233,7 @@
 [Slickdeals] 글 4개
 [Slickdeals] 아마존 딜 3개 (https://slickdeals.net/newsearch.php?q=crz%20yoga&searcharea)
 [Slickdeals] 글 25개
-[Slickdeals] 아마존 딜 13개 (https://slickdeals.net/newsearch.php?q=amazon%20essentials&s)
+[Slickdeals] 아마존 딜 12개 (https://slickdeals.net/newsearch.php?q=amazon%20essentials&s)
 [Slickdeals] 글 25개
 [Slickdeals] 아마존 딜 18개 (https://slickdeals.net/newsearch.php?q=hanes&searcharea=deal)
 [Slickdeals] 글 25개
@@ -259,13 +259,13 @@
 [Slickdeals] 글 25개
 [Slickdeals] 아마존 딜 0개 (https://slickdeals.net/newsearch.php?q=coupon%20code%20amazo)
 [Slickdeals] 글 25개
-[Slickdeals] 아마존 딜 4개 (https://slickdeals.net/newsearch.php?q=amazon%20promo&search)
+[Slickdeals] 아마존 딜 5개 (https://slickdeals.net/newsearch.php?q=amazon%20promo&search)
 [Slickdeals] 글 25개
 [Slickdeals] 아마존 딜 3개 (https://slickdeals.net/newsearch.php?q=amazon%20promo&search)
 [Slickdeals] 글 25개
-[Slickdeals] 아마존 딜 12개 (https://slickdeals.net/newsearch.php?q=amazon%20promo&search)
+[Slickdeals] 아마존 딜 14개 (https://slickdeals.net/newsearch.php?q=amazon%20promo&search)
 [Slickdeals] 글 25개
-[Slickdeals] 아마존 딜 0개 (https://slickdeals.net/newsearch.php?q=promo%20code&forumcho)
+[Slickdeals] 아마존 딜 1개 (https://slickdeals.net/newsearch.php?q=promo%20code&forumcho)
 [Slickdeals] 글 25개
 [Slickdeals] 아마존 딜 0개 (https://slickdeals.net/newsearch.php?q=promo%20code&forumcho)
 [Slickdeals] 글 25개
@@ -280,7 +280,7 @@
 [KrazyCouponLady] 글 1700개
 [KrazyCouponLady] 아마존 딜 0개 (https://thekrazycouponlady.com/rss)
 [KrazyCouponLady] 피드 실패: HTTP Error 404: Not Found
-[RainingHotCoupons] 피드 실패: mismatched tag: line 93, column 2
+[RainingHotCoupons] 피드 실패: HTTP Error 403: Forbidden
 [DealsFinders] 글 10개
 [DealsFinders] 아마존 딜 0개 (https://dealsfinders.com/feed/)
 [TheSavvyCouple] 글 11개
@@ -293,100 +293,105 @@
 [FrugalBuzz] 아마존 딜 0개 (https://www.frugalbuzz.com/feed/)
 [Kollel Budget] 피드 실패: HTTP Error 403: Forbidden
 [9to5Toys] 글 50개
-짧은 링크 https://link.amazon/B0gu6kTL1 → https://www.amazon.com/stores/page/D9E2B962-DE45-414E-A4C8-C88C33C89584?linkCode=sl2&tag=toysrein-20&linkId=f32ba1b57c33
 [9to5Toys] 아마존 딜 15개 (https://9to5toys.com/feed/)
 [9to5Toys] 글 50개
 [9to5Toys] 아마존 딜 21개 (https://9to5toys.com/guides/amazon/feed/)
 [PassionForSavings] 글 35개
 [PassionForSavings] 아마존 딜 4개 (https://passionforsavings.com/feed/)
-[LivingRichWithCoupons] 피드 실패: mismatched tag: line 93, column 2
+[LivingRichWithCoupons] 글 45개
+[LivingRichWithCoupons] 아마존 딜 0개 (https://www.livingrichwithcoupons.com/feed)
 [TheFreebieGuy] 글 40개
 [TheFreebieGuy] 아마존 딜 0개 (https://thefreebieguy.com/feed/)
 [MojoSavings] 글 40개
 [MojoSavings] 아마존 딜 40개 (https://www.mojosavings.com/feed)
 [BensBargains] 글 20개
 [BensBargains] 아마존 딜 0개 (https://www.bensbargains.com/rss/)
-[DealNews] 글 25개
+[DealNews] 글 27개
 [DealNews] 아마존 딜 0개 (https://www.dealnews.com/c142/Health-Beauty/?rss=1)
-[DealNews] 글 45개
+[DealNews] 글 46개
 [DealNews] 아마존 딜 0개 (https://www.dealnews.com/c202/Clothing-Accessories/?rss=1)
-[DealNews] 글 32개
+[DealNews] 글 34개
 [DealNews] 아마존 딜 1개 (https://www.dealnews.com/c196/Home-Garden/?rss=1)
 [DealNews] 글 45개
 [DealNews] 아마존 딜 0개 (https://www.dealnews.com/s313/Amazon/?rss=1)
 [Slickdeals] 글 25개
-[Slickdeals] 아마존 딜 0개 (https://slickdeals.net/newsearch.php?q=nike%20dunk&searchare)
+[Slickdeals] 아마존 딜 1개 (https://slickdeals.net/newsearch.php?q=amazon%20essentials%2)
 [Slickdeals] 글 25개
-[Slickdeals] 아마존 딜 1개 (https://slickdeals.net/newsearch.php?q=nike%20women&searchar)
+[Slickdeals] 아마존 딜 9개 (https://slickdeals.net/newsearch.php?q=women%20baggy%20jeans)
 [Slickdeals] 글 25개
-[Slickdeals] 아마존 딜 2개 (https://slickdeals.net/newsearch.php?q=new%20balance%20530&s)
-[Slickdeals] 글 15개
-[Slickdeals] 아마존 딜 1개 (https://slickdeals.net/newsearch.php?q=new%20balance%209060&)
+[Slickdeals] 아마존 딜 20개 (https://slickdeals.net/newsearch.php?q=women%20cropped%20car)
 [Slickdeals] 글 25개
-[Slickdeals] 아마존 딜 6개 (https://slickdeals.net/newsearch.php?q=ugg%20tasman&searchar)
+[Slickdeals] 아마존 딜 2개 (https://slickdeals.net/newsearch.php?q=women%20barrel%20jean)
 [Slickdeals] 글 25개
-[Slickdeals] 아마존 딜 2개 (https://slickdeals.net/newsearch.php?q=ugg%20classic%20mini&)
-[Slickdeals] 글 5개
-[Slickdeals] 아마존 딜 1개 (https://slickdeals.net/newsearch.php?q=ugg%20tazz&searcharea)
+[Slickdeals] 아마존 딜 15개 (https://slickdeals.net/newsearch.php?q=women%20ballet%20flat)
 [Slickdeals] 글 25개
-[Slickdeals] 아마존 딜 4개 (https://slickdeals.net/newsearch.php?q=crocs%20classic&searc)
+[Slickdeals] 아마존 딜 0개 (https://slickdeals.net/newsearch.php?q=women%20mary%20jane%2)
 [Slickdeals] 글 25개
-[Slickdeals] 아마존 딜 10개 (https://slickdeals.net/newsearch.php?q=birkenstock%20boston&)
+[Slickdeals] 아마존 딜 19개 (https://slickdeals.net/newsearch.php?q=women%20shoulder%20ba)
 [Slickdeals] 글 25개
-[Slickdeals] 아마존 딜 2개 (https://slickdeals.net/newsearch.php?q=hoka%20women&searchar)
+[Slickdeals] 아마존 딜 0개 (https://slickdeals.net/newsearch.php?q=women%20puffer%20jack)
 [Slickdeals] 글 25개
-[Slickdeals] 아마존 딜 6개 (https://slickdeals.net/newsearch.php?q=columbia%20fleece%20w)
+[Slickdeals] 아마존 딜 1개 (https://slickdeals.net/newsearch.php?q=women%20quarter%20zip)
 [Slickdeals] 글 25개
-[Slickdeals] 아마존 딜 7개 (https://slickdeals.net/newsearch.php?q=the%20north%20face%20)
+[Slickdeals] 아마존 딜 14개 (https://slickdeals.net/newsearch.php?q=claw%20clip&searchare)
 [Slickdeals] 글 25개
-[Slickdeals] 아마존 딜 0개 (https://slickdeals.net/newsearch.php?q=free%20people&searcha)
+[Slickdeals] 아마존 딜 11개 (https://slickdeals.net/newsearch.php?q=gold%20hoop%20earring)
 [Slickdeals] 글 25개
-[Slickdeals] 아마존 딜 5개 (https://slickdeals.net/newsearch.php?q=carhartt%20beanie&sea)
+[Slickdeals] 아마존 딜 11개 (https://slickdeals.net/newsearch.php?q=stanley%20quencher&se)
 [Slickdeals] 글 25개
-[Slickdeals] 아마존 딜 9개 (https://slickdeals.net/newsearch.php?q=carhartt%20jacket&sea)
-[Slickdeals] 글 2개
-[Slickdeals] 아마존 딜 0개 (https://slickdeals.net/newsearch.php?q=crz%20yoga%20leggings)
-[Slickdeals] 글 0개
-[Slickdeals] 아마존 딜 0개 (https://slickdeals.net/newsearch.php?q=crz%20yoga%20butterlu)
-[Slickdeals] 글 2개
-[Slickdeals] 아마존 딜 2개 (https://slickdeals.net/newsearch.php?q=colorfulkoala%20leggi)
-[Slickdeals] 글 1개
-[Slickdeals] 아마존 딜 1개 (https://slickdeals.net/newsearch.php?q=ododos%20women&search)
-[Slickdeals] 글 1개
-[Slickdeals] 아마존 딜 1개 (https://slickdeals.net/newsearch.php?q=sunzel%20flare%20legg)
-[Slickdeals] 글 10개
-[Slickdeals] 아마존 딜 9개 (https://slickdeals.net/newsearch.php?q=baleaf%20women&search)
-[Slickdeals] 글 4개
-[Slickdeals] 아마존 딜 4개 (https://slickdeals.net/newsearch.php?q=prettygarden%20sweate)
+[Slickdeals] 아마존 딜 4개 (https://slickdeals.net/newsearch.php?q=stanley%20iceflow&sea)
 [Slickdeals] 글 25개
-[Slickdeals] 아마존 딜 22개 (https://slickdeals.net/newsearch.php?q=anrabess%20women&sear)
-[Slickdeals] 글 12개
-[Slickdeals] 아마존 딜 12개 (https://slickdeals.net/newsearch.php?q=dokotoo%20women&searc)
-[Slickdeals] 글 4개
-[Slickdeals] 아마존 딜 4개 (https://slickdeals.net/newsearch.php?q=zesica%20women&search)
-[Slickdeals] 글 2개
-[Slickdeals] 아마존 딜 2개 (https://slickdeals.net/newsearch.php?q=merokeety%20sweater&s)
-[Slickdeals] 글 1개
-[Slickdeals] 아마존 딜 1개 (https://slickdeals.net/newsearch.php?q=efan%20women%20sweate)
-[Slickdeals] 글 11개
-[Slickdeals] 아마존 딜 11개 (https://slickdeals.net/newsearch.php?q=automet%20women&searc)
-[Slickdeals] 글 15개
-[Slickdeals] 아마존 딜 13개 (https://slickdeals.net/newsearch.php?q=trendy%20queen%20wome)
-[Slickdeals] 글 4개
-[Slickdeals] 아마존 딜 4개 (https://slickdeals.net/newsearch.php?q=lillusory%20sweater&s)
+[Slickdeals] 아마존 딜 13개 (https://slickdeals.net/newsearch.php?q=owala%20freesip&searc)
+[Slickdeals] 글 25개
+[Slickdeals] 아마존 딜 11개 (https://slickdeals.net/newsearch.php?q=yeti%20rambler&search)
+[Slickdeals] 글 25개
+[Slickdeals] 아마존 딜 15개 (https://slickdeals.net/newsearch.php?q=hydro%20flask&searcha)
+[Slickdeals] 글 25개
+[Slickdeals] 아마존 딜 4개 (https://slickdeals.net/newsearch.php?q=dyson%20v15&searchare)
+[Slickdeals] 글 25개
+[Slickdeals] 아마존 딜 6개 (https://slickdeals.net/newsearch.php?q=dyson%20airwrap&searc)
+[Slickdeals] 글 25개
+[Slickdeals] 아마존 딜 5개 (https://slickdeals.net/newsearch.php?q=shark%20flexstyle&sea)
+[Slickdeals] 글 25개
+[Slickdeals] 아마존 딜 7개 (https://slickdeals.net/newsearch.php?q=shark%20navigator&sea)
+[Slickdeals] 글 25개
+[Slickdeals] 아마존 딜 2개 (https://slickdeals.net/newsearch.php?q=ninja%20creami&search)
+[Slickdeals] 글 25개
+[Slickdeals] 아마존 딜 2개 (https://slickdeals.net/newsearch.php?q=ninja%20air%20fryer&s)
+[Slickdeals] 글 25개
+[Slickdeals] 아마존 딜 7개 (https://slickdeals.net/newsearch.php?q=ninja%20slushi&search)
+[Slickdeals] 글 25개
+[Slickdeals] 아마존 딜 11개 (https://slickdeals.net/newsearch.php?q=cosori%20air%20fryer&)
+[Slickdeals] 글 25개
+[Slickdeals] 아마존 딜 7개 (https://slickdeals.net/newsearch.php?q=bissell%20little%20gr)
+[Slickdeals] 글 25개
+[Slickdeals] 아마존 딜 8개 (https://slickdeals.net/newsearch.php?q=roborock&searcharea=d)
+[Slickdeals] 글 25개
+[Slickdeals] 아마존 딜 7개 (https://slickdeals.net/newsearch.php?q=eufy%20robot%20vacuum)
+[Slickdeals] 글 25개
+[Slickdeals] 아마존 딜 4개 (https://slickdeals.net/newsearch.php?q=le%20creuset&searchar)
+[Slickdeals] 글 25개
+[Slickdeals] 아마존 딜 3개 (https://slickdeals.net/newsearch.php?q=our%20place%20always%)
+[Slickdeals] 글 24개
+[Slickdeals] 아마존 딜 2개 (https://slickdeals.net/newsearch.php?q=caraway%20cookware&se)
 나눠서 확인한 상품 페이지: 0개
-차트 gp/bestsellers/beauty/11058281?pg=2: 50개
-차트 gp/bestsellers/beauty/11057241?pg=2: 50개
-차트 빈 페이지 gp/bestsellers/beauty/11062741?pg=2 (3781자)
-차트 빈 페이지 gp/bestsellers/beauty/11062741?pg=2 (3781자)
-차트 gp/bestsellers/beauty/11062741?pg=2: 52개
-차트 빈 페이지 gp/bestsellers/grocery?pg=2 (3781자)
-차트 빈 페이지 gp/bestsellers/grocery?pg=2 (3781자)
-차트 빈 페이지 gp/bestsellers/grocery?pg=2 (3781자)
-차트 gp/bestsellers/grocery?pg=2: 0개
-차트 빈 페이지 gp/bestsellers/grocery/16322721?pg=2 (3781자)
-차트 gp/bestsellers/grocery/16322721?pg=2: 50개
-차트 gp/bestsellers/grocery/16310231?pg=2: 50개
+차트 빈 페이지 gp/bestsellers/fashion?pg=2 (3781자)
+차트 빈 페이지 gp/bestsellers/fashion?pg=2 (3781자)
+차트 빈 페이지 gp/bestsellers/fashion?pg=2 (3781자)
+차트 gp/bestsellers/fashion?pg=2: 0개
+차트 빈 페이지 gp/bestsellers/fashion/1040660?pg=2 (3781자)
+차트 빈 페이지 gp/bestsellers/fashion/1040660?pg=2 (3781자)
+차트 gp/bestsellers/fashion/1040660?pg=2: 50개
+차트 빈 페이지 gp/bestsellers/fashion/679337011?pg=2 (3781자)
+차트 gp/bestsellers/fashion/679337011?pg=2: 50개
+차트 빈 페이지 gp/bestsellers/fashion/15743631?pg=2 (3781자)
+차트 빈 페이지 gp/bestsellers/fashion/15743631?pg=2 (3781자)
+차트 빈 페이지 gp/bestsellers/fashion/15743631?pg=2 (3781자)
+차트 gp/bestsellers/fashion/15743631?pg=2: 0개
+차트 빈 페이지 gp/bestsellers/home-garden?pg=2 (3781자)
+차트 빈 페이지 gp/bestsellers/home-garden?pg=2 (3781자)
+차트 gp/bestsellers/home-garden?pg=2: 50개
+차트 gp/bestsellers/kitchen?pg=2: 50개
 차트로 감시 목록 추가: 0개 (전체 3741개)
 짧은 링크 https://link.amazon/B0dCXK3Mv → https://www.amazon.com/dp/B00ICT8JRC/ref=cm_sw_r_as_gl_api_gl_i_C2PR739Q2H8PSB51HKXP?linkCode=ml1&tag=mikookzip-20&linkI
 [PICK] 내 추천 딜 1개
@@ -394,7 +399,7 @@
 [인스타템] 37개 중 지금 할인 중 11개
 [지켜보는 상품] 사이트에서 추가한 상품 6개
 [지켜보는 상품] 7개 중 지금 할인 중 6개
-아마존 확인: 4개 (2초), 남은 것 2496개
+아마존 확인: 11개 (16초), 남은 것 2489개
 번역 실패 (gemini-flash-latest): HTTP Error 402: Payment Required
 번역 실패 (gemini-flash-lite-latest): HTTP Error 402: Payment Required
 번역 실패 (gemini-flash-latest): HTTP Error 402: Payment Required
@@ -420,34 +425,41 @@
 번역 실패 (gemini-flash-latest): HTTP Error 402: Payment Required
 번역 실패 (gemini-flash-lite-latest): HTTP Error 402: Payment Required
 번역/분류: 0개
-사이트에 보이는 딜: 87
-빠진 이유: {"지금은 할인 아님": 27, "카테고리 제외": 630, "딜 글에 정가/할인가 없음": 207, "별점 4.0 미만 또는 리뷰 50개 미만": 283, "할인 없음": 365, "AI 판정 대기": 263, "정가 부풀리기 의심": 113, "할인 작음": 38, "트렌디하지 않은 패션": 4, "정기배송 할인이라 제외": 11, "인기 생활템 아님": 3, "구린 상품 (AI 판정)": 35, "할인율 과장 의심 (70% 초과)": 2, "코드 할인 금액 모름": 3}
+사이트에 보이는 딜: 89
+빠진 이유: {"지금은 할인 아님": 27, "카테고리 제외": 629, "딜 글에 정가/할인가 없음": 207, "정가 부풀리기 의심": 113, "AI 판정 대기": 263, "별점 4.0 미만 또는 리뷰 50개 미만": 283, "할인 없음": 365, "할인 작음": 38, "트렌디하지 않은 패션": 4, "정기배송 할인이라 제외": 11, "인기 생활템 아님": 3, "구린 상품 (AI 판정)": 35, "할인율 과장 의심 (70% 초과)": 2, "코드 할인 금액 모름": 3}
 
-링크추적 575775자, 아마존 18개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20569794-63-richbird-adjustable-gro
-링크추적 604443자, 아마존 78개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20569791-12-pack-13-oz-rachael-ray-
-링크추적 574672자, 아마존 18개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20569779-3-3-ivanky-120gbps-up-to-2
-링크추적 582336자, 아마존 36개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20569749-24-oz-wagon-international-
-링크추적 953869자, 아마존 0개 []: https://www.dealnews.com/The-North-Face-Vault-Laptop-Backpac
-링크추적 576633자, 아마존 18개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20542758-men-s-golf-shirt-short-sle
-링크추적 576901자, 아마존 18개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20542755-women-s-fleece-lined-strai
-링크추적 575824자, 아마존 18개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20542746-heatless-curls-overnight-s
-링크추적 576506자, 아마존 18개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20542734-100-natural-cotton-handwov
-링크추적 618821자, 아마존 18개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20542731-couch-cover-for-dog-soft-s
-링크추적 565767자, 아마존 15개 ['amazon.com/Ritz-Peanu..._puis?th=1', 'amazon.com/Ritz-Peanu..._puis?th=1']: https://slickdeals.net/f/20560875-ritz-bits-peanut-butter-sa
-링크추적 598594자, 아마존 66개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20551809-24-pack-2-8-oz-stella-chew
-링크추적 403: https://dealsfinders.com/arctix-womens-insulated-snow-pants-sale/
-링크추적 403: https://dealsfinders.com/touchscreen-wifi-digital-picture-frame-amazon
-링크추적 403: https://dealsfinders.com/grinds-coffee-pouches-red-eye-espresso-deal/
-링크추적 403: https://dealsfinders.com/biologica-primary-essentials-powder-amazon-de
-링크추적 403: https://dealsfinders.com/melissa-doug-luke-lucy-twin-baby-dolls/
-링크추적 403: https://dealsfinders.com/jiamy-kids-snow-suit-deal/
+링크추적 629465자, 아마존 23개 ['amazon.com', 'amazon.com']: https://slickdeals.net/f/20563089-soungarden-badmotorfinger-
+링크추적 571572자, 아마존 15개 ['amazon.com/Belgian-Ch...9hdGY&amp;th=1', 'amazon.com/Belgian-Ch...9hdGY&amp;th=1']: https://slickdeals.net/f/20569854-godiva-belgian-chocolate-h
+링크추적 572756자, 아마존 18개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20569851-32-page-crayola-plant-lady
+링크추적 564884자, 아마존 15개 ['amazon.com/Running-Ma...344&amp;sr=8-4', 'amazon.com/Running-Ma...344&amp;sr=8-4']: https://slickdeals.net/f/20569845-the-running-man-blu-ray-9-
+링크추적 592068자, 아마존 45개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20569833-agard-kids-spider-remote-c
+링크추적 588531자, 아마존 45개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20569824-0-7-oz-avjone-pdrn-lip-sle
+링크추적 590059자, 아마존 45개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20569812-truwelby-women-s-polo-coll
+링크추적 614488자, 아마존 18개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20569809-5-in-xcelite-static-dissip
+링크추적 929480자, 아마존 0개 []: https://www.dealnews.com/products/Acer/Acer-Universal-Dock-U
+링크추적 959783자, 아마존 0개 []: https://www.dealnews.com/products/Shark/Shark-Navigator-Lift
+링크추적 907485자, 아마존 0개 []: https://www.dealnews.com/Rechargeable-Video-Walkie-Talkies-f
+링크추적 948826자, 아마존 0개 []: https://www.dealnews.com/products/De-Walt/De-Walt-XR-Powerst
+링크추적 666773자, 아마존 18개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20542920-dirt-trapper-door-mat-w-pr
+링크추적 642572자, 아마존 18개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20542911-smart-scale-and-tape-measu
+링크추적 575656자, 아마존 18개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20542905-women-s-corset-high-low-mi
+링크추적 642781자, 아마존 18개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20542836-3-piece-pleated-duvet-cove
+링크추적 618762자, 아마존 18개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20542809-men-s-insulated-waterproof
+링크추적 578864자, 아마존 18개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20542803-men-s-sleeveless-workout-t
+링크추적 577956자, 아마존 18개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20542788-women-s-walking-tennis-sho
+링크추적 647731자, 아마존 18개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20542785-men-s-sun-protection-swim-
+링크추적 620573자, 아마존 18개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20542770-men-s-puffer-jacket-sherpa
+링크추적 576606자, 아마존 18개 ['amazon.com]has', 'amazon.com]has']: https://slickdeals.net/f/20569857-ynak-upgraded-16-in-1-air-
+링크추적 650320자, 아마존 75개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20533215-3-pack-30-count-burt-s-bee
+링크추적 403: https://dealsfinders.com/g4free-sling-bag-women-crossbody/
+링크추적 403: https://dealsfinders.com/ekouaer-womens-two-piece-lounge-set-4/
 
 아마존 언급했지만 상품번호 못 찾은 글:
 Slickdeals: Samsonite 24" Omni 2 Hardside Expandable Spinner Wheel Lugga | https://slickdeals.net/f/20520090-samsonite-24-omni-2-hardside-expandable-spinner-wheel-luggage-teal-65-more-free-s-h-w-
+DealNews: Acer Universal Dock U33 Triple Display USB-C Docking Station | https://www.dealnews.com/products/Acer/Acer-Universal-Dock-U33-Triple-Display-USB-C-Docking-Station/575073.html?iref=rss
+DealNews: Shark Navigator Lift-Away Vacuum with Self-Cleaning Brushrol | https://www.dealnews.com/products/Shark/Shark-Navigator-Lift-Away-Vacuum-with-Self-Cleaning-Brushroll/489592.html?iref=r
+DealNews: Rechargeable Video Walkie Talkies for Kids 2-Pack for $10 +  | https://www.dealnews.com/Rechargeable-Video-Walkie-Talkies-for-Kids-2-Pack-for-10-free-shipping-w-Prime/22508718.html?ir
+DealNews: DeWalt XR Powerstack 20V 5Ah Battery 2-Pack for $219 + free  | https://www.dealnews.com/products/De-Walt/De-Walt-XR-Powerstack-20-V-5-Ah-Battery-2-Pack/575071.html?iref=rss
 DealNews: The North Face Vault Laptop Backpack for $56 + free shipping | https://www.dealnews.com/The-North-Face-Vault-Laptop-Backpack-for-56-free-shipping/22526741.html?iref=rss
 DealNews: Delta Faucet 4-Setting High Pressure Fixed Showerhead for $1 | https://www.dealnews.com/products/Delta-Faucet/Delta-Faucet-4-Setting-High-Pressure-Fixed-Showerhead/575068.html?iref=rs
 DealNews: 15.6" 1080p IPS Touchscreen WiFi Digital Picture Frame for $ | https://www.dealnews.com/15-6-1080-p-IPS-Touchscreen-Wi-Fi-Digital-Picture-Frame-for-100-free-shipping/22526724.html?ire
-DealNews: Acer Aspire Go 15 Core 3 N355 15.6" Laptop PC for $300 + fre | https://www.dealnews.com/Acer-Aspire-Go-15-Core-3-N355-15-6-Laptop-PC-for-300-free-shipping/22526723.html?iref=rss
-DealNews: AOC Captain 300 2.4GHz Wireless Gaming Headset for PS5, PS4, | https://www.dealnews.com/products/AOC/AOC-Captain-300-2-4-GHz-Wireless-Gaming-Headset-for-PS5-PS4-PC-Switch/575056.html?
-DealNews: Nakiri Chef Knife for $19 + free shipping w/ Prime | https://www.dealnews.com/Nakiri-Chef-Knife-for-19-free-shipping-w-Prime/22501054.html?iref=rss
-DealNews: 70mai A810 Lite 4K Front and Rear Dash Cam for $85 + free sh | https://www.dealnews.com/products/70-mai/70-mai-A810-Lite-4-K-Front-and-Rear-Dash-Cam/501532.html?iref=rss
