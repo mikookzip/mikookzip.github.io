@@ -1,5 +1,5 @@
 [Slickdeals] 글 25개
-[Slickdeals] 아마존 딜 10개 (https://slickdeals.net/newsearch.php?mode=frontpage&searchar)
+[Slickdeals] 아마존 딜 9개 (https://slickdeals.net/newsearch.php?mode=frontpage&searchar)
 [Slickdeals] 글 25개
 짧은 링크 https://a.co/d/0fSyVRy3 → https://www.amazon.com/dp/B01MSBQB1P?ref=cm_sw_r_cso_cp_apan_dp_LIGHTSABER3KVRMO4Y4V&ref_=cm_sw_r_cso_cp_apan_dp_LIGHTSA
 [Slickdeals] 아마존 딜 25개 (https://slickdeals.net/newsearch.php?q=amazon&searcharea=dea)
@@ -52,7 +52,7 @@
 [Slickdeals] 글 25개
 [Slickdeals] 아마존 딜 15개 (https://slickdeals.net/newsearch.php?q=50%25%20off%20code&se)
 [Slickdeals] 글 25개
-[Slickdeals] 아마존 딜 7개 (https://slickdeals.net/newsearch.php?q=50%25%20off%20code&se)
+[Slickdeals] 아마존 딜 8개 (https://slickdeals.net/newsearch.php?q=50%25%20off%20code&se)
 [Slickdeals] 글 25개
 [Slickdeals] 아마존 딜 0개 (https://slickdeals.net/newsearch.php?q=amazon&searcharea=dea)
 [Slickdeals] 글 25개
@@ -307,7 +307,7 @@
 [MojoSavings] 아마존 딜 40개 (https://www.mojosavings.com/feed)
 [BensBargains] 글 20개
 [BensBargains] 아마존 딜 1개 (https://www.bensbargains.com/rss/)
-[DealNews] 글 31개
+[DealNews] 글 30개
 [DealNews] 아마존 딜 1개 (https://www.dealnews.com/c142/Health-Beauty/?rss=1)
 [DealNews] 글 46개
 [DealNews] 아마존 딜 0개 (https://www.dealnews.com/c202/Clothing-Accessories/?rss=1)
@@ -376,23 +376,17 @@
 [Slickdeals] 글 25개
 [Slickdeals] 아마존 딜 0개 (https://slickdeals.net/newsearch.php?q=cheez-it&searcharea=d)
 나눠서 확인한 상품 페이지: 0개
-차트 빈 페이지 gp/movers-and-shakers/home-garden (337821자)
+차트 빈 페이지 gp/movers-and-shakers/home-garden (3781자)
 차트 빈 페이지 gp/movers-and-shakers/home-garden (3781자)
 차트 빈 페이지 gp/movers-and-shakers/home-garden (3781자)
 차트 gp/movers-and-shakers/home-garden: 0개
 차트 빈 페이지 gp/new-releases/home-garden (3781자)
-차트 빈 페이지 gp/new-releases/home-garden (3781자)
-차트 gp/new-releases/home-garden: 52개
-차트 빈 페이지 gp/bestsellers/kitchen (3781자)
+차트 gp/new-releases/home-garden: 50개
 차트 gp/bestsellers/kitchen: 50개
-차트 빈 페이지 gp/movers-and-shakers/kitchen (3781자)
-차트 빈 페이지 gp/movers-and-shakers/kitchen (3781자)
-차트 빈 페이지 gp/movers-and-shakers/kitchen (3781자)
-차트 gp/movers-and-shakers/kitchen: 0개
+차트 gp/movers-and-shakers/kitchen: 2개
 차트 빈 페이지 gp/bestsellers/home-garden/1063252 (3781자)
 차트 빈 페이지 gp/bestsellers/home-garden/1063252 (3781자)
-차트 빈 페이지 gp/bestsellers/home-garden/1063252 (3781자)
-차트 gp/bestsellers/home-garden/1063252: 0개
+차트 gp/bestsellers/home-garden/1063252: 50개
 차트 빈 페이지 gp/bestsellers/appliances (3781자)
 차트 빈 페이지 gp/bestsellers/appliances (3781자)
 차트 빈 페이지 gp/bestsellers/appliances (3781자)
@@ -404,7 +398,7 @@
 [인스타템] 37개 중 지금 할인 중 12개
 [지켜보는 상품] 사이트에서 추가한 상품 6개
 [지켜보는 상품] 7개 중 지금 할인 중 5개
-아마존 확인: 5개 (13초), 남은 것 2495개
+아마존 확인: 12개 (11초), 남은 것 2488개
 번역 실패 (gemini-flash-latest): HTTP Error 402: Payment Required
 번역 실패 (gemini-flash-lite-latest): HTTP Error 402: Payment Required
 번역 실패 (gemini-flash-latest): HTTP Error 402: Payment Required
@@ -430,28 +424,30 @@
 번역 실패 (gemini-flash-latest): HTTP Error 402: Payment Required
 번역 실패 (gemini-flash-lite-latest): HTTP Error 402: Payment Required
 번역/분류: 0개
-사이트에 보이는 딜: 89
-빠진 이유: {"지금은 할인 아님": 27, "카테고리 제외": 677, "정가 부풀리기 의심": 99, "딜 글에 정가/할인가 없음": 240, "AI 판정 대기": 263, "정기배송 할인이라 제외": 27, "별점 4.0 미만 또는 리뷰 50개 미만": 276, "할인 작음": 44, "할인 없음": 278, "핫하지 않은 전자기기": 1, "구린 상품 (AI 판정)": 34, "트렌디하지 않은 패션": 4, "인기 생활템 아님": 2, "할인율 과장 의심 (70% 초과)": 2, "코드 할인 금액 모름": 3}
+사이트에 보이는 딜: 90
+빠진 이유: {"지금은 할인 아님": 27, "카테고리 제외": 671, "정가 부풀리기 의심": 99, "정기배송 할인이라 제외": 31, "AI 판정 대기": 264, "딜 글에 정가/할인가 없음": 238, "별점 4.0 미만 또는 리뷰 50개 미만": 278, "할인 없음": 280, "할인 작음": 43, "핫하지 않은 전자기기": 1, "구린 상품 (AI 판정)": 34, "트렌디하지 않은 패션": 4, "인기 생활템 아님": 2, "할인율 과장 의심 (70% 초과)": 2, "코드 할인 금액 모름": 3}
 
-링크추적 589518자, 아마존 17개 ['amazon.com', 'amazon.com']: https://slickdeals.net/f/20560350-baseus-security-primesenti
-링크추적 591587자, 아마존 57개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20572770-60-count-amazon-basics-13-
-링크추적 592682자, 아마존 57개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20572764-6-count-amazon-essentials-
-링크추적 589819자, 아마존 57개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20572761-4-pack-28-2-oz-amazon-esse
-링크추적 589034자, 아마존 57개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20572758-16-oz-amazon-grocery-groun
-링크추적 589384자, 아마존 57개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20572752-sns-ac-5-99-or-5-19-10-cou
+링크추적 589523자, 아마존 57개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20572791-sns-ac-1-74-or-1-24-15-oz-
+링크추적 584206자, 아마존 48개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20572788-sns-2-55-or-2-28-10-oz-365
+링크추적 599618자, 아마존 78개 ['amazon.com]', 'amazon.com']: https://slickdeals.net/f/20572785-select-accounts-4-pack-16-
+링크추적 591615자, 아마존 57개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20572770-60-count-amazon-basics-13-
+링크추적 592596자, 아마존 57개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20572764-6-count-amazon-essentials-
+링크추적 589837자, 아마존 57개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20572761-4-pack-28-2-oz-amazon-esse
+링크추적 589032자, 아마존 57개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20572758-16-oz-amazon-grocery-groun
+링크추적 589442자, 아마존 57개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20572752-sns-ac-5-99-or-5-19-10-cou
 링크추적 922996자, 아마존 0개 []: https://www.dealnews.com/Launch-X431-Bi-Directional-OBD2-Sca
-링크추적 941236자, 아마존 0개 []: https://www.dealnews.com/LG-xboom-Mini-Portable-Bluetooth-Sp
-링크추적 634761자, 아마존 45개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20549127-lamtto-dc22-2k-1080p-dual-
-링크추적 574603자, 아마존 18개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20555310-qi2-2-25w-magsafe-car-moun
+링크추적 941239자, 아마존 0개 []: https://www.dealnews.com/LG-xboom-Mini-Portable-Bluetooth-Sp
+링크추적 634640자, 아마존 45개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20549127-lamtto-dc22-2k-1080p-dual-
+링크추적 574639자, 아마존 18개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20555310-qi2-2-25w-magsafe-car-moun
 링크추적 574738자, 아마존 18개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20555307-yoga-pants-high-waisted-le
-링크추적 574342자, 아마존 18개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20555304-capri-leggings-for-women-w
-링크추적 616442자, 아마존 18개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20555277-screen-mirroring-adapter-f
-링크추적 616261자, 아마존 18개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20555271-turkey-carving-knife-12-in
-링크추적 612731자, 아마존 12개 ['amazon.com', 'amazon.com']: https://slickdeals.net/f/20555265-wormwood-black-walnut-sour
-링크추적 576522자, 아마존 18개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20555256-heated-gloves-for-men-3-he
-링크추적 616404자, 아마존 18개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20555250-front-door-meshy-mat-outsi
-링크추적 574640자, 아마존 18개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20555220-adjustable-3-bands-pedal-r
-링크추적 571055자, 아마존 12개 ['amazon.com', 'amazon.com']: https://slickdeals.net/f/20555202-wormwood-black-walnut-drop
+링크추적 574463자, 아마존 18개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20555304-capri-leggings-for-women-w
+링크추적 616402자, 아마존 18개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20555277-screen-mirroring-adapter-f
+링크추적 616255자, 아마존 18개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20555271-turkey-carving-knife-12-in
+링크추적 612756자, 아마존 12개 ['amazon.com', 'amazon.com']: https://slickdeals.net/f/20555265-wormwood-black-walnut-sour
+링크추적 576701자, 아마존 18개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20555256-heated-gloves-for-men-3-he
+링크추적 616393자, 아마존 18개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20555250-front-door-meshy-mat-outsi
+링크추적 574635자, 아마존 18개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20555220-adjustable-3-bands-pedal-r
+링크추적 571087자, 아마존 12개 ['amazon.com', 'amazon.com']: https://slickdeals.net/f/20555202-wormwood-black-walnut-drop
 링크추적 403: https://dealsfinders.com/60-piece-black-silverware-set-amazon-deal/
 
 아마존 언급했지만 상품번호 못 찾은 글:
