@@ -1,25 +1,25 @@
 [Slickdeals] 글 25개
-[Slickdeals] 아마존 딜 16개 (https://slickdeals.net/newsearch.php?mode=frontpage&searchar)
+[Slickdeals] 아마존 딜 14개 (https://slickdeals.net/newsearch.php?mode=frontpage&searchar)
 [Slickdeals] 글 25개
 [Slickdeals] 아마존 딜 25개 (https://slickdeals.net/newsearch.php?q=amazon&searcharea=dea)
 [DealNews] 글 50개
 [DealNews] 아마존 딜 0개 (https://www.dealnews.com/?rss=1)
 [camelcamelcamel] 글 20개
-[camelcamelcamel] 아마존 딜 3개 (https://camelcamelcamel.com/top_drops/feed)
+[camelcamelcamel] 아마존 딜 7개 (https://camelcamelcamel.com/top_drops/feed)
 [Reddit] 피드 실패: HTTP Error 404: Not Found
 [Reddit] 피드 실패: HTTP Error 429: Too Many Requests
 [Slickdeals] 글 25개
 [Slickdeals] 아마존 딜 9개 (https://slickdeals.net/newsearch.php?mode=popdeals&searchare)
 [Slickdeals] 글 25개
-[Slickdeals] 아마존 딜 12개 (https://slickdeals.net/newsearch.php?q=promo%20code&searchar)
+[Slickdeals] 아마존 딜 7개 (https://slickdeals.net/newsearch.php?q=promo%20code&searchar)
 [Slickdeals] 글 25개
 [Slickdeals] 아마존 딜 13개 (https://slickdeals.net/newsearch.php?q=promo%20code&searchar)
 [Slickdeals] 글 25개
-[Slickdeals] 아마존 딜 24개 (https://slickdeals.net/newsearch.php?q=promo%20code&searchar)
+[Slickdeals] 아마존 딜 21개 (https://slickdeals.net/newsearch.php?q=promo%20code&searchar)
 [Slickdeals] 글 25개
 [Slickdeals] 아마존 딜 1개 (https://slickdeals.net/newsearch.php?q=code&searcharea=deals)
 [Slickdeals] 글 25개
-[Slickdeals] 아마존 딜 3개 (https://slickdeals.net/newsearch.php?q=code&searcharea=deals)
+[Slickdeals] 아마존 딜 10개 (https://slickdeals.net/newsearch.php?q=code&searcharea=deals)
 [Slickdeals] 글 25개
 [Slickdeals] 아마존 딜 15개 (https://slickdeals.net/newsearch.php?q=code&searcharea=deals)
 [Slickdeals] 글 25개
@@ -43,15 +43,15 @@
 [Slickdeals] 글 25개
 [Slickdeals] 아마존 딜 2개 (https://slickdeals.net/newsearch.php?q=clip%20coupon&searcha)
 [Slickdeals] 글 25개
-[Slickdeals] 아마존 딜 20개 (https://slickdeals.net/newsearch.php?q=clip%20coupon&searcha)
-[Slickdeals] 글 25개
 [Slickdeals] 아마존 딜 21개 (https://slickdeals.net/newsearch.php?q=clip%20coupon&searcha)
+[Slickdeals] 글 25개
+[Slickdeals] 아마존 딜 20개 (https://slickdeals.net/newsearch.php?q=clip%20coupon&searcha)
 [Slickdeals] 글 25개
 [Slickdeals] 아마존 딜 6개 (https://slickdeals.net/newsearch.php?q=50%25%20off%20code&se)
 [Slickdeals] 글 25개
-[Slickdeals] 아마존 딜 10개 (https://slickdeals.net/newsearch.php?q=50%25%20off%20code&se)
+[Slickdeals] 아마존 딜 8개 (https://slickdeals.net/newsearch.php?q=50%25%20off%20code&se)
 [Slickdeals] 글 25개
-[Slickdeals] 아마존 딜 17개 (https://slickdeals.net/newsearch.php?q=50%25%20off%20code&se)
+[Slickdeals] 아마존 딜 14개 (https://slickdeals.net/newsearch.php?q=50%25%20off%20code&se)
 [Slickdeals] 글 25개
 [Slickdeals] 아마존 딜 0개 (https://slickdeals.net/newsearch.php?q=amazon&searcharea=dea)
 [Slickdeals] 글 25개
@@ -273,7 +273,7 @@
 [Slickdeals] 글 25개
 [Slickdeals] 아마존 딜 0개 (https://slickdeals.net/newsearch.php?q=code&forumchoice%5B%5)
 [Hip2Save] 글 100개
-[Hip2Save] 아마존 딜 31개 (https://hip2save.com/feed/)
+[Hip2Save] 아마존 딜 32개 (https://hip2save.com/feed/)
 [Hip2Save] 피드 실패: HTTP Error 404: Not Found
 [Hip2Save] 피드 실패: not well-formed (invalid token): line 1, column 0
 [KrazyCouponLady] 피드 실패: not well-formed (invalid token): line 58, column 123
@@ -376,10 +376,11 @@
 [Slickdeals] 글 25개
 [Slickdeals] 아마존 딜 3개 (https://slickdeals.net/newsearch.php?q=girl%20scout%20cookie)
 나눠서 확인한 상품 페이지: 0개
-차트 빈 페이지 gp/movers-and-shakers/kitchen (338473자)
-차트 빈 페이지 gp/movers-and-shakers/kitchen (338405자)
+차트 빈 페이지 gp/movers-and-shakers/kitchen (3781자)
+차트 빈 페이지 gp/movers-and-shakers/kitchen (3781자)
 차트 빈 페이지 gp/movers-and-shakers/kitchen (3781자)
 차트 gp/movers-and-shakers/kitchen: 0개
+차트 빈 페이지 gp/bestsellers/home-garden/1063252 (3781자)
 차트 빈 페이지 gp/bestsellers/home-garden/1063252 (3781자)
 차트 gp/bestsellers/home-garden/1063252: 50개
 차트 gp/bestsellers/appliances: 50개
@@ -393,7 +394,7 @@
 [인스타템] 37개 중 지금 할인 중 13개
 [지켜보는 상품] 사이트에서 추가한 상품 6개
 [지켜보는 상품] 7개 중 지금 할인 중 4개
-아마존 확인: 11개 (9초), 남은 것 2489개
+아마존 확인: 15개 (9초), 남은 것 2485개
 번역 실패 (gemini-flash-latest): HTTP Error 402: Payment Required
 번역 실패 (gemini-flash-lite-latest): HTTP Error 402: Payment Required
 번역 실패 (gemini-flash-latest): HTTP Error 402: Payment Required
@@ -419,12 +420,13 @@
 번역 실패 (gemini-flash-latest): HTTP Error 402: Payment Required
 번역 실패 (gemini-flash-lite-latest): HTTP Error 402: Payment Required
 번역/분류: 0개
-사이트에 보이는 딜: 96
-빠진 이유: {"지금은 할인 아님": 27, "AI 판정 대기": 367, "카테고리 제외": 747, "딜 글에 정가/할인가 없음": 303, "정가 부풀리기 의심": 132, "할인 없음": 237, "할인 작음": 42, "별점 4.0 미만 또는 리뷰 50개 미만": 293, "정기배송 할인이라 제외": 36, "할인율 과장 의심 (70% 초과)": 2, "핫하지 않은 전자기기": 2, "트렌디하지 않은 패션": 2, "코드 할인 금액 모름": 3, "구린 상품 (AI 판정)": 19, "인기 생활템 아님": 1}
+사이트에 보이는 딜: 95
+빠진 이유: {"지금은 할인 아님": 27, "AI 판정 대기": 366, "카테고리 제외": 749, "정가 부풀리기 의심": 133, "딜 글에 정가/할인가 없음": 302, "할인 없음": 238, "할인 작음": 42, "별점 4.0 미만 또는 리뷰 50개 미만": 296, "정기배송 할인이라 제외": 36, "할인율 과장 의심 (70% 초과)": 2, "핫하지 않은 전자기기": 2, "트렌디하지 않은 패션": 2, "코드 할인 금액 모름": 3, "구린 상품 (AI 판정)": 19, "인기 생활템 아님": 1}
 
-링크추적 569653자, 아마존 12개 ['amazon.com', 'amazon.com']: https://slickdeals.net/f/20576658-douxo-spa-waterless-cat-sh
-링크추적 749242자, 아마존 22개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20544105-20-pack-12-oz-spindrift-sp
-링크추적 565143자, 아마존 15개 ['amazon.com/Meow-Mix-F..._4?crid=1P', 'amazon.com/Meow-Mix-F..._4?crid=1P']: https://slickdeals.net/f/20567403-13-18-or-less-s-s-clip-q-a
+링크추적 578592자, 아마존 18개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20576727-honey-joy-girls-princess-v
+링크추적 568480자, 아마존 12개 ['amazon.com', 'amazon.com']: https://slickdeals.net/f/20576658-douxo-spa-waterless-cat-sh
+링크추적 748473자, 아마존 22개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20544105-20-pack-12-oz-spindrift-sp
+링크추적 563745자, 아마존 15개 ['amazon.com/Meow-Mix-F..._4?crid=1P', 'amazon.com/Meow-Mix-F..._4?crid=1P']: https://slickdeals.net/f/20567403-13-18-or-less-s-s-clip-q-a
 링크추적 403: https://dealsfinders.com/amazon-happy-belly-wellness-spices-set-deal/
 링크추적 403: https://dealsfinders.com/pizza-pack-reusable-storage-container-deal/
 
