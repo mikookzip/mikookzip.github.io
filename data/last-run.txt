@@ -1,11 +1,11 @@
 [Slickdeals] 글 25개
-[Slickdeals] 아마존 딜 8개 (https://slickdeals.net/newsearch.php?mode=frontpage&searchar)
+[Slickdeals] 아마존 딜 9개 (https://slickdeals.net/newsearch.php?mode=frontpage&searchar)
 [Slickdeals] 글 25개
 [Slickdeals] 아마존 딜 24개 (https://slickdeals.net/newsearch.php?q=amazon&searcharea=dea)
 [DealNews] 글 50개
 [DealNews] 아마존 딜 1개 (https://www.dealnews.com/?rss=1)
 [camelcamelcamel] 글 20개
-[camelcamelcamel] 아마존 딜 10개 (https://camelcamelcamel.com/top_drops/feed)
+[camelcamelcamel] 아마존 딜 8개 (https://camelcamelcamel.com/top_drops/feed)
 [Reddit] 피드 실패: HTTP Error 404: Not Found
 [Reddit] 피드 실패: HTTP Error 429: Too Many Requests
 [Slickdeals] 글 25개
@@ -55,9 +55,9 @@
 [Slickdeals] 글 25개
 [Slickdeals] 아마존 딜 0개 (https://slickdeals.net/newsearch.php?q=amazon&searcharea=dea)
 [Slickdeals] 글 25개
-[Slickdeals] 아마존 딜 20개 (https://slickdeals.net/newsearch.php?q=amazon&searcharea=dea)
-[Slickdeals] 글 25개
 [Slickdeals] 아마존 딜 22개 (https://slickdeals.net/newsearch.php?q=amazon&searcharea=dea)
+[Slickdeals] 글 25개
+[Slickdeals] 아마존 딜 20개 (https://slickdeals.net/newsearch.php?q=amazon&searcharea=dea)
 [Slickdeals] 글 25개
 [Slickdeals] 아마존 딜 19개 (https://slickdeals.net/newsearch.php?q=skincare%20amazon&sea)
 [Slickdeals] 글 25개
@@ -175,7 +175,7 @@
 [Slickdeals] 글 16개
 [Slickdeals] 아마존 딜 4개 (https://slickdeals.net/newsearch.php?q=drunk%20elephant&sear)
 [Slickdeals] 글 25개
-[Slickdeals] 아마존 딜 20개 (https://slickdeals.net/newsearch.php?q=tree%20hut&searcharea)
+[Slickdeals] 아마존 딜 18개 (https://slickdeals.net/newsearch.php?q=tree%20hut&searcharea)
 [Slickdeals] 글 22개
 [Slickdeals] 아마존 딜 9개 (https://slickdeals.net/newsearch.php?q=mielle&searcharea=dea)
 [Slickdeals] 글 25개
@@ -306,7 +306,7 @@
 [MojoSavings] 아마존 딜 38개 (https://www.mojosavings.com/feed)
 [BensBargains] 글 20개
 [BensBargains] 아마존 딜 0개 (https://www.bensbargains.com/rss/)
-[DealNews] 글 27개
+[DealNews] 글 26개
 [DealNews] 아마존 딜 0개 (https://www.dealnews.com/c142/Health-Beauty/?rss=1)
 [DealNews] 글 50개
 [DealNews] 아마존 딜 0개 (https://www.dealnews.com/c202/Clothing-Accessories/?rss=1)
@@ -380,19 +380,15 @@
 차트 빈 페이지 gp/bestsellers/grocery (3781자)
 차트 gp/bestsellers/grocery: 0개
 차트 빈 페이지 gp/movers-and-shakers/grocery (3781자)
-차트 빈 페이지 gp/movers-and-shakers/grocery (3781자)
+차트 빈 페이지 gp/movers-and-shakers/grocery (353036자)
 차트 빈 페이지 gp/movers-and-shakers/grocery (3781자)
 차트 gp/movers-and-shakers/grocery: 0개
 차트 빈 페이지 gp/new-releases/grocery (3781자)
 차트 빈 페이지 gp/new-releases/grocery (3781자)
-차트 빈 페이지 gp/new-releases/grocery (3781자)
+차트 빈 페이지 gp/new-releases/grocery (350806자)
 차트 gp/new-releases/grocery: 0개
-차트 빈 페이지 gp/bestsellers/grocery/16322721 (3781자)
 차트 gp/bestsellers/grocery/16322721: 50개
-차트 빈 페이지 gp/bestsellers/grocery/16310231 (3781자)
-차트 빈 페이지 gp/bestsellers/grocery/16310231 (3781자)
 차트 gp/bestsellers/grocery/16310231: 50개
-차트 빈 페이지 gp/bestsellers/fashion (3781자)
 차트 빈 페이지 gp/bestsellers/fashion (3781자)
 차트 gp/bestsellers/fashion: 50개
 차트로 감시 목록 추가: 0개 (전체 4007개)
@@ -402,7 +398,7 @@
 [인스타템] 37개 중 지금 할인 중 13개
 [지켜보는 상품] 사이트에서 추가한 상품 6개
 [지켜보는 상품] 7개 중 지금 할인 중 4개
-아마존 확인: 8개 (4초), 남은 것 2492개
+아마존 확인: 13개 (10초), 남은 것 2487개
 번역 실패 (gemini-flash-latest): HTTP Error 402: Payment Required
 번역 실패 (gemini-flash-lite-latest): HTTP Error 402: Payment Required
 번역 실패 (gemini-flash-latest): HTTP Error 402: Payment Required
@@ -429,22 +425,26 @@
 번역 실패 (gemini-flash-lite-latest): HTTP Error 402: Payment Required
 번역/분류: 0개
 사이트에 보이는 딜: 97
-빠진 이유: {"지금은 할인 아님": 27, "카테고리 제외": 723, "딜 글에 정가/할인가 없음": 110, "AI 판정 대기": 387, "별점 4.0 미만 또는 리뷰 50개 미만": 417, "정기배송 할인이라 제외": 6, "할인 없음": 428, "할인 작음": 58, "정가 부풀리기 의심": 106, "코드 할인 금액 모름": 6, "할인율 과장 의심 (70% 초과)": 2, "핫하지 않은 전자기기": 2, "트렌디하지 않은 패션": 2, "구린 상품 (AI 판정)": 9, "인기 생활템 아님": 1}
+빠진 이유: {"지금은 할인 아님": 27, "딜 글에 정가/할인가 없음": 110, "카테고리 제외": 722, "할인 없음": 430, "할인 작음": 59, "AI 판정 대기": 388, "별점 4.0 미만 또는 리뷰 50개 미만": 414, "정가 부풀리기 의심": 106, "코드 할인 금액 모름": 6, "할인율 과장 의심 (70% 초과)": 2, "핫하지 않은 전자기기": 2, "트렌디하지 않은 패션": 2, "구린 상품 (AI 판정)": 8, "정기배송 할인이라 제외": 5, "인기 생활템 아님": 1}
 
-링크추적 607247자, 아마존 93개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20577927-jbl-clip-5-portable-waterp
-링크추적 591889자, 아마존 57개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20577924-44-oz-amazon-grocery-fancy
-링크추적 581918자, 아마존 36개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20577918-24-count-glad-heavy-duty-p
-링크추적 602381자, 아마존 75개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20577915-12-fl-oz-taco-bell-creamy-
-링크추적 597510자, 아마존 78개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20577912-18-count-zicam-ultra-cold-
-링크추적 591374자, 아마존 57개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20577909-5-lb-amazon-grocery-jasmin
-링크추적 592209자, 아마존 57개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20577906-192-count-amazon-basics-ma
-링크추적 593123자, 아마존 57개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20577897-12-count-mccormick-grill-m
-링크추적 581840자, 아마존 36개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20577894-montana-west-women-s-2-pie
-링크추적 918026자, 아마존 0개 []: https://www.dealnews.com/Foldable-Bean-Bag-Lounger-Chair-for
-링크추적 960585자, 아마존 0개 []: https://www.dealnews.com/products/Logitech/Logitech-K400-Plu
-링크추적 572353자, 아마존 18개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20566443-5-lb-yes4all-vinyl-kettleb
-링크추적 573790자, 아마존 18개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20557953-6-qt-orwipo-enameled-cast-
-링크추적 721263자, 아마존 51개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20551104-6-pack-13-6-oz-premium-ori
+링크추적 589796자, 아마존 45개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20577942-20-govee-rgbwwic-smart-led
+링크추적 590890자, 아마존 57개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20577939-12-count-mccormick-grill-m
+링크추적 593129자, 아마존 57개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20577936-12-pack-wet-ones-antibacte
+링크추적 597516자, 아마존 66개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20577933-7-oz-tree-hut-moroccan-ros
+링크추적 606728자, 아마존 93개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20577927-jbl-clip-5-portable-waterp
+링크추적 591501자, 아마존 57개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20577924-44-oz-amazon-grocery-fancy
+링크추적 581539자, 아마존 36개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20577918-24-count-glad-heavy-duty-p
+링크추적 601678자, 아마존 75개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20577915-12-fl-oz-taco-bell-creamy-
+링크추적 596771자, 아마존 78개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20577912-18-count-zicam-ultra-cold-
+링크추적 590831자, 아마존 57개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20577909-5-lb-amazon-grocery-jasmin
+링크추적 591649자, 아마존 57개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20577906-192-count-amazon-basics-ma
+링크추적 592564자, 아마존 57개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20577897-12-count-mccormick-grill-m
+링크추적 581272자, 아마존 36개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20577894-montana-west-women-s-2-pie
+링크추적 918029자, 아마존 0개 []: https://www.dealnews.com/Foldable-Bean-Bag-Lounger-Chair-for
+링크추적 960588자, 아마존 0개 []: https://www.dealnews.com/products/Logitech/Logitech-K400-Plu
+링크추적 571803자, 아마존 18개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20566443-5-lb-yes4all-vinyl-kettleb
+링크추적 573276자, 아마존 18개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20557953-6-qt-orwipo-enameled-cast-
+링크추적 720554자, 아마존 51개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20551104-6-pack-13-6-oz-premium-ori
 링크추적 403: https://dealsfinders.com/axevmen-winter-ski-gloves-amazon-deal/
 링크추적 403: https://dealsfinders.com/justfashionnow-turtle-neck-sweater-women-deal
 링크추적 403: https://dealsfinders.com/sony-linkbuds-clip-earbuds-deal/
