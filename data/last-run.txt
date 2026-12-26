@@ -8,7 +8,7 @@
 [Reddit] 피드 실패: HTTP Error 404: Not Found
 [Reddit] 피드 실패: HTTP Error 429: Too Many Requests
 [Slickdeals] 글 25개
-[Slickdeals] 아마존 딜 8개 (https://slickdeals.net/newsearch.php?mode=popdeals&searchare)
+[Slickdeals] 아마존 딜 9개 (https://slickdeals.net/newsearch.php?mode=popdeals&searchare)
 [Slickdeals] 글 25개
 [Slickdeals] 아마존 딜 14개 (https://slickdeals.net/newsearch.php?q=promo%20code&searchar)
 [Slickdeals] 글 25개
@@ -20,7 +20,7 @@
 [Slickdeals] 글 25개
 [Slickdeals] 아마존 딜 1개 (https://slickdeals.net/newsearch.php?q=code&searcharea=deals)
 [Slickdeals] 글 25개
-[Slickdeals] 아마존 딜 7개 (https://slickdeals.net/newsearch.php?q=code&searcharea=deals)
+[Slickdeals] 아마존 딜 8개 (https://slickdeals.net/newsearch.php?q=code&searcharea=deals)
 [Slickdeals] 글 25개
 [Slickdeals] 아마존 딜 0개 (https://slickdeals.net/newsearch.php?q=coupon%20code&searcha)
 [Slickdeals] 글 25개
@@ -56,7 +56,7 @@
 [Slickdeals] 글 25개
 [Slickdeals] 아마존 딜 19개 (https://slickdeals.net/newsearch.php?q=amazon&searcharea=dea)
 [Slickdeals] 글 25개
-[Slickdeals] 아마존 딜 19개 (https://slickdeals.net/newsearch.php?q=amazon&searcharea=dea)
+[Slickdeals] 아마존 딜 18개 (https://slickdeals.net/newsearch.php?q=amazon&searcharea=dea)
 [Slickdeals] 글 25개
 [Slickdeals] 아마존 딜 19개 (https://slickdeals.net/newsearch.php?q=skincare%20amazon&sea)
 [Slickdeals] 글 25개
@@ -307,7 +307,7 @@
 [BensBargains] 아마존 딜 1개 (https://www.bensbargains.com/rss/)
 [DealNews] 글 27개
 [DealNews] 아마존 딜 0개 (https://www.dealnews.com/c142/Health-Beauty/?rss=1)
-[DealNews] 글 38개
+[DealNews] 글 37개
 [DealNews] 아마존 딜 0개 (https://www.dealnews.com/c202/Clothing-Accessories/?rss=1)
 [DealNews] 글 50개
 [DealNews] 아마존 딜 0개 (https://www.dealnews.com/c196/Home-Garden/?rss=1)
@@ -375,17 +375,21 @@
 [Slickdeals] 아마존 딜 21개 (https://slickdeals.net/newsearch.php?q=bedsure%20blanket&sea)
 나눠서 확인한 상품 페이지: 0개
 차트 빈 페이지 gp/movers-and-shakers/home-garden (3781자)
-차트 빈 페이지 gp/movers-and-shakers/home-garden (346791자)
 차트 빈 페이지 gp/movers-and-shakers/home-garden (3781자)
+차트 빈 페이지 gp/movers-and-shakers/home-garden (337223자)
 차트 gp/movers-and-shakers/home-garden: 0개
+차트 빈 페이지 gp/new-releases/home-garden (3781자)
 차트 gp/new-releases/home-garden: 50개
+차트 빈 페이지 gp/bestsellers/kitchen (3781자)
 차트 gp/bestsellers/kitchen: 50개
-차트 빈 페이지 gp/movers-and-shakers/kitchen (337105자)
 차트 빈 페이지 gp/movers-and-shakers/kitchen (3781자)
-차트 빈 페이지 gp/movers-and-shakers/kitchen (337209자)
+차트 빈 페이지 gp/movers-and-shakers/kitchen (3781자)
+차트 빈 페이지 gp/movers-and-shakers/kitchen (3781자)
 차트 gp/movers-and-shakers/kitchen: 0개
 차트 빈 페이지 gp/bestsellers/home-garden/1063252 (3781자)
-차트 gp/bestsellers/home-garden/1063252: 50개
+차트 빈 페이지 gp/bestsellers/home-garden/1063252 (3781자)
+차트 빈 페이지 gp/bestsellers/home-garden/1063252 (3781자)
+차트 gp/bestsellers/home-garden/1063252: 0개
 차트 빈 페이지 gp/bestsellers/appliances (3781자)
 차트 빈 페이지 gp/bestsellers/appliances (3781자)
 차트 빈 페이지 gp/bestsellers/appliances (3781자)
@@ -397,7 +401,7 @@
 [인스타템] 37개 중 지금 할인 중 13개
 [지켜보는 상품] 사이트에서 추가한 상품 6개
 [지켜보는 상품] 7개 중 지금 할인 중 5개
-아마존 확인: 6개 (6초), 남은 것 2494개
+아마존 확인: 9개 (14초), 남은 것 2491개
 번역 실패 (gemini-flash-latest): HTTP Error 402: Payment Required
 번역 실패 (gemini-flash-lite-latest): HTTP Error 402: Payment Required
 번역 실패 (gemini-flash-latest): HTTP Error 402: Payment Required
@@ -424,13 +428,16 @@
 번역 실패 (gemini-flash-lite-latest): HTTP Error 402: Payment Required
 번역/분류: 0개
 사이트에 보이는 딜: 85
-빠진 이유: {"지금은 할인 아님": 26, "딜 글에 정가/할인가 없음": 63, "정가 부풀리기 의심": 8, "카테고리 제외": 279, "AI 판정 대기": 293, "할인 없음": 136, "정기배송 할인이라 제외": 3, "할인 작음": 21, "별점 4.0 미만 또는 리뷰 50개 미만": 124, "핫하지 않은 전자기기": 1, "중복": 4, "코드 할인 금액 모름": 2, "인기 생활템 아님": 2}
+빠진 이유: {"지금은 할인 아님": 26, "카테고리 제외": 275, "딜 글에 정가/할인가 없음": 66, "정가 부풀리기 의심": 9, "AI 판정 대기": 289, "할인 없음": 134, "정기배송 할인이라 제외": 3, "할인 작음": 21, "별점 4.0 미만 또는 리뷰 50개 미만": 123, "핫하지 않은 전자기기": 1, "중복": 4, "코드 할인 금액 모름": 2, "인기 생활템 아님": 2}
 
-링크추적 583851자, 아마존 27개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20592492-speedpark-40l-lightweight-
-링크추적 588226자, 아마존 51개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20592486-100-count-nature-s-bounty-
-링크추적 647213자, 아마존 75개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20575902-80-count-nature-s-bounty-h
-링크추적 611841자, 아마존 18개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20584839-719-99-kitchenaid-fully-au
-링크추적 668651자, 아마존 18개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20566686-fanttik-b10-pro-max-electr
+링크추적 605949자, 아마존 78개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20592510-12-pack-3-5-oz-gerber-stag
+링크추적 586465자, 아마존 27개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20592492-speedpark-40l-lightweight-
+링크추적 590804자, 아마존 51개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20592486-100-count-nature-s-bounty-
+링크추적 572198자, 아마존 18개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20573130-powera-advantage-wired-con
+링크추적 649802자, 아마존 75개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20575902-80-count-nature-s-bounty-h
+링크추적 614471자, 아마존 18개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20584839-719-99-kitchenaid-fully-au
+링크추적 671272자, 아마존 18개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20566686-fanttik-b10-pro-max-electr
+링크추적 403: https://dealsfinders.com/dog-travel-bag-with-2-food-containers/
 링크추적 403: https://dealsfinders.com/window-vacuum-squeegee-2200mah/
 링크추적 403: https://dealsfinders.com/hanging-diaper-organizer/
 링크추적 403: https://dealsfinders.com/tosoro-stone-bath-mat-deal/
