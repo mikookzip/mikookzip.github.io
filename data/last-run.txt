@@ -1,26 +1,26 @@
 [Slickdeals] 글 25개
-[Slickdeals] 아마존 딜 11개 (https://slickdeals.net/newsearch.php?mode=frontpage&searchar)
+[Slickdeals] 아마존 딜 10개 (https://slickdeals.net/newsearch.php?mode=frontpage&searchar)
 [Slickdeals] 글 25개
-[Slickdeals] 아마존 딜 24개 (https://slickdeals.net/newsearch.php?q=amazon&searcharea=dea)
+[Slickdeals] 아마존 딜 23개 (https://slickdeals.net/newsearch.php?q=amazon&searcharea=dea)
 [DealNews] 글 50개
 [DealNews] 아마존 딜 0개 (https://www.dealnews.com/?rss=1)
 [camelcamelcamel] 피드 실패: HTTP Error 403: Forbidden
 [Reddit] 피드 실패: HTTP Error 404: Not Found
 [Reddit] 피드 실패: HTTP Error 429: Too Many Requests
 [Slickdeals] 글 25개
-[Slickdeals] 아마존 딜 12개 (https://slickdeals.net/newsearch.php?mode=popdeals&searchare)
+[Slickdeals] 아마존 딜 11개 (https://slickdeals.net/newsearch.php?mode=popdeals&searchare)
 [Slickdeals] 글 25개
 [Slickdeals] 아마존 딜 11개 (https://slickdeals.net/newsearch.php?q=promo%20code&searchar)
 [Slickdeals] 글 25개
 [Slickdeals] 아마존 딜 20개 (https://slickdeals.net/newsearch.php?q=promo%20code&searchar)
 [Slickdeals] 글 25개
-[Slickdeals] 아마존 딜 23개 (https://slickdeals.net/newsearch.php?q=promo%20code&searchar)
+[Slickdeals] 아마존 딜 24개 (https://slickdeals.net/newsearch.php?q=promo%20code&searchar)
 [Slickdeals] 글 25개
 [Slickdeals] 아마존 딜 1개 (https://slickdeals.net/newsearch.php?q=code&searcharea=deals)
 [Slickdeals] 글 25개
 [Slickdeals] 아마존 딜 1개 (https://slickdeals.net/newsearch.php?q=code&searcharea=deals)
 [Slickdeals] 글 25개
-[Slickdeals] 아마존 딜 9개 (https://slickdeals.net/newsearch.php?q=code&searcharea=deals)
+[Slickdeals] 아마존 딜 8개 (https://slickdeals.net/newsearch.php?q=code&searcharea=deals)
 [Slickdeals] 글 25개
 [Slickdeals] 아마존 딜 0개 (https://slickdeals.net/newsearch.php?q=coupon%20code&searcha)
 [Slickdeals] 글 25개
@@ -66,7 +66,7 @@
 [Slickdeals] 글 25개
 [Slickdeals] 아마존 딜 18개 (https://slickdeals.net/newsearch.php?q=sunscreen%20amazon&se)
 [Slickdeals] 글 25개
-[Slickdeals] 아마존 딜 14개 (https://slickdeals.net/newsearch.php?q=serum%20amazon&search)
+[Slickdeals] 아마존 딜 13개 (https://slickdeals.net/newsearch.php?q=serum%20amazon&search)
 [Slickdeals] 글 25개
 [Slickdeals] 아마존 딜 17개 (https://slickdeals.net/newsearch.php?q=makeup%20amazon&searc)
 [Slickdeals] 글 25개
@@ -264,7 +264,7 @@
 [Slickdeals] 글 25개
 [Slickdeals] 아마존 딜 14개 (https://slickdeals.net/newsearch.php?q=amazon%20promo&search)
 [Slickdeals] 글 25개
-[Slickdeals] 아마존 딜 0개 (https://slickdeals.net/newsearch.php?q=promo%20code&forumcho)
+[Slickdeals] 아마존 딜 1개 (https://slickdeals.net/newsearch.php?q=promo%20code&forumcho)
 [Slickdeals] 글 25개
 [Slickdeals] 아마존 딜 0개 (https://slickdeals.net/newsearch.php?q=promo%20code&forumcho)
 [Slickdeals] 글 25개
@@ -306,11 +306,11 @@
 [BensBargains] 아마존 딜 3개 (https://www.bensbargains.com/rss/)
 [DealNews] 글 25개
 [DealNews] 아마존 딜 0개 (https://www.dealnews.com/c142/Health-Beauty/?rss=1)
-[DealNews] 글 50개
+[DealNews] 글 49개
 [DealNews] 아마존 딜 0개 (https://www.dealnews.com/c202/Clothing-Accessories/?rss=1)
 [DealNews] 글 50개
 [DealNews] 아마존 딜 0개 (https://www.dealnews.com/c196/Home-Garden/?rss=1)
-[DealNews] 글 46개
+[DealNews] 글 47개
 [DealNews] 아마존 딜 0개 (https://www.dealnews.com/s313/Amazon/?rss=1)
 [Slickdeals] 글 25개
 [Slickdeals] 아마존 딜 4개 (https://slickdeals.net/newsearch.php?q=beauty%20of%20joseon%)
@@ -373,19 +373,22 @@
 [Slickdeals] 글 0개
 [Slickdeals] 아마존 딜 0개 (https://slickdeals.net/newsearch.php?q=aprilskin%20carrotene)
 나눠서 확인한 상품 페이지: 0개
-차트 빈 페이지 gp/movers-and-shakers/fashion/1040660 (334920자)
-차트 빈 페이지 gp/movers-and-shakers/fashion/1040660 (337068자)
-차트 빈 페이지 gp/movers-and-shakers/fashion/1040660 (333694자)
+차트 빈 페이지 gp/movers-and-shakers/fashion/1040660 (333529자)
+차트 빈 페이지 gp/movers-and-shakers/fashion/1040660 (3781자)
+차트 빈 페이지 gp/movers-and-shakers/fashion/1040660 (3781자)
 차트 gp/movers-and-shakers/fashion/1040660: 0개
 차트 gp/bestsellers/fashion/679337011: 50개
-차트 gp/bestsellers/fashion/15743631: 50개
+차트 빈 페이지 gp/bestsellers/fashion/15743631 (3781자)
+차트 빈 페이지 gp/bestsellers/fashion/15743631 (3781자)
+차트 빈 페이지 gp/bestsellers/fashion/15743631 (3781자)
+차트 gp/bestsellers/fashion/15743631: 0개
 차트 빈 페이지 gp/bestsellers/home-garden (3781자)
 차트 빈 페이지 gp/bestsellers/home-garden (3781자)
 차트 빈 페이지 gp/bestsellers/home-garden (3781자)
 차트 gp/bestsellers/home-garden: 0개
-차트 빈 페이지 gp/movers-and-shakers/home-garden (337376자)
-차트 빈 페이지 gp/movers-and-shakers/home-garden (339510자)
-차트 빈 페이지 gp/movers-and-shakers/home-garden (339302자)
+차트 빈 페이지 gp/movers-and-shakers/home-garden (3781자)
+차트 빈 페이지 gp/movers-and-shakers/home-garden (3781자)
+차트 빈 페이지 gp/movers-and-shakers/home-garden (3781자)
 차트 gp/movers-and-shakers/home-garden: 0개
 차트 gp/new-releases/home-garden: 49개
 차트로 감시 목록 추가: 0개 (전체 6007개)
@@ -395,7 +398,7 @@
 [인스타템] 37개 중 지금 할인 중 13개
 [지켜보는 상품] 사이트에서 추가한 상품 6개
 [지켜보는 상품] 7개 중 지금 할인 중 5개
-아마존 확인: 0개 (3초), 남은 것 2500개
+아마존 확인: 14개 (6초), 남은 것 2486개
 번역 실패 (gemini-flash-latest): HTTP Error 402: Payment Required
 번역 실패 (gemini-flash-lite-latest): HTTP Error 402: Payment Required
 번역 실패 (gemini-flash-latest): HTTP Error 402: Payment Required
@@ -421,24 +424,27 @@
 번역 실패 (gemini-flash-latest): HTTP Error 402: Payment Required
 번역 실패 (gemini-flash-lite-latest): HTTP Error 402: Payment Required
 번역/분류: 0개
-사이트에 보이는 딜: 95
-빠진 이유: {"지금은 할인 아님": 26, "딜 글에 정가/할인가 없음": 41, "카테고리 제외": 315, "AI 판정 대기": 323, "핫하지 않은 전자기기": 1, "정기배송 할인이라 제외": 4, "할인 없음": 178, "별점 4.0 미만 또는 리뷰 50개 미만": 160, "중복": 4, "할인 작음": 28, "코드 할인 금액 모름": 2, "정가 부풀리기 의심": 8, "인기 생활템 아님": 3}
+사이트에 보이는 딜: 96
+빠진 이유: {"지금은 할인 아님": 26, "딜 글에 정가/할인가 없음": 40, "카테고리 제외": 314, "AI 판정 대기": 323, "핫하지 않은 전자기기": 1, "정기배송 할인이라 제외": 4, "할인 없음": 175, "별점 4.0 미만 또는 리뷰 50개 미만": 160, "중복": 4, "할인 작음": 28, "코드 할인 금액 모름": 2, "정가 부풀리기 의심": 8, "인기 생활템 아님": 3}
 
-링크추적 644910자, 아마존 15개 ['amazon.com', 'amazon.com']: https://slickdeals.net/f/20587260-379-piece-lego-creator-fie
-링크추적 590851자, 아마존 36개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20591907-cooljob-a7-cut-resistant-w
-링크추적 569245자, 아마존 0개 []: https://slickdeals.net/f/20591901-amazon-essentials-women-st
+링크추적 587055자, 아마존 36개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20591907-cooljob-a7-cut-resistant-w
+링크추적 565420자, 아마존 0개 []: https://slickdeals.net/f/20591901-amazon-essentials-women-st
+링크추적 917723자, 아마존 0개 []: https://www.dealnews.com/Sun-Chips-100-Whole-Grain-Chips-Var
+링크추적 923678자, 아마존 0개 []: https://www.dealnews.com/products/Bosch/7-A-1-2-Hammer-Drill
 링크추적 963513자, 아마존 0개 []: https://www.dealnews.com/products/Lenovo/Lenovo-Idea-Pad-Sli
-링크추적 738601자, 아마존 75개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20575596-select-accounts-30-count-k
-링크추적 623774자, 아마존 18개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20529942-24-oz-owala-freesip-twist-
+링크추적 656880자, 아마존 39개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20572734-ac-18-68-2-9-6-cup-rubberm
+링크추적 732860자, 아마존 75개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20575596-select-accounts-30-count-k
+링크추적 618125자, 아마존 18개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20529942-24-oz-owala-freesip-twist-
+링크추적 403: https://dealsfinders.com/bedstory-king-mattress-sale-amazon/
 링크추적 403: https://dealsfinders.com/5-pack-adhesive-bathroom-holders-dispensers-3
 링크추적 403: https://dealsfinders.com/goodcook-everyware-40-piece-food-storage/
 
 아마존 언급했지만 상품번호 못 찾은 글:
 Slickdeals: Amazon Essentials Men Slim-fit Stretch Jean (Various) $7 + F | https://slickdeals.net/f/20591196-amazon-essentials-men-slim-fit-jeans?utm_source=rss&utm_content=fp&utm_medium=RSS2
+Slickdeals: 7-Oz Gillette TGS Series Moisturizing Shave Gel $2 + Free S& | https://slickdeals.net/f/20586225-7-oz-gillette-tgs-series-moisturizing-shave-gel-1-99-free-shipping-w-prime-or-6-fee-pe
 Slickdeals: Amazon Essentials Women Studio Terry Jumpsuit - $4.99 | https://slickdeals.net/f/20591901-amazon-essentials-women-studio-terry-jumpsuit-4-99?utm_source=rss&utm_content=def&utm_
+DealNews: SunChips 100% Whole Grain Chips Variety 40-Pack for $15 + fr | https://www.dealnews.com/Sun-Chips-100-Whole-Grain-Chips-Variety-40-Pack-for-15-free-shipping-w-Prime/22540315.html?iref
+DealNews: 7A 1/2" Hammer Drill for $89 + free shipping | https://www.dealnews.com/products/Bosch/7-A-1-2-Hammer-Drill/16559.html?iref=rss
 DealNews: Lenovo IdeaPad Slim 3i 15.6-Inch Laptop for $300 + free ship | https://www.dealnews.com/products/Lenovo/Lenovo-Idea-Pad-Slim-3-i-15-6-Inch-Laptop/516661.html?iref=rss
 DealNews: HexClad Hybrid 7" Nonstick Frying Pan for $65 + free shippin | https://www.dealnews.com/Hex-Clad-Hybrid-7-Nonstick-Frying-Pan-for-65-free-shipping-w-Prime/22540298.html?iref=rss
 DealNews: Under Armour Women's Rival Core Short Sleeve T-Shirt for $17 | https://www.dealnews.com/Under-Armour-Womens-Rival-Core-Short-Sleeve-T-Shirt-for-17-shipping-varies/22540297.html?iref=r
-DealNews: OBDResource CP30 12-24V Circuit Probe Tester for $50 + free  | https://www.dealnews.com/products/OBDResource/OBDResource-Automotive-Circuit-Tester/510421.html?iref=rss
-DealNews: Lenovo Legion Control Gaming Mouse Pad Large for $8 + free s | https://www.dealnews.com/products/Lenovo/Lenovo-Legion-Control-Gaming-Mouse-Pad-Large/544092.html?iref=rss
-DealNews: HexClad Hybrid Nonstick 2-Quart Saucier w/ Lid for $104 + fr | https://www.dealnews.com/Hex-Clad-Hybrid-Nonstick-2-Quart-Saucier-w-Lid-for-104-free-shipping-w-Prime/22540280.html?iref
