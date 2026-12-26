@@ -1,5 +1,5 @@
 [Slickdeals] 글 25개
-[Slickdeals] 아마존 딜 12개 (https://slickdeals.net/newsearch.php?mode=frontpage&searchar)
+[Slickdeals] 아마존 딜 14개 (https://slickdeals.net/newsearch.php?mode=frontpage&searchar)
 [Slickdeals] 글 25개
 [Slickdeals] 아마존 딜 24개 (https://slickdeals.net/newsearch.php?q=amazon&searcharea=dea)
 [DealNews] 글 50개
@@ -8,13 +8,13 @@
 [Reddit] 피드 실패: HTTP Error 404: Not Found
 [Reddit] 피드 실패: HTTP Error 429: Too Many Requests
 [Slickdeals] 글 25개
-[Slickdeals] 아마존 딜 10개 (https://slickdeals.net/newsearch.php?mode=popdeals&searchare)
+[Slickdeals] 아마존 딜 7개 (https://slickdeals.net/newsearch.php?mode=popdeals&searchare)
 [Slickdeals] 글 25개
-[Slickdeals] 아마존 딜 13개 (https://slickdeals.net/newsearch.php?q=promo%20code&searchar)
+[Slickdeals] 아마존 딜 12개 (https://slickdeals.net/newsearch.php?q=promo%20code&searchar)
 [Slickdeals] 글 25개
 [Slickdeals] 아마존 딜 17개 (https://slickdeals.net/newsearch.php?q=promo%20code&searchar)
 [Slickdeals] 글 25개
-[Slickdeals] 아마존 딜 22개 (https://slickdeals.net/newsearch.php?q=promo%20code&searchar)
+[Slickdeals] 아마존 딜 23개 (https://slickdeals.net/newsearch.php?q=promo%20code&searchar)
 [Slickdeals] 글 25개
 [Slickdeals] 아마존 딜 2개 (https://slickdeals.net/newsearch.php?q=code&searcharea=deals)
 [Slickdeals] 글 25개
@@ -40,7 +40,7 @@
 [Slickdeals] 글 25개
 [Slickdeals] 아마존 딜 24개 (https://slickdeals.net/newsearch.php?q=amazon%20code&searcha)
 [Slickdeals] 글 25개
-[Slickdeals] 아마존 딜 21개 (https://slickdeals.net/newsearch.php?q=clip%20coupon&searcha)
+[Slickdeals] 아마존 딜 20개 (https://slickdeals.net/newsearch.php?q=clip%20coupon&searcha)
 [Slickdeals] 글 25개
 [Slickdeals] 아마존 딜 18개 (https://slickdeals.net/newsearch.php?q=clip%20coupon&searcha)
 [Slickdeals] 글 25개
@@ -94,7 +94,7 @@
 [Slickdeals] 글 25개
 [Slickdeals] 아마존 딜 18개 (https://slickdeals.net/newsearch.php?q=kitchen%20amazon&sear)
 [Slickdeals] 글 25개
-[Slickdeals] 아마존 딜 13개 (https://slickdeals.net/newsearch.php?q=home%20amazon&searcha)
+[Slickdeals] 아마존 딜 14개 (https://slickdeals.net/newsearch.php?q=home%20amazon&searcha)
 [Slickdeals] 글 25개
 [Slickdeals] 아마존 딜 18개 (https://slickdeals.net/newsearch.php?q=storage%20amazon&sear)
 [Slickdeals] 글 25개
@@ -294,7 +294,7 @@
 [9to5Toys] 글 50개
 [9to5Toys] 아마존 딜 16개 (https://9to5toys.com/feed/)
 [9to5Toys] 글 50개
-짧은 링크 https://link.amazon/B04d7dSXn → <!DOCTYPE html><html><head> <meta charset="utf-8"> <meta name="viewport" content="width=device-width, initial-scale=1, s
+짧은 링크 https://link.amazon/B04d7dSXn → https://www.amazon.com/s?k=Pixel+11&i=todays-deals&crid=1WLLU3JMRXFDW&sprefix=pixel+11%2Ctodays-deals%2C120&linkCode=sl2
 [9to5Toys] 아마존 딜 13개 (https://9to5toys.com/guides/amazon/feed/)
 [PassionForSavings] 글 35개
 [PassionForSavings] 아마존 딜 4개 (https://passionforsavings.com/feed/)
@@ -377,24 +377,18 @@
 나눠서 확인한 상품 페이지: 0개
 차트 빈 페이지 gp/movers-and-shakers/home-garden (3781자)
 차트 빈 페이지 gp/movers-and-shakers/home-garden (3781자)
-차트 빈 페이지 gp/movers-and-shakers/home-garden (337985자)
+차트 빈 페이지 gp/movers-and-shakers/home-garden (3781자)
 차트 gp/movers-and-shakers/home-garden: 0개
-차트 빈 페이지 gp/new-releases/home-garden (3781자)
-차트 빈 페이지 gp/new-releases/home-garden (3781자)
-차트 빈 페이지 gp/new-releases/home-garden (3781자)
-차트 gp/new-releases/home-garden: 0개
+차트 gp/new-releases/home-garden: 50개
 차트 빈 페이지 gp/bestsellers/kitchen (3781자)
-차트 빈 페이지 gp/bestsellers/kitchen (3781자)
-차트 빈 페이지 gp/bestsellers/kitchen (3781자)
-차트 gp/bestsellers/kitchen: 0개
-차트 빈 페이지 gp/movers-and-shakers/kitchen (3781자)
+차트 gp/bestsellers/kitchen: 50개
+차트 빈 페이지 gp/movers-and-shakers/kitchen (339789자)
 차트 빈 페이지 gp/movers-and-shakers/kitchen (3781자)
 차트 빈 페이지 gp/movers-and-shakers/kitchen (3781자)
 차트 gp/movers-and-shakers/kitchen: 0개
 차트 빈 페이지 gp/bestsellers/home-garden/1063252 (3781자)
 차트 빈 페이지 gp/bestsellers/home-garden/1063252 (3781자)
-차트 빈 페이지 gp/bestsellers/home-garden/1063252 (3781자)
-차트 gp/bestsellers/home-garden/1063252: 0개
+차트 gp/bestsellers/home-garden/1063252: 50개
 차트 빈 페이지 gp/bestsellers/appliances (3781자)
 차트 빈 페이지 gp/bestsellers/appliances (3781자)
 차트 빈 페이지 gp/bestsellers/appliances (3781자)
@@ -406,7 +400,7 @@
 [인스타템] 37개 중 지금 할인 중 13개
 [지켜보는 상품] 사이트에서 추가한 상품 6개
 [지켜보는 상품] 7개 중 지금 할인 중 5개
-아마존 확인: 15개 (7초), 남은 것 2485개
+아마존 확인: 9개 (8초), 남은 것 2491개
 번역 실패 (gemini-flash-latest): HTTP Error 402: Payment Required
 번역 실패 (gemini-flash-lite-latest): HTTP Error 402: Payment Required
 번역 실패 (gemini-flash-latest): HTTP Error 402: Payment Required
@@ -433,19 +427,21 @@
 번역 실패 (gemini-flash-lite-latest): HTTP Error 402: Payment Required
 번역/분류: 0개
 사이트에 보이는 딜: 60
-빠진 이유: {"지금은 할인 아님": 26, "카테고리 제외": 467, "AI 판정 대기": 337, "딜 글에 정가/할인가 없음": 53, "정기배송 할인이라 제외": 2, "별점 4.0 미만 또는 리뷰 50개 미만": 250, "핫하지 않은 전자기기": 1, "할인 없음": 294, "할인 작음": 46, "정가 부풀리기 의심": 25, "인기 생활템 아님": 3, "중복": 1, "코드 할인 금액 모름": 2, "트렌디하지 않은 패션": 1}
+빠진 이유: {"지금은 할인 아님": 26, "별점 4.0 미만 또는 리뷰 50개 미만": 247, "카테고리 제외": 464, "AI 판정 대기": 335, "딜 글에 정가/할인가 없음": 55, "정기배송 할인이라 제외": 2, "핫하지 않은 전자기기": 1, "할인 없음": 293, "할인 작음": 46, "정가 부풀리기 의심": 25, "인기 생활템 아님": 3, "중복": 1, "코드 할인 금액 모름": 2, "트렌디하지 않은 패션": 1}
 
-링크추적 603812자, 아마존 81개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20589450-lwsff-upright-bamboo-napki
-링크추적 589748자, 아마존 57개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20589447-14-oz-amazon-grocery-class
-링크추적 568601자, 아마존 18개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20589432-pandora-family-always-enci
-링크추적 574784자, 아마존 18개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20555364-memory-foam-ergonomic-seat
-링크추적 580188자, 아마존 18개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20581263-genicook-9-piece-christmas
-링크추적 732886자, 아마존 78개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20581266-10-count-atkins-endulge-ca
-링크추적 670024자, 아마존 18개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20563710-stanley-next-x-nature-25-o
+링크추적 605794자, 아마존 81개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20589450-lwsff-upright-bamboo-napki
+링크추적 591709자, 아마존 57개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20589447-14-oz-amazon-grocery-class
+링크추적 570515자, 아마존 18개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20589432-pandora-family-always-enci
+링크추적 576732자, 아마존 18개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20555364-memory-foam-ergonomic-seat
+링크추적 582116자, 아마존 18개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20581263-genicook-9-piece-christmas
+링크추적 734792자, 아마존 78개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20581266-10-count-atkins-endulge-ca
+링크추적 671983자, 아마존 18개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20563710-stanley-next-x-nature-25-o
+링크추적 403: https://dealsfinders.com/guanci-silicone-lids-3-pack-just-9-98/
+링크추적 403: https://dealsfinders.com/prettygarden-womens-2-piece-sweat-set/
+링크추적 403: https://dealsfinders.com/glow-recipe-skincare-set/
 링크추적 403: https://dealsfinders.com/crocs-x-disney-mickey-mouse-clogs/
 링크추적 403: https://dealsfinders.com/dr-teals-pure-epsom-salt-body-scrub/
 링크추적 403: https://dealsfinders.com/carhartt-paxton-1889-sweatshirt-sale/
-링크추적 403: https://dealsfinders.com/hoop-earrings/
 
 아마존 언급했지만 상품번호 못 찾은 글:
 DealNews: EverFoams Women's Curly Memory Foam House Slippers for $14 + | https://www.dealnews.com/Ever-Foams-Womens-Curly-Memory-Foam-House-Slippers-for-14-free-shipping-w-Prime/22538257.html?i
