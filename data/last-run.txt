@@ -1,5 +1,5 @@
 [Slickdeals] 글 25개
-[Slickdeals] 아마존 딜 12개 (https://slickdeals.net/newsearch.php?mode=frontpage&searchar)
+[Slickdeals] 아마존 딜 11개 (https://slickdeals.net/newsearch.php?mode=frontpage&searchar)
 [Slickdeals] 글 25개
 [Slickdeals] 아마존 딜 22개 (https://slickdeals.net/newsearch.php?q=amazon&searcharea=dea)
 [DealNews] 글 50개
@@ -250,7 +250,7 @@
 [Slickdeals] 글 25개
 [Slickdeals] 아마존 딜 5개 (https://slickdeals.net/newsearch.php?q=code%20amazon&searcha)
 [Slickdeals] 글 25개
-[Slickdeals] 아마존 딜 19개 (https://slickdeals.net/newsearch.php?q=code%20amazon&searcha)
+[Slickdeals] 아마존 딜 18개 (https://slickdeals.net/newsearch.php?q=code%20amazon&searcha)
 [Slickdeals] 글 25개
 [Slickdeals] 아마존 딜 0개 (https://slickdeals.net/newsearch.php?q=coupon%20code%20amazo)
 [Slickdeals] 글 25개
@@ -367,30 +367,30 @@
 [Slickdeals] 글 25개
 [Slickdeals] 아마존 딜 16개 (https://slickdeals.net/newsearch.php?q=manuka%20honey&search)
 [Slickdeals] 글 25개
-[Slickdeals] 아마존 딜 14개 (https://slickdeals.net/newsearch.php?q=amazon&searcharea=dea)
+[Slickdeals] 아마존 딜 13개 (https://slickdeals.net/newsearch.php?q=amazon&searcharea=dea)
 [Slickdeals] 글 25개
-[Slickdeals] 아마존 딜 5개 (https://slickdeals.net/newsearch.php?q=amazon&searcharea=dea)
+[Slickdeals] 아마존 딜 6개 (https://slickdeals.net/newsearch.php?q=amazon&searcharea=dea)
 [Slickdeals] 글 25개
 [Slickdeals] 아마존 딜 20개 (https://slickdeals.net/newsearch.php?q=amazon&searcharea=dea)
 나눠서 확인한 상품 페이지: 0개
 차트 빈 페이지 gp/bestsellers/fashion (3781자)
-차트 빈 페이지 gp/bestsellers/fashion (3781자)
-차트 빈 페이지 gp/bestsellers/fashion (3781자)
-차트 gp/bestsellers/fashion: 0개
+차트 gp/bestsellers/fashion: 52개
 차트 빈 페이지 gp/movers-and-shakers/fashion (3781자)
-차트 빈 페이지 gp/movers-and-shakers/fashion (3781자)
+차트 빈 페이지 gp/movers-and-shakers/fashion (342060자)
 차트 빈 페이지 gp/movers-and-shakers/fashion (3781자)
 차트 gp/movers-and-shakers/fashion: 0개
 차트 빈 페이지 gp/new-releases/fashion (3781자)
-차트 gp/new-releases/fashion: 50개
+차트 빈 페이지 gp/new-releases/fashion (3781자)
+차트 빈 페이지 gp/new-releases/fashion (3781자)
+차트 gp/new-releases/fashion: 0개
 차트 빈 페이지 gp/bestsellers/fashion/1040660 (3781자)
 차트 빈 페이지 gp/bestsellers/fashion/1040660 (3781자)
 차트 gp/bestsellers/fashion/1040660: 50개
-차트 빈 페이지 gp/movers-and-shakers/fashion/1040660 (3781자)
-차트 빈 페이지 gp/movers-and-shakers/fashion/1040660 (333619자)
-차트 빈 페이지 gp/movers-and-shakers/fashion/1040660 (333718자)
+차트 빈 페이지 gp/movers-and-shakers/fashion/1040660 (335853자)
+차트 빈 페이지 gp/movers-and-shakers/fashion/1040660 (343191자)
+차트 빈 페이지 gp/movers-and-shakers/fashion/1040660 (337372자)
 차트 gp/movers-and-shakers/fashion/1040660: 0개
-차트 gp/bestsellers/fashion/679337011: 50개
+차트 gp/bestsellers/fashion/679337011: 52개
 차트로 감시 목록 추가: 0개 (전체 6095개)
 짧은 링크 https://link.amazon/B0dCXK3Mv → https://www.amazon.com/dp/B00ICT8JRC/ref=cm_sw_r_as_gl_api_gl_i_C2PR739Q2H8PSB51HKXP?linkCode=ml1&tag=mikookzip-20&linkI
 [PICK] 내 추천 딜 1개
@@ -398,7 +398,7 @@
 [인스타템] 37개 중 지금 할인 중 13개
 [지켜보는 상품] 사이트에서 추가한 상품 6개
 [지켜보는 상품] 7개 중 지금 할인 중 5개
-아마존 확인: 0개 (6초), 남은 것 2500개
+아마존 확인: 2개 (8초), 남은 것 2498개
 번역 실패 (gemini-flash-latest): HTTP Error 402: Payment Required
 번역 실패 (gemini-flash-lite-latest): HTTP Error 402: Payment Required
 번역 실패 (gemini-flash-latest): HTTP Error 402: Payment Required
@@ -425,27 +425,31 @@
 번역 실패 (gemini-flash-lite-latest): HTTP Error 402: Payment Required
 번역/분류: 0개
 사이트에 보이는 딜: 89
-빠진 이유: {"지금은 할인 아님": 26, "AI 판정 대기": 287, "카테고리 제외": 281, "딜 글에 정가/할인가 없음": 57, "별점 4.0 미만 또는 리뷰 50개 미만": 116, "할인 작음": 24, "할인 없음": 133, "중복": 5, "정기배송 할인이라 제외": 3, "인기 생활템 아님": 3, "핫하지 않은 전자기기": 1, "코드 할인 금액 모름": 2, "정가 부풀리기 의심": 6}
+빠진 이유: {"지금은 할인 아님": 26, "AI 판정 대기": 287, "카테고리 제외": 280, "딜 글에 정가/할인가 없음": 57, "별점 4.0 미만 또는 리뷰 50개 미만": 116, "할인 작음": 24, "할인 없음": 132, "중복": 5, "정기배송 할인이라 제외": 3, "인기 생활템 아님": 3, "핫하지 않은 전자기기": 1, "코드 할인 금액 모름": 2, "정가 부풀리기 의심": 6}
 
-링크추적 642696자, 아마존 48개 ['amazon.com', 'amazon.com']: https://slickdeals.net/f/20581548-lomon-women-s-crew-neck-pu
-링크추적 583883자, 아마존 51개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20592939-14-oz-french-s-classic-yel
-링크추적 561531자, 아마존 15개 ['amazon.com/Puppet-Mas...436&amp;sr=8-1', 'amazon.com/Puppet-Mas...436&amp;sr=8-1']: https://slickdeals.net/f/20564880-puppet-master-the-legacy-b
-링크추적 575224자, 아마존 18개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20567679-fleece-lined-golf-pants-fo
-링크추적 574733자, 아마존 18개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20567676-long-sleeve-workout-tops-f
-링크추적 574807자, 아마존 18개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20567658-women-s-sun-shirts-upf-50-
-링크추적 575957자, 아마존 18개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20567646-rechargeable-battery-night
-링크추적 571270자, 아마존 18개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20567631-womens-boho-blouses-long-s
-링크추적 571901자, 아마존 18개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20567625-women-s-high-waisted-leggi
-링크추적 617787자, 아마존 18개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20567607-candle-warmer-lamp-with-ti
-링크추적 575612자, 아마존 18개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20567604-travel-vacuum-bags-with-el
-링크추적 575566자, 아마존 18개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20567577-christmas-birthday-gifts-f
-링크추적 575583자, 아마존 18개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20567532-floral-corset-dress-for-wo
-링크추적 620165자, 아마존 39개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20576877-1-1-oz-amazon-grocery-dill
-링크추적 1004182자, 아마존 51개 ['amazon.com', 'amazon.com']: https://slickdeals.net/f/20584746-rockdove-men-s-sherpa-line
-링크추적 601092자, 아마존 78개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20585412-15-count-kind-kids-granola
+링크추적 642408자, 아마존 48개 ['amazon.com', 'amazon.com']: https://slickdeals.net/f/20581548-lomon-women-s-crew-neck-pu
+링크추적 583626자, 아마존 51개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20592939-14-oz-french-s-classic-yel
+링크추적 643082자, 아마존 75개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20585289-12-pack-12-oz-c4-performan
+링크추적 561446자, 아마존 15개 ['amazon.com/Puppet-Mas...436&amp;sr=8-1', 'amazon.com/Puppet-Mas...436&amp;sr=8-1']: https://slickdeals.net/f/20564880-puppet-master-the-legacy-b
+링크추적 574960자, 아마존 18개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20567679-fleece-lined-golf-pants-fo
+링크추적 574480자, 아마존 18개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20567676-long-sleeve-workout-tops-f
+링크추적 574558자, 아마존 18개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20567658-women-s-sun-shirts-upf-50-
+링크추적 575689자, 아마존 18개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20567646-rechargeable-battery-night
+링크추적 571014자, 아마존 18개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20567631-womens-boho-blouses-long-s
+링크추적 571666자, 아마존 18개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20567625-women-s-high-waisted-leggi
+링크추적 617541자, 아마존 18개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20567607-candle-warmer-lamp-with-ti
+링크추적 575336자, 아마존 18개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20567604-travel-vacuum-bags-with-el
+링크추적 575438자, 아마존 18개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20567577-christmas-birthday-gifts-f
+링크추적 575367자, 아마존 18개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20567532-floral-corset-dress-for-wo
+링크추적 620518자, 아마존 39개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20576877-1-1-oz-amazon-grocery-dill
+링크추적 1004555자, 아마존 51개 ['amazon.com', 'amazon.com']: https://slickdeals.net/f/20584746-rockdove-men-s-sherpa-line
+링크추적 601418자, 아마존 78개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20585412-15-count-kind-kids-granola
+링크추적 403: https://dealsfinders.com/touchless-infrared-forehead-thermometer-just-
+링크추적 403: https://dealsfinders.com/24-pcs-pink-christmas-can-cooler-sleeves-12oz
+링크추적 403: https://dealsfinders.com/jelly-seamless-push-up-bra/
+링크추적 403: https://dealsfinders.com/felt-montessori-busy-book/
 링크추적 403: https://dealsfinders.com/flawlessflow-5-pcs-colorful-makeup-sponge/
 링크추적 403: https://dealsfinders.com/squirrel-brand-sweet-brown-butter-cashews-3-5
-링크추적 403: https://dealsfinders.com/libin-men-upf-cargo-pants/
 
 아마존 언급했지만 상품번호 못 찾은 글:
 Slickdeals: Amazon Essentials Women Regular-fit Double Breasted Wool Ble | https://slickdeals.net/f/20590116-19-99-amazon-essentials-women-regular-fit-double-breasted-wool-blend-longline-coat?utm
