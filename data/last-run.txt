@@ -1,14 +1,14 @@
 [Slickdeals] 글 25개
-[Slickdeals] 아마존 딜 7개 (https://slickdeals.net/newsearch.php?mode=frontpage&searchar)
+[Slickdeals] 아마존 딜 6개 (https://slickdeals.net/newsearch.php?mode=frontpage&searchar)
 [Slickdeals] 글 25개
-[Slickdeals] 아마존 딜 22개 (https://slickdeals.net/newsearch.php?q=amazon&searcharea=dea)
-[DealNews] 글 49개
+[Slickdeals] 아마존 딜 23개 (https://slickdeals.net/newsearch.php?q=amazon&searcharea=dea)
+[DealNews] 글 50개
 [DealNews] 아마존 딜 0개 (https://www.dealnews.com/?rss=1)
 [camelcamelcamel] 피드 실패: HTTP Error 403: Forbidden
 [Reddit] 피드 실패: HTTP Error 404: Not Found
 [Reddit] 피드 실패: HTTP Error 429: Too Many Requests
 [Slickdeals] 글 25개
-[Slickdeals] 아마존 딜 8개 (https://slickdeals.net/newsearch.php?mode=popdeals&searchare)
+[Slickdeals] 아마존 딜 6개 (https://slickdeals.net/newsearch.php?mode=popdeals&searchare)
 [Slickdeals] 글 25개
 [Slickdeals] 아마존 딜 5개 (https://slickdeals.net/newsearch.php?q=promo%20code&searchar)
 [Slickdeals] 글 25개
@@ -54,9 +54,9 @@
 [Slickdeals] 글 25개
 [Slickdeals] 아마존 딜 0개 (https://slickdeals.net/newsearch.php?q=amazon&searcharea=dea)
 [Slickdeals] 글 25개
-[Slickdeals] 아마존 딜 21개 (https://slickdeals.net/newsearch.php?q=amazon&searcharea=dea)
-[Slickdeals] 글 25개
 [Slickdeals] 아마존 딜 18개 (https://slickdeals.net/newsearch.php?q=amazon&searcharea=dea)
+[Slickdeals] 글 25개
+[Slickdeals] 아마존 딜 19개 (https://slickdeals.net/newsearch.php?q=amazon&searcharea=dea)
 [Slickdeals] 글 25개
 [Slickdeals] 아마존 딜 20개 (https://slickdeals.net/newsearch.php?q=skincare%20amazon&sea)
 [Slickdeals] 글 25개
@@ -74,7 +74,7 @@
 [Slickdeals] 글 25개
 [Slickdeals] 아마존 딜 19개 (https://slickdeals.net/newsearch.php?q=beauty%20amazon&searc)
 [Slickdeals] 글 25개
-[Slickdeals] 아마존 딜 22개 (https://slickdeals.net/newsearch.php?q=snack%20amazon&search)
+[Slickdeals] 아마존 딜 23개 (https://slickdeals.net/newsearch.php?q=snack%20amazon&search)
 [Slickdeals] 글 25개
 [Slickdeals] 아마존 딜 22개 (https://slickdeals.net/newsearch.php?q=grocery%20amazon&sear)
 [Slickdeals] 글 25개
@@ -279,7 +279,7 @@
 [KrazyCouponLady] 글 1700개
 [KrazyCouponLady] 아마존 딜 0개 (https://thekrazycouponlady.com/rss)
 [KrazyCouponLady] 피드 실패: HTTP Error 404: Not Found
-[RainingHotCoupons] 피드 실패: HTTP Error 403: Forbidden
+[RainingHotCoupons] 피드 실패: mismatched tag: line 93, column 2
 [DealsFinders] 글 10개
 [DealsFinders] 아마존 딜 0개 (https://dealsfinders.com/feed/)
 [TheSavvyCouple] 글 11개
@@ -297,25 +297,24 @@
 [9to5Toys] 아마존 딜 12개 (https://9to5toys.com/guides/amazon/feed/)
 [PassionForSavings] 글 35개
 [PassionForSavings] 아마존 딜 3개 (https://passionforsavings.com/feed/)
-[LivingRichWithCoupons] 글 45개
-[LivingRichWithCoupons] 아마존 딜 0개 (https://www.livingrichwithcoupons.com/feed)
+[LivingRichWithCoupons] 피드 실패: mismatched tag: line 93, column 2
 [TheFreebieGuy] 글 40개
 [TheFreebieGuy] 아마존 딜 0개 (https://thefreebieguy.com/feed/)
 [MojoSavings] 피드 실패: HTTP Error 429: Too Many Requests
 [BensBargains] 글 20개
 [BensBargains] 아마존 딜 0개 (https://www.bensbargains.com/rss/)
-[DealNews] 글 33개
+[DealNews] 글 36개
 [DealNews] 아마존 딜 0개 (https://www.dealnews.com/c142/Health-Beauty/?rss=1)
 [DealNews] 글 26개
 [DealNews] 아마존 딜 0개 (https://www.dealnews.com/c202/Clothing-Accessories/?rss=1)
-[DealNews] 글 49개
-[DealNews] 아마존 딜 0개 (https://www.dealnews.com/c196/Home-Garden/?rss=1)
 [DealNews] 글 48개
+[DealNews] 아마존 딜 0개 (https://www.dealnews.com/c196/Home-Garden/?rss=1)
+[DealNews] 글 46개
 [DealNews] 아마존 딜 0개 (https://www.dealnews.com/s313/Amazon/?rss=1)
 [Slickdeals] 글 25개
 [Slickdeals] 아마존 딜 12개 (https://slickdeals.net/newsearch.php?q=anker%20power%20bank&)
 [Slickdeals] 글 25개
-[Slickdeals] 아마존 딜 9개 (https://slickdeals.net/newsearch.php?q=fujifilm%20instax&sea)
+[Slickdeals] 아마존 딜 8개 (https://slickdeals.net/newsearch.php?q=fujifilm%20instax&sea)
 [Slickdeals] 글 25개
 [Slickdeals] 아마존 딜 6개 (https://slickdeals.net/newsearch.php?q=bose%20quietcomfort&s)
 [Slickdeals] 글 25개
@@ -374,23 +373,24 @@
 [Slickdeals] 아마존 딜 16개 (https://slickdeals.net/newsearch.php?q=quest%20protein%20chi)
 나눠서 확인한 상품 페이지: 0개
 차트 빈 페이지 gp/bestsellers/beauty/11057241?pg=2 (3781자)
-차트 빈 페이지 gp/bestsellers/beauty/11057241?pg=2 (3781자)
-차트 빈 페이지 gp/bestsellers/beauty/11057241?pg=2 (3781자)
-차트 gp/bestsellers/beauty/11057241?pg=2: 0개
-차트 gp/bestsellers/beauty/11062741?pg=2: 50개
+차트 gp/bestsellers/beauty/11057241?pg=2: 50개
+차트 빈 페이지 gp/bestsellers/beauty/11062741?pg=2 (3781자)
+차트 빈 페이지 gp/bestsellers/beauty/11062741?pg=2 (3781자)
+차트 빈 페이지 gp/bestsellers/beauty/11062741?pg=2 (3781자)
+차트 gp/bestsellers/beauty/11062741?pg=2: 0개
 차트 빈 페이지 gp/bestsellers/grocery?pg=2 (3781자)
 차트 빈 페이지 gp/bestsellers/grocery?pg=2 (3781자)
 차트 빈 페이지 gp/bestsellers/grocery?pg=2 (3781자)
 차트 gp/bestsellers/grocery?pg=2: 0개
 차트 빈 페이지 gp/bestsellers/grocery/16322721?pg=2 (3781자)
 차트 빈 페이지 gp/bestsellers/grocery/16322721?pg=2 (3781자)
-차트 gp/bestsellers/grocery/16322721?pg=2: 50개
+차트 빈 페이지 gp/bestsellers/grocery/16322721?pg=2 (3781자)
+차트 gp/bestsellers/grocery/16322721?pg=2: 0개
 차트 빈 페이지 gp/bestsellers/grocery/16310231?pg=2 (3781자)
-차트 gp/bestsellers/grocery/16310231?pg=2: 52개
+차트 빈 페이지 gp/bestsellers/grocery/16310231?pg=2 (3781자)
+차트 gp/bestsellers/grocery/16310231?pg=2: 50개
 차트 빈 페이지 gp/bestsellers/fashion?pg=2 (3781자)
-차트 빈 페이지 gp/bestsellers/fashion?pg=2 (3781자)
-차트 빈 페이지 gp/bestsellers/fashion?pg=2 (3781자)
-차트 gp/bestsellers/fashion?pg=2: 0개
+차트 gp/bestsellers/fashion?pg=2: 52개
 차트로 감시 목록 추가: 0개 (전체 6106개)
 짧은 링크 https://link.amazon/B0dCXK3Mv → https://www.amazon.com/dp/B00ICT8JRC/ref=cm_sw_r_as_gl_api_gl_i_C2PR739Q2H8PSB51HKXP?linkCode=ml1&tag=mikookzip-20&linkI
 [PICK] 내 추천 딜 1개
@@ -398,7 +398,7 @@
 [인스타템] 37개 중 지금 할인 중 12개
 [지켜보는 상품] 사이트에서 추가한 상품 6개
 [지켜보는 상품] 7개 중 지금 할인 중 4개
-아마존 확인: 13개 (7초), 남은 것 2487개
+아마존 확인: 1개 (6초), 남은 것 2499개
 번역 실패 (gemini-flash-latest): HTTP Error 402: Payment Required
 번역 실패 (gemini-flash-lite-latest): HTTP Error 402: Payment Required
 번역 실패 (gemini-flash-latest): HTTP Error 402: Payment Required
@@ -425,35 +425,52 @@
 번역 실패 (gemini-flash-lite-latest): HTTP Error 402: Payment Required
 번역/분류: 0개
 사이트에 보이는 딜: 148
-빠진 이유: {"지금은 할인 아님": 28, "중복": 28, "딜 글에 정가/할인가 없음": 50, "정기배송 할인이라 제외": 12, "AI 판정 대기": 347, "할인 작음": 21, "카테고리 제외": 271, "할인 없음": 129, "별점 4.0 미만 또는 리뷰 50개 미만": 97, "구린 상품 (AI 판정)": 55, "인기 생활템 아님": 3, "정가 부풀리기 의심": 7, "핫하지 않은 전자기기": 1, "트렌디하지 않은 패션": 1, "코드 할인 금액 모름": 1}
+빠진 이유: {"지금은 할인 아님": 28, "중복": 28, "딜 글에 정가/할인가 없음": 58, "정기배송 할인이라 제외": 13, "AI 판정 대기": 341, "할인 작음": 21, "할인 없음": 127, "카테고리 제외": 269, "별점 4.0 미만 또는 리뷰 50개 미만": 96, "구린 상품 (AI 판정)": 55, "인기 생활템 아님": 3, "정가 부풀리기 의심": 7, "핫하지 않은 전자기기": 1, "트렌디하지 않은 패션": 1, "코드 할인 금액 모름": 1}
 
-링크추적 569805자, 아마존 12개 ['amazon.com', 'amazon.com']: https://slickdeals.net/f/20595093-the-gun-club-fire-of-love-
-링크추적 582699자, 아마존 36개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20595078-128-oz-zep-streak-free-gla
-링크추적 589056자, 아마존 48개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20595072-102-count-tide-pods-free-g
+링크추적 565018자, 아마존 12개 ['amazon.com', 'amazon.com']: https://slickdeals.net/f/20595117-the-subhumans-the-day-the-
+링크추적 561390자, 아마존 15개 ['amazon.com/dp/B0C7LM7...title&amp;th=1', 'amazon.com/dp/B0C7LM7...title&amp;th=1']: https://slickdeals.net/f/20595114-silicone-soldering-mat-13-
+링크추적 569638자, 아마존 18개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20595111-extrelife-magsafe-find-my-
+링크추적 596021자, 아마존 75개 ['amazon.com]', 'amazon.com]:']: https://slickdeals.net/f/20595105-ubfen-women-s-suede-mules-
+링크추적 570648자, 아마존 18개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20595102-polaroid-now-2nd-generatio
+링크추적 565175자, 아마존 12개 ['amazon.com', 'amazon.com']: https://slickdeals.net/f/20595093-the-gun-club-fire-of-love-
+링크추적 577987자, 아마존 36개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20595078-128-oz-zep-streak-free-gla
+링크추적 584292자, 아마존 48개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20595072-102-count-tide-pods-free-g
+링크추적 939741자, 아마존 0개 []: https://www.dealnews.com/Amazon-Basics-Resealable-Sandwich-S
+링크추적 959700자, 아마존 0개 []: https://www.dealnews.com/products/Garmin/Garmin-Lily-2-Smart
+링크추적 933708자, 아마존 0개 []: https://www.dealnews.com/products/HP/HP-Desk-Jet-4327-Wirele
+링크추적 960289자, 아마존 0개 []: https://www.dealnews.com/products/Samsung/Samsung-Business-P
+링크추적 925611자, 아마존 0개 []: https://www.dealnews.com/Proven-Winners-Tiny-Quick-Fire-2-Ga
+링크추적 910490자, 아마존 0개 []: https://www.dealnews.com/Ultra-Slim-Full-Motion-TV-Wall-Moun
+링크추적 973232자, 아마존 0개 []: https://www.dealnews.com/products/Bose/Bose-Quiet-Comfort-Wi
 링크추적 936859자, 아마존 0개 []: https://www.dealnews.com/products/Insignia/Insignia-F40-Seri
 링크추적 917953자, 아마존 1개 ['amazon.com']: https://www.dealnews.com/Home-Cleaning-Deals-at-Amazon-Buy-3
 링크추적 919830자, 아마존 0개 []: https://www.dealnews.com/Loroce-Ultra-Calm-Magnesium-Ashwaga
-링크추적 918682자, 아마존 0개 []: https://www.dealnews.com/Cascade-Free-Clear-Lemon-Essence-Di
-링크추적 957701자, 아마존 0개 []: https://www.dealnews.com/Garmin-Venu-4-Advanced-Fitness-Smar
-링크추적 954481자, 아마존 0개 []: https://www.dealnews.com/Apple-Watch-Series-12-GPS-Smartwatc
+링크추적 918683자, 아마존 0개 []: https://www.dealnews.com/Cascade-Free-Clear-Lemon-Essence-Di
+링크추적 957704자, 아마존 0개 []: https://www.dealnews.com/Garmin-Venu-4-Advanced-Fitness-Smar
+링크추적 954466자, 아마존 0개 []: https://www.dealnews.com/Apple-Watch-Series-12-GPS-Smartwatc
 링크추적 922883자, 아마존 0개 []: https://www.dealnews.com/products/Liene/Liene-Pearl-N200-Pro
-링크추적 920251자, 아마존 0개 []: https://www.dealnews.com/Sense-Robot-AI-Chess-Robot-for-629-
-링크추적 641850자, 아마존 7개 ['amazon.com', 'amazon.com/Greenworks...B0']: https://slickdeals.net/f/20575440-greenworks-80-volt-4-0ah-p
-링크추적 824884자, 아마존 18개 ['amazon.com', 'amazon.com']: https://slickdeals.net/f/20588109-20-piece-18-10-stainless-s
-링크추적 579662자, 아마존 18개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20579811-men-s-gym-shorts-w-zipper-
-링크추적 920931자, 아마존 27개 ['amazon.com', 'amazon.com']: https://slickdeals.net/f/20579781-men-s-slip-on-canvas-loafe
-링크추적 666295자, 아마존 75개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20588085-sns-ac-5-77-or-4-21-neutro
-링크추적 578591자, 아마존 18개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20579784-4-u-artlines-non-slip-chri
-링크추적 589646자, 아마존 18개 ['amazon.com', 'amazon.com']: https://slickdeals.net/f/20579736-rexley-women-s-athletic-te
+링크추적 919709자, 아마존 0개 []: https://www.dealnews.com/Sense-Robot-AI-Chess-Robot-for-629-
+링크추적 637493자, 아마존 7개 ['amazon.com', 'amazon.com/Greenworks...B0']: https://slickdeals.net/f/20575440-greenworks-80-volt-4-0ah-p
+링크추적 820110자, 아마존 18개 ['amazon.com', 'amazon.com']: https://slickdeals.net/f/20588109-20-piece-18-10-stainless-s
+링크추적 574858자, 아마존 18개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20579811-men-s-gym-shorts-w-zipper-
+링크추적 916332자, 아마존 27개 ['amazon.com', 'amazon.com']: https://slickdeals.net/f/20579781-men-s-slip-on-canvas-loafe
+링크추적 661713자, 아마존 75개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20588085-sns-ac-5-77-or-4-21-neutro
+링크추적 575777자, 아마존 18개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20579784-4-u-artlines-non-slip-chri
+링크추적 589208자, 아마존 18개 ['amazon.com', 'amazon.com']: https://slickdeals.net/f/20579736-rexley-women-s-athletic-te
+링크추적 403: https://dealsfinders.com/ezvalo-rechargeable-night-light-deal/
+링크추적 403: https://dealsfinders.com/h2o-stainless-steel-bottle-deal/
+링크추적 403: https://dealsfinders.com/charmin-ultra-soft-9-mega-xl/
 링크추적 403: https://dealsfinders.com/cascade-free-clear-dishwasher-pods/
+링크추적 403: https://dealsfinders.com/bose-quietcomfort-earbuds-2/
+링크추적 403: https://dealsfinders.com/double-sided-reusable-rug-gripper-pads/
 링크추적 403: https://dealsfinders.com/collapsible-fabric-storage-cubes/
 
 아마존 언급했지만 상품번호 못 찾은 글:
+Slickdeals: Renewed Scratch & Dent: Ninja Luxe Café Premier Series Espre | https://slickdeals.net/f/20593878-198-99-renewed-scratch-dent-ninja-r-es601-luxe-caf-premier-series-espresso-machine-sil
 Slickdeals: Renewed Scratch & Dent: Ninja Luxe Café Pro Series Espresso  | https://slickdeals.net/f/20593896-279-99-renewed-scratch-dent-ninja-luxe-caf-pro-es701-3-in-1-coffee-espresso-machine-at
-Slickdeals: DenTek Temparin Max Dental Repair Kit, One Kit $0.99 + Free  | https://slickdeals.net/f/20594913-dentek-temparin-max-dental-repair-kit-one-kit-0-99-free-s-h-w-prime-at-woot?utm_source
-Slickdeals: $3.99: Neutrogena Oil Free Pink Grapefruit Acne Face Scrub,  | https://slickdeals.net/f/20594898-3-99-neutrogena-oil-free-pink-grapefruit-acne-face-scrub-6-7-oz-at-woot?utm_source=rss
-DealNews: Insignia F40 Series 40" 1080p LED HD Smart Fire TV for $100  | https://www.dealnews.com/products/Insignia/Insignia-F40-Series-40-1080-p-LED-HD-Smart-Fire-TV/576930.html?iref=rss
-DealNews: Home Cleaning Deals at Amazon: Buy 3, get extra 20% off + fr | https://www.dealnews.com/Home-Cleaning-Deals-at-Amazon-Buy-3-get-extra-20-off-free-shipping-w-Prime/22542385.html?iref=r
-DealNews: Loroc'e UltraCalm Magnesium & Ashwagandha Powder Drink Mix w | https://www.dealnews.com/Loroce-Ultra-Calm-Magnesium-Ashwagandha-Powder-Drink-Mix-w-L-Theanine-for-18-free-shipping-w-Pr
-DealNews: Cascade Free & Clear Lemon Essence Dishwasher Pods 47-Count  | https://www.dealnews.com/Cascade-Free-Clear-Lemon-Essence-Dishwasher-Pods-47-Count-for-8-52-via-Sub-Save-free-shipping-w
-DealNews: Garmin Venu 4 Advanced Fitness Smartwatch for $450 + free sh | https://www.dealnews.com/Garmin-Venu-4-Advanced-Fitness-Smartwatch-for-450-free-shipping/22542382.html?iref=rss
+DealNews: Amazon Basics Resealable Sandwich Storage Bags 300-Count for | https://www.dealnews.com/Amazon-Basics-Resealable-Sandwich-Storage-Bags-300-Count-for-5-06-via-Sub-Save-free-shipping-w-
+DealNews: Garmin Lily 2 Smartwatch for $200 + free shipping | https://www.dealnews.com/products/Garmin/Garmin-Lily-2-Smartwatch/576934.html?iref=rss
+DealNews: HP DeskJet 4327 Wireless All-in-One Inkjet Printer for $45 + | https://www.dealnews.com/products/HP/HP-Desk-Jet-4327-Wireless-All-in-One-Inkjet-Printer/502010.html?iref=rss
+DealNews: Samsung Business Pro BEHX-H 50" 4K LED Smart TV for $433 + f | https://www.dealnews.com/products/Samsung/Samsung-Business-Pro-BEHX-H-50-4-K-LED-Smart-TV/576933.html?iref=rss
+DealNews: Proven Winners Tiny Quick Fire 2-Gal. Hydrangea Shrub for $1 | https://www.dealnews.com/Proven-Winners-Tiny-Quick-Fire-2-Gal-Hydrangea-Shrub-for-15-free-shipping-w-Prime/22542389.html
+DealNews: Ultra Slim Full Motion TV Wall Mount for $40 + free shipping | https://www.dealnews.com/Ultra-Slim-Full-Motion-TV-Wall-Mount-for-40-free-shipping/22542388.html?iref=rss
