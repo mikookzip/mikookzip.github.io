@@ -8,7 +8,7 @@
 [Reddit] 피드 실패: HTTP Error 404: Not Found
 [Reddit] 피드 실패: HTTP Error 429: Too Many Requests
 [Slickdeals] 글 25개
-[Slickdeals] 아마존 딜 10개 (https://slickdeals.net/newsearch.php?mode=popdeals&searchare)
+[Slickdeals] 아마존 딜 9개 (https://slickdeals.net/newsearch.php?mode=popdeals&searchare)
 [Slickdeals] 글 25개
 [Slickdeals] 아마존 딜 4개 (https://slickdeals.net/newsearch.php?q=promo%20code&searchar)
 [Slickdeals] 글 25개
@@ -18,7 +18,7 @@
 [Slickdeals] 글 25개
 [Slickdeals] 아마존 딜 0개 (https://slickdeals.net/newsearch.php?q=code&searcharea=deals)
 [Slickdeals] 글 25개
-[Slickdeals] 아마존 딜 14개 (https://slickdeals.net/newsearch.php?q=code&searcharea=deals)
+[Slickdeals] 아마존 딜 15개 (https://slickdeals.net/newsearch.php?q=code&searcharea=deals)
 [Slickdeals] 글 25개
 [Slickdeals] 아마존 딜 22개 (https://slickdeals.net/newsearch.php?q=code&searcharea=deals)
 [Slickdeals] 글 25개
@@ -44,7 +44,7 @@
 [Slickdeals] 글 25개
 [Slickdeals] 아마존 딜 14개 (https://slickdeals.net/newsearch.php?q=clip%20coupon&searcha)
 [Slickdeals] 글 25개
-[Slickdeals] 아마존 딜 22개 (https://slickdeals.net/newsearch.php?q=clip%20coupon&searcha)
+[Slickdeals] 아마존 딜 21개 (https://slickdeals.net/newsearch.php?q=clip%20coupon&searcha)
 [Slickdeals] 글 25개
 [Slickdeals] 아마존 딜 5개 (https://slickdeals.net/newsearch.php?q=50%25%20off%20code&se)
 [Slickdeals] 글 25개
@@ -94,7 +94,7 @@
 [Slickdeals] 글 25개
 [Slickdeals] 아마존 딜 17개 (https://slickdeals.net/newsearch.php?q=kitchen%20amazon&sear)
 [Slickdeals] 글 25개
-[Slickdeals] 아마존 딜 16개 (https://slickdeals.net/newsearch.php?q=home%20amazon&searcha)
+[Slickdeals] 아마존 딜 17개 (https://slickdeals.net/newsearch.php?q=home%20amazon&searcha)
 [Slickdeals] 글 25개
 [Slickdeals] 아마존 딜 19개 (https://slickdeals.net/newsearch.php?q=storage%20amazon&sear)
 [Slickdeals] 글 25개
@@ -330,7 +330,7 @@
 [Slickdeals] 글 25개
 [Slickdeals] 아마존 딜 1개 (https://slickdeals.net/newsearch.php?q=beauty%20of%20joseon%)
 [Slickdeals] 글 25개
-[Slickdeals] 아마존 딜 3개 (https://slickdeals.net/newsearch.php?q=d%27alba%20white%20tr)
+[Slickdeals] 아마존 딜 4개 (https://slickdeals.net/newsearch.php?q=d%27alba%20white%20tr)
 [Slickdeals] 글 25개
 [Slickdeals] 아마존 딜 6개 (https://slickdeals.net/newsearch.php?q=abib%20heartleaf%20su)
 [Slickdeals] 글 14개
@@ -374,17 +374,14 @@
 [Slickdeals] 글 25개
 [Slickdeals] 아마존 딜 2개 (https://slickdeals.net/newsearch.php?q=banila%20co%20clean%2)
 나눠서 확인한 상품 페이지: 0개
-차트 빈 페이지 gp/movers-and-shakers/fashion/1040660 (3781자)
-차트 빈 페이지 gp/movers-and-shakers/fashion/1040660 (3781자)
-차트 빈 페이지 gp/movers-and-shakers/fashion/1040660 (333581자)
-차트 gp/movers-and-shakers/fashion/1040660: 0개
+차트 빈 페이지 gp/movers-and-shakers/fashion/1040660 (335933자)
+차트 gp/movers-and-shakers/fashion/1040660: 2개
+차트 실패 gp/bestsellers/fashion/679337011: IncompleteRead(455779 bytes read)
+차트 빈 페이지 gp/bestsellers/fashion/679337011 (3781자)
 차트 gp/bestsellers/fashion/679337011: 50개
 차트 gp/bestsellers/fashion/15743631: 50개
 차트 gp/bestsellers/home-garden: 50개
-차트 빈 페이지 gp/movers-and-shakers/home-garden (3781자)
-차트 빈 페이지 gp/movers-and-shakers/home-garden (3781자)
 차트 gp/movers-and-shakers/home-garden: 2개
-차트 빈 페이지 gp/new-releases/home-garden (3781자)
 차트 gp/new-releases/home-garden: 49개
 차트로 감시 목록 추가: 3개 (전체 6229개)
 짧은 링크 https://link.amazon/B0dCXK3Mv → https://www.amazon.com/dp/B00ICT8JRC/ref=cm_sw_r_as_gl_api_gl_i_C2PR739Q2H8PSB51HKXP?linkCode=ml1&tag=mikookzip-20&linkI
@@ -393,7 +390,7 @@
 [인스타템] 37개 중 지금 할인 중 12개
 [지켜보는 상품] 사이트에서 추가한 상품 6개
 [지켜보는 상품] 7개 중 지금 할인 중 4개
-아마존 확인: 13개 (7초), 남은 것 2487개
+아마존 확인: 5개 (6초), 남은 것 2495개
 번역 실패 (gemini-flash-latest): HTTP Error 402: Payment Required
 번역 실패 (gemini-flash-lite-latest): HTTP Error 402: Payment Required
 번역 실패 (gemini-flash-latest): HTTP Error 402: Payment Required
@@ -419,19 +416,22 @@
 번역 실패 (gemini-flash-latest): HTTP Error 402: Payment Required
 번역 실패 (gemini-flash-lite-latest): HTTP Error 402: Payment Required
 번역/분류: 0개
-사이트에 보이는 딜: 152
-빠진 이유: {"지금은 할인 아님": 28, "중복": 27, "딜 글에 정가/할인가 없음": 38, "별점 4.0 미만 또는 리뷰 50개 미만": 91, "AI 판정 대기": 336, "정가 부풀리기 의심": 13, "카테고리 제외": 247, "할인 없음": 136, "인기 생활템 아님": 2, "정기배송 할인이라 제외": 9, "할인 작음": 21, "구린 상품 (AI 판정)": 50, "핫하지 않은 전자기기": 1, "트렌디하지 않은 패션": 1, "코드 할인 금액 모름": 1}
+사이트에 보이는 딜: 150
+빠진 이유: {"지금은 할인 아님": 28, "중복": 27, "딜 글에 정가/할인가 없음": 45, "정가 부풀리기 의심": 13, "AI 판정 대기": 334, "카테고리 제외": 245, "할인 없음": 136, "인기 생활템 아님": 2, "정기배송 할인이라 제외": 9, "별점 4.0 미만 또는 리뷰 50개 미만": 89, "할인 작음": 21, "구린 상품 (AI 판정)": 50, "핫하지 않은 전자기기": 1, "트렌디하지 않은 패션": 1, "코드 할인 금액 모름": 1}
 
-링크추적 592093자, 아마존 45개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20597121-2-in-1-broom-dustpan-combo
-링크추적 589332자, 아마존 45개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20597115-33-lb-digital-kitchen-scal
-링크추적 588368자, 아마존 45개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20597112-26l-zorfin-laptop-backpack
-링크추적 601564자, 아마존 72개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20587524-grace-karin-women-s-long-s
+링크추적 562295자, 아마존 15개 ['amazon.com/gp/product...mid=&amp;psc=1', 'amazon.com/gp/product...mid=&amp;psc=1']: https://slickdeals.net/f/20597151-star-wars-dark-forces-rema
+링크추적 571910자, 아마존 12개 ['amazon.com', 'amazon.com']: https://slickdeals.net/f/20597139-performance-tool-w759-5-pi
+링크추적 589724자, 아마존 45개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20597121-2-in-1-broom-dustpan-combo
+링크추적 586747자, 아마존 45개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20597115-33-lb-digital-kitchen-scal
+링크추적 585911자, 아마존 45개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20597112-26l-zorfin-laptop-backpack
+링크추적 599312자, 아마존 72개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20587524-grace-karin-women-s-long-s
 링크추적 403: https://dealsfinders.com/tejava-black-iced-tea-12-pack-deal/
 링크추적 403: https://dealsfinders.com/olly-bright-body-wash-only-3-31/
 링크추적 403: https://dealsfinders.com/mentos-pure-fresh-sugar-free-gum-deal/
+링크추적 403: https://dealsfinders.com/foodsaver-vacuum-sealer-bags/
 링크추적 403: https://dealsfinders.com/swiffer-mop-go-deluxe-starter-kit-amazon/
+링크추적 403: https://dealsfinders.com/queen-heated-mattress-pad/
 링크추적 403: https://dealsfinders.com/eyelet-lace-3-4-sleeve-tops-9/
-링크추적 403: https://dealsfinders.com/tp-link-tapo-smart-plug-mini-2/
 
 아마존 언급했지만 상품번호 못 찾은 글:
 Slickdeals: OtterBox Cases: Samsung Galaxy S26/S25, iPhone 17/16, Google | https://slickdeals.net/f/20595840-otterbox-cases-samsung-galaxy-s26-s25-iphone-17-16-google-pixel-ipad-more-from-4-99?ut
