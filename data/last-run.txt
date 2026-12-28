@@ -4,11 +4,12 @@
 [Slickdeals] 아마존 딜 25개 (https://slickdeals.net/newsearch.php?q=amazon&searcharea=dea)
 [DealNews] 글 50개
 [DealNews] 아마존 딜 0개 (https://www.dealnews.com/?rss=1)
-[camelcamelcamel] 피드 실패: HTTP Error 403: Forbidden
-[Reddit] 피드 실패: HTTP Error 429: Too Many Requests
+[camelcamelcamel] 글 20개
+[camelcamelcamel] 아마존 딜 8개 (https://camelcamelcamel.com/top_drops/feed)
+[Reddit] 피드 실패: HTTP Error 404: Not Found
 [Reddit] 피드 실패: HTTP Error 429: Too Many Requests
 [Slickdeals] 글 25개
-[Slickdeals] 아마존 딜 8개 (https://slickdeals.net/newsearch.php?mode=popdeals&searchare)
+[Slickdeals] 아마존 딜 9개 (https://slickdeals.net/newsearch.php?mode=popdeals&searchare)
 [Slickdeals] 글 25개
 [Slickdeals] 아마존 딜 5개 (https://slickdeals.net/newsearch.php?q=promo%20code&searchar)
 [Slickdeals] 글 25개
@@ -244,7 +245,7 @@
 [Slickdeals] 글 25개
 [Slickdeals] 아마존 딜 8개 (https://slickdeals.net/newsearch.php?q=promo%20code%20amazon)
 [Slickdeals] 글 25개
-[Slickdeals] 아마존 딜 25개 (https://slickdeals.net/newsearch.php?q=promo%20code%20amazon)
+[Slickdeals] 아마존 딜 24개 (https://slickdeals.net/newsearch.php?q=promo%20code%20amazon)
 [Slickdeals] 글 25개
 [Slickdeals] 아마존 딜 3개 (https://slickdeals.net/newsearch.php?q=code%20amazon&searcha)
 [Slickdeals] 글 25개
@@ -347,7 +348,7 @@
 [Slickdeals] 글 25개
 [Slickdeals] 아마존 딜 2개 (https://slickdeals.net/newsearch.php?q=beauty%20of%20joseon%)
 [Slickdeals] 글 25개
-[Slickdeals] 아마존 딜 6개 (https://slickdeals.net/newsearch.php?q=d%27alba%20white%20tr)
+[Slickdeals] 아마존 딜 5개 (https://slickdeals.net/newsearch.php?q=d%27alba%20white%20tr)
 [Slickdeals] 글 25개
 [Slickdeals] 아마존 딜 5개 (https://slickdeals.net/newsearch.php?q=abib%20heartleaf%20su)
 [Slickdeals] 글 14개
@@ -373,21 +374,11 @@
 [Slickdeals] 글 2개
 [Slickdeals] 아마존 딜 2개 (https://slickdeals.net/newsearch.php?q=peripera%20ink%20velv)
 나눠서 확인한 상품 페이지: 0개
-차트 빈 페이지 gp/bestsellers/fashion/679337011?pg=2 (3781자)
-차트 빈 페이지 gp/bestsellers/fashion/679337011?pg=2 (3781자)
-차트 빈 페이지 gp/bestsellers/fashion/679337011?pg=2 (3781자)
-차트 gp/bestsellers/fashion/679337011?pg=2: 0개
-차트 빈 페이지 gp/bestsellers/fashion/15743631?pg=2 (3781자)
-차트 빈 페이지 gp/bestsellers/fashion/15743631?pg=2 (3781자)
-차트 빈 페이지 gp/bestsellers/fashion/15743631?pg=2 (3781자)
-차트 gp/bestsellers/fashion/15743631?pg=2: 0개
-차트 빈 페이지 gp/bestsellers/home-garden?pg=2 (3781자)
+차트 gp/bestsellers/fashion/679337011?pg=2: 50개
+차트 gp/bestsellers/fashion/15743631?pg=2: 50개
 차트 gp/bestsellers/home-garden?pg=2: 50개
-차트 빈 페이지 gp/bestsellers/kitchen?pg=2 (3781자)
 차트 gp/bestsellers/kitchen?pg=2: 50개
-차트 gp/bestsellers/home-garden/1063252?pg=2: 50개
-차트 빈 페이지 gp/bestsellers/appliances?pg=2 (3781자)
-차트 빈 페이지 gp/bestsellers/appliances?pg=2 (3781자)
+차트 gp/bestsellers/home-garden/1063252?pg=2: 52개
 차트 gp/bestsellers/appliances?pg=2: 50개
 차트로 감시 목록 추가: 0개 (전체 6233개)
 짧은 링크 https://link.amazon/B0dCXK3Mv → https://www.amazon.com/dp/B00ICT8JRC/ref=cm_sw_r_as_gl_api_gl_i_C2PR739Q2H8PSB51HKXP?linkCode=ml1&tag=mikookzip-20&linkI
@@ -396,7 +387,7 @@
 [인스타템] 37개 중 지금 할인 중 13개
 [지켜보는 상품] 사이트에서 추가한 상품 6개
 [지켜보는 상품] 7개 중 지금 할인 중 4개
-아마존 확인: 4개 (12초), 남은 것 2496개
+아마존 확인: 150개 (85초), 남은 것 2350개
 번역 실패 (gemini-flash-latest): HTTP Error 402: Payment Required
 번역 실패 (gemini-flash-lite-latest): HTTP Error 402: Payment Required
 번역 실패 (gemini-flash-latest): HTTP Error 402: Payment Required
@@ -422,22 +413,24 @@
 번역 실패 (gemini-flash-latest): HTTP Error 402: Payment Required
 번역 실패 (gemini-flash-lite-latest): HTTP Error 402: Payment Required
 번역/분류: 0개
-사이트에 보이는 딜: 151
-빠진 이유: {"지금은 할인 아님": 27, "중복": 27, "딜 글에 정가/할인가 없음": 104, "정기배송 할인이라 제외": 8, "카테고리 제외": 252, "할인 작음": 26, "AI 판정 대기": 291, "할인 없음": 137, "별점 4.0 미만 또는 리뷰 50개 미만": 97, "정가 부풀리기 의심": 7, "코드 할인 금액 모름": 2, "인기 생활템 아님": 2, "구린 상품 (AI 판정)": 39, "핫하지 않은 전자기기": 1, "트렌디하지 않은 패션": 1}
+사이트에 보이는 딜: 153
+빠진 이유: {"지금은 할인 아님": 27, "중복": 28, "할인 없음": 148, "별점 4.0 미만 또는 리뷰 50개 미만": 102, "카테고리 제외": 260, "정가 부풀리기 의심": 10, "AI 판정 대기": 293, "딜 글에 정가/할인가 없음": 87, "할인 작음": 23, "정기배송 할인이라 제외": 6, "코드 할인 금액 모름": 2, "인기 생활템 아님": 2, "구린 상품 (AI 판정)": 39, "핫하지 않은 전자기기": 1, "트렌디하지 않은 패션": 1}
 
-링크추적 569681자, 아마존 18개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20598489-4-tier-songmics-shoe-rack-
-링크추적 586191자, 아마존 54개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20598480-3-pack-16-oz-great-grains-
-링크추적 576505자, 아마존 36개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20598477-12-pack-14-oz-fairlife-2-r
-링크추적 562526자, 아마존 18개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20598471-48-70-orlimar-pitch-n-putt
+링크추적 577021자, 아마존 30개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20598498-nike-men-s-flex-train-trai
+링크추적 583746자, 아마존 45개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20598492-g4free-women-s-flurrylux-f
+링크추적 570103자, 아마존 18개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20598489-4-tier-songmics-shoe-rack-
+링크추적 586647자, 아마존 54개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20598480-3-pack-16-oz-great-grains-
+링크추적 576997자, 아마존 36개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20598477-12-pack-14-oz-fairlife-2-r
+링크추적 562966자, 아마존 18개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20598471-48-70-orlimar-pitch-n-putt
 링크추적 962100자, 아마존 0개 []: https://www.dealnews.com/products/Anker/Anker-Nano-Charger-N
 링크추적 922352자, 아마존 0개 []: https://www.dealnews.com/Computers-Clearance-Corner-Sale-at-
 링크추적 923762자, 아마존 0개 []: https://www.dealnews.com/Woot-Electronics-Clearance-Corner-S
 링크추적 928708자, 아마존 0개 []: https://www.dealnews.com/Home-Clearance-Corner-Sale-at-Woot-
-링크추적 574036자, 아마존 18개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20591661-rechargeable-cordless-desk
-링크추적 929799자, 아마존 6개 ['amazon.com', 'amazon.com']: https://slickdeals.net/f/20584128-amazon-essentials-men-s-co
-링크추적 842412자, 아마존 492개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20584122-62-50-columbia-men-s-ascen
-링크추적 1002146자, 아마존 36개 ['amazon.com', 'amazon.com']: https://slickdeals.net/f/20569698-ordovibe-48-pocket-over-th
-링크추적 577068자, 아마존 18개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20575206-upholstered-queen-bed-fram
+링크추적 574451자, 아마존 18개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20591661-rechargeable-cordless-desk
+링크추적 930731자, 아마존 6개 ['amazon.com', 'amazon.com']: https://slickdeals.net/f/20584128-amazon-essentials-men-s-co
+링크추적 842796자, 아마존 492개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20584122-62-50-columbia-men-s-ascen
+링크추적 1002580자, 아마존 36개 ['amazon.com', 'amazon.com']: https://slickdeals.net/f/20569698-ordovibe-48-pocket-over-th
+링크추적 577479자, 아마존 18개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20575206-upholstered-queen-bed-fram
 링크추적 403: https://dealsfinders.com/santa-bean-bag-chair-amazon-deal/
 링크추적 403: https://dealsfinders.com/feit-electric-smart-bulbs-sale-amazon/
 
