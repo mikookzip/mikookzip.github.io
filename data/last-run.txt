@@ -1,15 +1,15 @@
 [Slickdeals] 글 25개
-[Slickdeals] 아마존 딜 10개 (https://slickdeals.net/newsearch.php?mode=frontpage&searchar)
+[Slickdeals] 아마존 딜 11개 (https://slickdeals.net/newsearch.php?mode=frontpage&searchar)
 [Slickdeals] 글 25개
 [Slickdeals] 아마존 딜 24개 (https://slickdeals.net/newsearch.php?q=amazon&searcharea=dea)
 [DealNews] 글 50개
 [DealNews] 아마존 딜 0개 (https://www.dealnews.com/?rss=1)
 [camelcamelcamel] 글 20개
-[camelcamelcamel] 아마존 딜 7개 (https://camelcamelcamel.com/top_drops/feed)
+[camelcamelcamel] 아마존 딜 8개 (https://camelcamelcamel.com/top_drops/feed)
 [Reddit] 피드 실패: HTTP Error 404: Not Found
 [Reddit] 피드 실패: HTTP Error 429: Too Many Requests
 [Slickdeals] 글 25개
-[Slickdeals] 아마존 딜 12개 (https://slickdeals.net/newsearch.php?mode=popdeals&searchare)
+[Slickdeals] 아마존 딜 11개 (https://slickdeals.net/newsearch.php?mode=popdeals&searchare)
 [Slickdeals] 글 25개
 [Slickdeals] 아마존 딜 13개 (https://slickdeals.net/newsearch.php?q=promo%20code&searchar)
 [Slickdeals] 글 25개
@@ -89,7 +89,7 @@
 [Slickdeals] 글 25개
 [Slickdeals] 아마존 딜 15개 (https://slickdeals.net/newsearch.php?q=dress%20amazon&search)
 [Slickdeals] 글 25개
-[Slickdeals] 아마존 딜 9개 (https://slickdeals.net/newsearch.php?q=jacket%20amazon&searc)
+[Slickdeals] 아마존 딜 10개 (https://slickdeals.net/newsearch.php?q=jacket%20amazon&searc)
 [Slickdeals] 글 25개
 [Slickdeals] 아마존 딜 17개 (https://slickdeals.net/newsearch.php?q=sneakers%20amazon&sea)
 [Slickdeals] 글 25개
@@ -341,7 +341,7 @@
 [Slickdeals] 글 25개
 [Slickdeals] 아마존 딜 3개 (https://slickdeals.net/newsearch.php?q=ryo%20hair%20loss%20s)
 [Slickdeals] 글 25개
-[Slickdeals] 아마존 딜 2개 (https://slickdeals.net/newsearch.php?q=mise%20en%20scene%20p)
+[Slickdeals] 아마존 딜 1개 (https://slickdeals.net/newsearch.php?q=mise%20en%20scene%20p)
 [Slickdeals] 글 25개
 [Slickdeals] 아마존 딜 3개 (https://slickdeals.net/newsearch.php?q=unove%20deep%20damage)
 [Slickdeals] 글 25개
@@ -353,7 +353,7 @@
 [Slickdeals] 글 2개
 [Slickdeals] 아마존 딜 0개 (https://slickdeals.net/newsearch.php?q=elf%20halo%20glow&sea)
 [Slickdeals] 글 25개
-[Slickdeals] 아마존 딜 1개 (https://slickdeals.net/newsearch.php?q=elf%20power%20grip%20)
+[Slickdeals] 아마존 딜 2개 (https://slickdeals.net/newsearch.php?q=elf%20power%20grip%20)
 [Slickdeals] 글 25개
 [Slickdeals] 아마존 딜 10개 (https://slickdeals.net/newsearch.php?q=loreal%20paris&search)
 [Slickdeals] 글 5개
@@ -376,20 +376,21 @@
 [Slickdeals] 아마존 딜 4개 (https://slickdeals.net/newsearch.php?q=summer%20fridays%20li)
 나눠서 확인한 상품 페이지: 0개
 차트 빈 페이지 gp/bestsellers/kitchen (3781자)
+차트 빈 페이지 gp/bestsellers/kitchen (3781자)
 차트 gp/bestsellers/kitchen: 50개
 차트 빈 페이지 gp/movers-and-shakers/kitchen (3781자)
 차트 빈 페이지 gp/movers-and-shakers/kitchen (3781자)
 차트 빈 페이지 gp/movers-and-shakers/kitchen (3781자)
 차트 gp/movers-and-shakers/kitchen: 0개
-차트 빈 페이지 gp/bestsellers/home-garden/1063252 (3781자)
-차트 빈 페이지 gp/bestsellers/home-garden/1063252 (3781자)
-차트 빈 페이지 gp/bestsellers/home-garden/1063252 (3781자)
-차트 gp/bestsellers/home-garden/1063252: 0개
-차트 gp/bestsellers/appliances: 52개
+차트 gp/bestsellers/home-garden/1063252: 50개
+차트 빈 페이지 gp/bestsellers/appliances (3781자)
+차트 gp/bestsellers/appliances: 50개
 차트 빈 페이지 gp/bestsellers/beauty?pg=2 (3781자)
 차트 빈 페이지 gp/bestsellers/beauty?pg=2 (3781자)
 차트 빈 페이지 gp/bestsellers/beauty?pg=2 (3781자)
 차트 gp/bestsellers/beauty?pg=2: 0개
+차트 빈 페이지 gp/bestsellers/beauty/11060451?pg=2 (3781자)
+차트 빈 페이지 gp/bestsellers/beauty/11060451?pg=2 (3781자)
 차트 gp/bestsellers/beauty/11060451?pg=2: 50개
 차트로 감시 목록 추가: 0개 (전체 6353개)
 짧은 링크 https://link.amazon/B0dCXK3Mv → https://www.amazon.com/dp/B00ICT8JRC/ref=cm_sw_r_as_gl_api_gl_i_C2PR739Q2H8PSB51HKXP?linkCode=ml1&tag=mikookzip-20&linkI
@@ -398,7 +399,7 @@
 [인스타템] 37개 중 지금 할인 중 13개
 [지켜보는 상품] 사이트에서 추가한 상품 6개
 [지켜보는 상품] 7개 중 지금 할인 중 4개
-아마존 확인: 10개 (9초), 남은 것 2490개
+아마존 확인: 7개 (4초), 남은 것 2493개
 번역 실패 (gemini-flash-latest): HTTP Error 402: Payment Required
 번역 실패 (gemini-flash-lite-latest): HTTP Error 402: Payment Required
 번역 실패 (gemini-flash-latest): HTTP Error 402: Payment Required
@@ -425,10 +426,12 @@
 번역 실패 (gemini-flash-lite-latest): HTTP Error 402: Payment Required
 번역/분류: 0개
 사이트에 보이는 딜: 159
-빠진 이유: {"지금은 할인 아님": 27, "중복": 27, "카테고리 제외": 386, "정가 부풀리기 의심": 33, "AI 판정 대기": 249, "딜 글에 정가/할인가 없음": 51, "정기배송 할인이라 제외": 10, "별점 4.0 미만 또는 리뷰 50개 미만": 182, "할인 없음": 181, "할인 작음": 24, "트렌디하지 않은 패션": 1, "코드 할인 금액 모름": 6, "인기 생활템 아님": 4, "구린 상품 (AI 판정)": 12}
+빠진 이유: {"지금은 할인 아님": 27, "중복": 27, "카테고리 제외": 381, "AI 판정 대기": 250, "딜 글에 정가/할인가 없음": 53, "정가 부풀리기 의심": 33, "할인 없음": 181, "별점 4.0 미만 또는 리뷰 50개 미만": 183, "정기배송 할인이라 제외": 10, "할인 작음": 24, "트렌디하지 않은 패션": 1, "코드 할인 금액 모름": 6, "인기 생활템 아님": 4, "구린 상품 (AI 판정)": 12}
 
-링크추적 570338자, 아마존 18개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20603106-15-00-barbie-dreamland-off
+링크추적 573429자, 아마존 18개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20603115-9-75-northwest-nfl-green-b
+링크추적 571830자, 아마존 18개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20603106-15-00-barbie-dreamland-off
 링크추적 915851자, 아마존 0개 []: https://www.dealnews.com/Infrared-Thermometer-Laser-Temperat
+링크추적 600835자, 아마존 57개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20594322-3-pack-seventh-generation-
 링크추적 403: https://dealsfinders.com/tozdto-monster-truck-toys-4-pack-deal/
 링크추적 403: https://dealsfinders.com/14k-gold-stud-earrings-women-amazon-deal/
 링크추적 403: https://dealsfinders.com/loreal-elvive-hyaluron-plump-conditioner-deal
@@ -443,3 +446,4 @@ DealNews: Gorilla 100% Silicone Waterproof All-Purpose Caulk for $6 +  | https:/
 DealNews: Prime Video Digital Deals for From $1.99/mo. for 2 Months | https://www.dealnews.com/Prime-Video-Digital-Deals-for-From-1-99-mo-for-2-Months/22545441.html?iref=rss
 DealNews: Vacplus Fragrance-Free Hanging Moisture Absorber Bag 30-Pack | https://www.dealnews.com/Vacplus-Fragrance-Free-Hanging-Moisture-Absorber-Bag-30-Pack-for-31-via-Sub-Save-free-shipping/
 DealNews: Flashforge Creator 5 4-Toolhead Multi-Color & Multi-Material | https://www.dealnews.com/Flashforge-Creator-5-4-Toolhead-Multi-Color-Multi-Material-3-D-Printer-for-499-free-shipping/22
+DealNews: Sanus Height Adjustable Satellite & Bookshelf Speaker Stands | https://www.dealnews.com/Sanus-Height-Adjustable-Satellite-Bookshelf-Speaker-Stands-2-Pack-for-34-free-shipping/22548222
