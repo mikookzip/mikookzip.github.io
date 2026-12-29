@@ -1,15 +1,15 @@
 [Slickdeals] 글 25개
-[Slickdeals] 아마존 딜 9개 (https://slickdeals.net/newsearch.php?mode=frontpage&searchar)
+[Slickdeals] 아마존 딜 10개 (https://slickdeals.net/newsearch.php?mode=frontpage&searchar)
 [Slickdeals] 글 25개
 [Slickdeals] 아마존 딜 23개 (https://slickdeals.net/newsearch.php?q=amazon&searcharea=dea)
 [DealNews] 글 50개
-[DealNews] 아마존 딜 0개 (https://www.dealnews.com/?rss=1)
+[DealNews] 아마존 딜 1개 (https://www.dealnews.com/?rss=1)
 [camelcamelcamel] 글 20개
-[camelcamelcamel] 아마존 딜 3개 (https://camelcamelcamel.com/top_drops/feed)
+[camelcamelcamel] 아마존 딜 4개 (https://camelcamelcamel.com/top_drops/feed)
 [Reddit] 피드 실패: HTTP Error 404: Not Found
 [Reddit] 피드 실패: HTTP Error 429: Too Many Requests
 [Slickdeals] 글 25개
-[Slickdeals] 아마존 딜 11개 (https://slickdeals.net/newsearch.php?mode=popdeals&searchare)
+[Slickdeals] 아마존 딜 9개 (https://slickdeals.net/newsearch.php?mode=popdeals&searchare)
 [Slickdeals] 글 25개
 [Slickdeals] 아마존 딜 16개 (https://slickdeals.net/newsearch.php?q=promo%20code&searchar)
 [Slickdeals] 글 25개
@@ -21,7 +21,7 @@
 [Slickdeals] 글 25개
 [Slickdeals] 아마존 딜 13개 (https://slickdeals.net/newsearch.php?q=code&searcharea=deals)
 [Slickdeals] 글 25개
-[Slickdeals] 아마존 딜 16개 (https://slickdeals.net/newsearch.php?q=code&searcharea=deals)
+[Slickdeals] 아마존 딜 17개 (https://slickdeals.net/newsearch.php?q=code&searcharea=deals)
 [Slickdeals] 글 25개
 [Slickdeals] 아마존 딜 0개 (https://slickdeals.net/newsearch.php?q=coupon%20code&searcha)
 [Slickdeals] 글 25개
@@ -83,7 +83,7 @@
 [Slickdeals] 글 25개
 [Slickdeals] 아마존 딜 17개 (https://slickdeals.net/newsearch.php?q=protein%20amazon&sear)
 [Slickdeals] 글 25개
-[Slickdeals] 아마존 딜 11개 (https://slickdeals.net/newsearch.php?q=women%27s%20amazon&se)
+[Slickdeals] 아마존 딜 12개 (https://slickdeals.net/newsearch.php?q=women%27s%20amazon&se)
 [Slickdeals] 글 25개
 [Slickdeals] 아마존 딜 3개 (https://slickdeals.net/newsearch.php?q=men%27s%20amazon&sear)
 [Slickdeals] 글 25개
@@ -95,7 +95,7 @@
 [Slickdeals] 글 25개
 [Slickdeals] 아마존 딜 15개 (https://slickdeals.net/newsearch.php?q=kitchen%20amazon&sear)
 [Slickdeals] 글 25개
-[Slickdeals] 아마존 딜 17개 (https://slickdeals.net/newsearch.php?q=home%20amazon&searcha)
+[Slickdeals] 아마존 딜 16개 (https://slickdeals.net/newsearch.php?q=home%20amazon&searcha)
 [Slickdeals] 글 25개
 [Slickdeals] 아마존 딜 15개 (https://slickdeals.net/newsearch.php?q=storage%20amazon&sear)
 [Slickdeals] 글 25개
@@ -375,17 +375,25 @@
 [Slickdeals] 글 3개
 [Slickdeals] 아마존 딜 0개 (https://slickdeals.net/newsearch.php?q=skinfood&searcharea=d)
 나눠서 확인한 상품 페이지: 0개
+차트 빈 페이지 gp/bestsellers/beauty/11062741?pg=2 (3781자)
 차트 gp/bestsellers/beauty/11062741?pg=2: 50개
+차트 빈 페이지 gp/bestsellers/grocery?pg=2 (3781자)
 차트 빈 페이지 gp/bestsellers/grocery?pg=2 (3781자)
 차트 gp/bestsellers/grocery?pg=2: 50개
 차트 빈 페이지 gp/bestsellers/grocery/16322721?pg=2 (3781자)
-차트 gp/bestsellers/grocery/16322721?pg=2: 52개
+차트 빈 페이지 gp/bestsellers/grocery/16322721?pg=2 (3781자)
+차트 빈 페이지 gp/bestsellers/grocery/16322721?pg=2 (3781자)
+차트 gp/bestsellers/grocery/16322721?pg=2: 0개
 차트 빈 페이지 gp/bestsellers/grocery/16310231?pg=2 (3781자)
 차트 빈 페이지 gp/bestsellers/grocery/16310231?pg=2 (3781자)
-차트 gp/bestsellers/grocery/16310231?pg=2: 50개
+차트 빈 페이지 gp/bestsellers/grocery/16310231?pg=2 (3781자)
+차트 gp/bestsellers/grocery/16310231?pg=2: 0개
+차트 빈 페이지 gp/bestsellers/fashion?pg=2 (3781자)
 차트 gp/bestsellers/fashion?pg=2: 50개
 차트 빈 페이지 gp/bestsellers/fashion/1040660?pg=2 (3781자)
-차트 gp/bestsellers/fashion/1040660?pg=2: 50개
+차트 빈 페이지 gp/bestsellers/fashion/1040660?pg=2 (3781자)
+차트 빈 페이지 gp/bestsellers/fashion/1040660?pg=2 (3781자)
+차트 gp/bestsellers/fashion/1040660?pg=2: 0개
 차트로 감시 목록 추가: 0개 (전체 6354개)
 짧은 링크 https://link.amazon/B0dCXK3Mv → https://www.amazon.com/dp/B00ICT8JRC/ref=cm_sw_r_as_gl_api_gl_i_C2PR739Q2H8PSB51HKXP?linkCode=ml1&tag=mikookzip-20&linkI
 [PICK] 내 추천 딜 1개
@@ -393,7 +401,7 @@
 [인스타템] 37개 중 지금 할인 중 12개
 [지켜보는 상품] 사이트에서 추가한 상품 6개
 [지켜보는 상품] 7개 중 지금 할인 중 4개
-아마존 확인: 6개 (5초), 남은 것 2494개
+아마존 확인: 9개 (9초), 남은 것 2491개
 번역 실패 (gemini-flash-latest): HTTP Error 402: Payment Required
 번역 실패 (gemini-flash-lite-latest): HTTP Error 402: Payment Required
 번역 실패 (gemini-flash-latest): HTTP Error 402: Payment Required
@@ -419,14 +427,22 @@
 번역 실패 (gemini-flash-latest): HTTP Error 402: Payment Required
 번역 실패 (gemini-flash-lite-latest): HTTP Error 402: Payment Required
 번역/분류: 0개
-사이트에 보이는 딜: 165
-빠진 이유: {"지금은 할인 아님": 28, "중복": 26, "딜 글에 정가/할인가 없음": 163, "정가 부풀리기 의심": 67, "카테고리 제외": 491, "AI 판정 대기": 318, "정기배송 할인이라 제외": 17, "할인 작음": 24, "트렌디하지 않은 패션": 2, "별점 4.0 미만 또는 리뷰 50개 미만": 185, "할인 없음": 170, "코드 할인 금액 모름": 6, "인기 생활템 아님": 7, "구린 상품 (AI 판정)": 2}
+사이트에 보이는 딜: 162
+빠진 이유: {"지금은 할인 아님": 28, "중복": 25, "AI 판정 대기": 321, "트렌디하지 않은 패션": 3, "딜 글에 정가/할인가 없음": 165, "정가 부풀리기 의심": 68, "카테고리 제외": 491, "정기배송 할인이라 제외": 18, "할인 작음": 24, "별점 4.0 미만 또는 리뷰 50개 미만": 185, "할인 없음": 170, "코드 할인 금액 모름": 6, "인기 생활템 아님": 7, "구린 상품 (AI 판정)": 2}
 
-링크추적 570257자, 아마존 18개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20604768-ecovacs-deebot-t90-max-plu
-링크추적 568382자, 아마존 18개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20604765-hallmark-dr-seuss-grinch-i
+링크추적 561422자, 아마존 15개 ['amazon.com/dp/B0CB619...uage=en_US', 'amazon.com/dp/B0CB619...uage=en_US']: https://slickdeals.net/f/20604792-sprecher-orange-dream-soda
+링크추적 570228자, 아마존 18개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20604768-ecovacs-deebot-t90-max-plu
+링크추적 568321자, 아마존 18개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20604765-hallmark-dr-seuss-grinch-i
+링크추적 878585자, 아마존 1개 ['amazon.com/dp/B0CGVSKR1G']: https://www.dealnews.com/products/Amazon-Kindle/Amazon-Kindl
+링크추적 963101자, 아마존 0개 []: https://www.dealnews.com/products/JBL/JBL-Tune-530-BT-Wirele
+링크추적 922131자, 아마존 0개 []: https://www.dealnews.com/Bow-Flex-Results-Series-Select-Tech
 링크추적 921693자, 아마존 0개 []: https://www.dealnews.com/OOU-Manual-Can-Opener-w-Magnetic-Li
 링크추적 927813자, 아마존 0개 []: https://www.dealnews.com/products/iSpring/iSpring-50-Micron-
-링크추적 576490자, 아마존 45개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20581827-dewalt-1-2-drive-5-extensi
+링크추적 614137자, 아마존 18개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20576826-ecovacs-deebot-x12-omnicyc
+링크추적 567513자, 아마존 18개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20579124-prime-montek-heavy-duty-sw
+링크추적 576579자, 아마존 45개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20581827-dewalt-1-2-drive-5-extensi
+링크추적 403: https://dealsfinders.com/pleneal-slouchy-socks-women-amazon/
+링크추적 403: https://dealsfinders.com/48-count-pastel-highlighters-bulk-2/
 링크추적 403: https://dealsfinders.com/corelle-chip-resistant-glass-bowls-4-pack/
 링크추적 403: https://dealsfinders.com/amazon-allergy-relief-tablets-sale/
 링크추적 403: https://dealsfinders.com/leafigure-maternity-flare-leggings-pockets/
@@ -434,10 +450,10 @@
 
 아마존 언급했지만 상품번호 못 찾은 글:
 Slickdeals: Construction Simulator 3 (GOG) is free on Prime Gaming | https://slickdeals.net/f/20604633-construction-simulator-3-gog-is-free-on-prime-gaming?utm_source=rss&utm_content=def&ut
+DealNews: JBL Tune 530BT Wireless On-Ear Bluetooth Headphones for $30  | https://www.dealnews.com/products/JBL/JBL-Tune-530-BT-Wireless-On-Ear-Bluetooth-Headphones/577707.html?iref=rss
+DealNews: BowFlex Results Series SelectTech Adjustable Dumbbell Pair f | https://www.dealnews.com/Bow-Flex-Results-Series-Select-Tech-Adjustable-Dumbbell-Pair-for-329-free-shipping/22548887.htm
 DealNews: OOU Manual Can Opener w/ Magnetic Lid Lifter for $8 + free s | https://www.dealnews.com/OOU-Manual-Can-Opener-w-Magnetic-Lid-Lifter-for-8-free-shipping-w-Prime/22548885.html?iref=rss
 DealNews: iSpring 50-Micron Spin Down Sediment Filter & Scale Inhibito | https://www.dealnews.com/products/iSpring/iSpring-50-Micron-Spin-Down-Sediment-Filter-Scale-Inhibitor/577701.html?iref=r
 DealNews: Zigzagger Men's Slip-On Moccasin Slippers w/ Memory Foam for | https://www.dealnews.com/Zigzagger-Mens-Slip-On-Moccasin-Slippers-w-Memory-Foam-for-22-free-shipping-w-Prime/22548863.ht
 DealNews: Energetic 3,500-Lumen LED Screw-In Garage Ceiling Light for  | https://www.dealnews.com/Energetic-3-500-Lumen-LED-Screw-In-Garage-Ceiling-Light-for-7-free-shipping-w-Prime/22548847.ht
 DealNews: Korser Swivel Rocker Small Recliner Chair for $160 + free sh | https://www.dealnews.com/Korser-Swivel-Rocker-Small-Recliner-Chair-for-160-free-shipping/22548845.html?iref=rss
-DealNews: Michael Todd Beauty Sonicsmooth Pro+ Dermaplaning System w/  | https://www.dealnews.com/Michael-Todd-Beauty-Sonicsmooth-Pro-Dermaplaning-System-w-16-Weeks-of-Blades-for-103-free-shipp
-DealNews: Klein Tools RT210 GFCI & Standard AC Outlet Tester for $11 + | https://www.dealnews.com/Klein-Tools-RT210-GFCI-Standard-AC-Outlet-Tester-for-11-free-shipping-w-Prime/22548831.html?ire
