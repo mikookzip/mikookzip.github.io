@@ -5,7 +5,7 @@
 [DealNews] 글 50개
 [DealNews] 아마존 딜 0개 (https://www.dealnews.com/?rss=1)
 [camelcamelcamel] 글 20개
-[camelcamelcamel] 아마존 딜 5개 (https://camelcamelcamel.com/top_drops/feed)
+[camelcamelcamel] 아마존 딜 4개 (https://camelcamelcamel.com/top_drops/feed)
 [Reddit] 피드 실패: HTTP Error 404: Not Found
 [Reddit] 피드 실패: HTTP Error 429: Too Many Requests
 [Slickdeals] 글 25개
@@ -53,11 +53,11 @@
 [Slickdeals] 글 25개
 [Slickdeals] 아마존 딜 11개 (https://slickdeals.net/newsearch.php?q=50%25%20off%20code&se)
 [Slickdeals] 글 25개
-[Slickdeals] 아마존 딜 0개 (https://slickdeals.net/newsearch.php?q=amazon&searcharea=dea)
+[Slickdeals] 아마존 딜 1개 (https://slickdeals.net/newsearch.php?q=amazon&searcharea=dea)
 [Slickdeals] 글 25개
-[Slickdeals] 아마존 딜 19개 (https://slickdeals.net/newsearch.php?q=amazon&searcharea=dea)
+[Slickdeals] 아마존 딜 18개 (https://slickdeals.net/newsearch.php?q=amazon&searcharea=dea)
 [Slickdeals] 글 25개
-[Slickdeals] 아마존 딜 19개 (https://slickdeals.net/newsearch.php?q=amazon&searcharea=dea)
+[Slickdeals] 아마존 딜 21개 (https://slickdeals.net/newsearch.php?q=amazon&searcharea=dea)
 [Slickdeals] 글 25개
 [Slickdeals] 아마존 딜 20개 (https://slickdeals.net/newsearch.php?q=skincare%20amazon&sea)
 [Slickdeals] 글 25개
@@ -71,7 +71,7 @@
 [Slickdeals] 글 25개
 [Slickdeals] 아마존 딜 18개 (https://slickdeals.net/newsearch.php?q=makeup%20amazon&searc)
 [Slickdeals] 글 25개
-[Slickdeals] 아마존 딜 18개 (https://slickdeals.net/newsearch.php?q=hair%20amazon&searcha)
+[Slickdeals] 아마존 딜 21개 (https://slickdeals.net/newsearch.php?q=hair%20amazon&searcha)
 [Slickdeals] 글 25개
 [Slickdeals] 아마존 딜 18개 (https://slickdeals.net/newsearch.php?q=beauty%20amazon&searc)
 [Slickdeals] 글 25개
@@ -79,7 +79,7 @@
 [Slickdeals] 글 25개
 [Slickdeals] 아마존 딜 21개 (https://slickdeals.net/newsearch.php?q=grocery%20amazon&sear)
 [Slickdeals] 글 25개
-[Slickdeals] 아마존 딜 20개 (https://slickdeals.net/newsearch.php?q=coffee%20amazon&searc)
+[Slickdeals] 아마존 딜 19개 (https://slickdeals.net/newsearch.php?q=coffee%20amazon&searc)
 [Slickdeals] 글 25개
 [Slickdeals] 아마존 딜 18개 (https://slickdeals.net/newsearch.php?q=protein%20amazon&sear)
 [Slickdeals] 글 25개
@@ -95,7 +95,7 @@
 [Slickdeals] 글 25개
 [Slickdeals] 아마존 딜 14개 (https://slickdeals.net/newsearch.php?q=kitchen%20amazon&sear)
 [Slickdeals] 글 25개
-[Slickdeals] 아마존 딜 15개 (https://slickdeals.net/newsearch.php?q=home%20amazon&searcha)
+[Slickdeals] 아마존 딜 16개 (https://slickdeals.net/newsearch.php?q=home%20amazon&searcha)
 [Slickdeals] 글 25개
 [Slickdeals] 아마존 딜 15개 (https://slickdeals.net/newsearch.php?q=storage%20amazon&sear)
 [Slickdeals] 글 25개
@@ -379,18 +379,10 @@ Moved Permanently
 차트 gp/bestsellers/fashion/15743631?pg=2: 50개
 차트 gp/bestsellers/home-garden?pg=2: 50개
 차트 빈 페이지 gp/bestsellers/kitchen?pg=2 (3781자)
-차트 빈 페이지 gp/bestsellers/kitchen?pg=2 (3781자)
-차트 빈 페이지 gp/bestsellers/kitchen?pg=2 (3781자)
-차트 gp/bestsellers/kitchen?pg=2: 0개
+차트 gp/bestsellers/kitchen?pg=2: 50개
 차트 gp/bestsellers/home-garden/1063252?pg=2: 50개
-차트 빈 페이지 gp/bestsellers/appliances?pg=2 (3781자)
-차트 빈 페이지 gp/bestsellers/appliances?pg=2 (3781자)
-차트 빈 페이지 gp/bestsellers/appliances?pg=2 (3781자)
-차트 gp/bestsellers/appliances?pg=2: 0개
-차트 빈 페이지 gp/bestsellers/beauty (3781자)
-차트 빈 페이지 gp/bestsellers/beauty (3781자)
-차트 빈 페이지 gp/bestsellers/beauty (3781자)
-차트 gp/bestsellers/beauty: 0개
+차트 gp/bestsellers/appliances?pg=2: 50개
+차트 gp/bestsellers/beauty: 50개
 차트로 감시 목록 추가: 0개 (전체 6521개)
 짧은 링크 https://link.amazon/B0dCXK3Mv → https://www.amazon.com/dp/B00ICT8JRC/ref=cm_sw_r_as_gl_api_gl_i_C2PR739Q2H8PSB51HKXP?linkCode=ml1&tag=mikookzip-20&linkI
 [PICK] 내 추천 딜 1개
@@ -398,7 +390,7 @@ Moved Permanently
 [인스타템] 37개 중 지금 할인 중 11개
 [지켜보는 상품] 사이트에서 추가한 상품 6개
 [지켜보는 상품] 7개 중 지금 할인 중 4개
-아마존 확인: 10개 (13초), 남은 것 2490개
+아마존 확인: 19개 (15초), 남은 것 2481개
 번역 실패 (gemini-flash-latest): HTTP Error 402: Payment Required
 번역 실패 (gemini-flash-lite-latest): HTTP Error 402: Payment Required
 번역 실패 (gemini-flash-latest): HTTP Error 402: Payment Required
@@ -424,24 +416,33 @@ Moved Permanently
 번역 실패 (gemini-flash-latest): HTTP Error 402: Payment Required
 번역 실패 (gemini-flash-lite-latest): HTTP Error 402: Payment Required
 번역/분류: 0개
-사이트에 보이는 딜: 162
-빠진 이유: {"지금은 할인 아님": 29, "카테고리 제외": 608, "딜 글에 정가/할인가 없음": 228, "AI 판정 대기": 465, "정가 부풀리기 의심": 93, "할인 없음": 306, "별점 4.0 미만 또는 리뷰 50개 미만": 271, "중복": 25, "할인 작음": 45, "정기배송 할인이라 제외": 13, "인기 생활템 아님": 4, "트렌디하지 않은 패션": 5, "코드 할인 금액 모름": 6}
+사이트에 보이는 딜: 164
+빠진 이유: {"지금은 할인 아님": 29, "딜 글에 정가/할인가 없음": 228, "할인율 과장 의심 (70% 초과)": 1, "AI 판정 대기": 465, "카테고리 제외": 605, "할인 없음": 299, "정가 부풀리기 의심": 93, "정기배송 할인이라 제외": 14, "별점 4.0 미만 또는 리뷰 50개 미만": 270, "중복": 25, "할인 작음": 44, "인기 생활템 아님": 4, "트렌디하지 않은 패션": 5, "코드 할인 금액 모름": 7}
 
-링크추적 596730자, 아마존 57개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20610276-6-pack-32-oz-amazon-basics
-링크추적 595590자, 아마존 57개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20610264-2-7-oz-mccormick-parsley-f
-링크추적 567515자, 아마존 12개 ['amazon.com', 'amazon.com']: https://slickdeals.net/f/20610249-vtuaol-mens-sweater-full-z
+링크추적 695542자, 아마존 17개 ['amazon.com', 'amazon.com']: https://slickdeals.net/f/20603664-avidlove-women-s-lingerie-
+링크추적 611788자, 아마존 78개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20610291-96-count-the-original-donu
+링크추적 597861자, 아마존 48개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20610288-100-count-nature-s-truth-v
+링크추적 589814자, 아마존 18개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20610279-aa-audio-accessory-10-pro-
+링크추적 601999자, 아마존 57개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20610276-6-pack-32-oz-amazon-basics
+링크추적 601043자, 아마존 57개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20610264-2-7-oz-mccormick-parsley-f
+링크추적 572776자, 아마존 12개 ['amazon.com', 'amazon.com']: https://slickdeals.net/f/20610249-vtuaol-mens-sweater-full-z
 링크추적 940511자, 아마존 0개 []: https://www.dealnews.com/Hallmark-Keepsake-Halo-Reach-UNSC-W
-링크추적 579989자, 아마존 18개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20580582-waterproof-volume-length-m
-링크추적 646375자, 아마존 15개 ['amazon.com/Lindt-Choc...aUA2-&amp;th=1', 'amazon.com/Lindt-Choc...aUA2-&amp;th=1']: https://slickdeals.net/f/20603634-lindt-chocolate-lindor-tru
-링크추적 576899자, 아마존 24개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20576262-select-amazon-accounts-ama
+링크추적 583122자, 아마존 18개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20580582-waterproof-volume-length-m
+링크추적 579507자, 아마존 18개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20610297-pyramex-velar-safety-glass
+링크추적 649385자, 아마존 15개 ['amazon.com/Lindt-Choc...aUA2-&amp;th=1', 'amazon.com/Lindt-Choc...aUA2-&amp;th=1']: https://slickdeals.net/f/20603634-lindt-chocolate-lindor-tru
+링크추적 580066자, 아마존 24개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20576262-select-amazon-accounts-ama
+링크추적 403: https://dealsfinders.com/red-light-therapy-panel-2/
+링크추적 403: https://dealsfinders.com/girls-denim-jacket-just-12-49/
+링크추적 403: https://dealsfinders.com/eunice-2pcs-ceiling-fan-duster-with-extension
 링크추적 403: https://dealsfinders.com/ultralight-camping-sleeping-pad/
 
 아마존 언급했지만 상품번호 못 찾은 글:
 Slickdeals: Sally Hansen Instadri Nail Enamel (Go Garnet) $2 + Free S&H  | https://slickdeals.net/f/20606235-sally-hansen-insta-dri-nail-polish-go-garnet-1-99?utm_source=rss&utm_content=fp&utm_me
-Slickdeals: 2-Pk 3.3' Amasuki Magnetic Fast Chargers for Apple Watch $5  | https://slickdeals.net/f/20607438-4-99-amasuki-2-pack-magnetic-fast-chargers-for-apple-watch-3-3ft-usb-charging-cables-a
 Slickdeals: Possible Kindle+ 3 months for $0.99 YMMV | https://slickdeals.net/f/20610069-possible-kindle-3-months-for-0-99-ymmv?utm_source=rss&utm_content=def&utm_medium=RSS2
 DealNews: Hallmark Keepsake Halo: Reach UNSC Warthog Christmas Ornamen | https://www.dealnews.com/Hallmark-Keepsake-Halo-Reach-UNSC-Warthog-Christmas-Ornament-for-15-free-shipping-w-Prime/22551
 DealNews: Amazon Essentials Men's Linen Blend Shirt for $6 + free ship | https://www.dealnews.com/Amazon-Essentials-Mens-Linen-Blend-Shirt-for-6-free-shipping-w-Prime/22551813.html?iref=rss
+DealNews: Crunchyroll Fan & Mega Fan Subscription Deals at Amazon for  | https://www.dealnews.com/Crunchyroll-Fan-Mega-Fan-Subscription-Deals-at-Amazon-for-From-3-99-month-for-4-months/22550900
 DealNews: Lasko 1,500W Oscillating Ceramic Tower Space Heater w/ Remot | https://www.dealnews.com/products/Lasko/Lasko-1-500-W-Oscillating-Ceramic-Tower-Space-Heater-w-Remote/578033.html?iref=r
 DealNews: Crunchyroll Fan & Mega Fan Subscription Deals at Amazon for  | https://www.dealnews.com/Crunchyroll-Fan-Mega-Fan-Subscription-Deals-at-Amazon-for-From-3-99-month-for-4-months/22550900
 DealNews: Amazon Basics Full Motion Articulating TV Wall Mount for up  | https://www.dealnews.com/Amazon-Basics-Full-Motion-Articulating-TV-Wall-Mount-for-up-to-55-TVs-for-16-free-shipping-w-Pr
+DealNews: Grain Mill Attachment for KitchenAid Stand Mixers for $52 +  | https://www.dealnews.com/Grain-Mill-Attachment-for-Kitchen-Aid-Stand-Mixers-for-52-free-shipping/22551739.html?iref=rss
