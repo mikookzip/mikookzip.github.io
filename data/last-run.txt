@@ -5,13 +5,13 @@
 [DealNews] 글 50개
 [DealNews] 아마존 딜 0개 (https://www.dealnews.com/?rss=1)
 [camelcamelcamel] 글 20개
-[camelcamelcamel] 아마존 딜 8개 (https://camelcamelcamel.com/top_drops/feed)
+[camelcamelcamel] 아마존 딜 6개 (https://camelcamelcamel.com/top_drops/feed)
 [Reddit] 피드 실패: HTTP Error 404: Not Found
 [Reddit] 피드 실패: HTTP Error 429: Too Many Requests
 [Slickdeals] 글 25개
 [Slickdeals] 아마존 딜 14개 (https://slickdeals.net/newsearch.php?mode=popdeals&searchare)
 [Slickdeals] 글 25개
-[Slickdeals] 아마존 딜 13개 (https://slickdeals.net/newsearch.php?q=promo%20code&searchar)
+[Slickdeals] 아마존 딜 14개 (https://slickdeals.net/newsearch.php?q=promo%20code&searchar)
 [Slickdeals] 글 25개
 [Slickdeals] 아마존 딜 20개 (https://slickdeals.net/newsearch.php?q=promo%20code&searchar)
 [Slickdeals] 글 25개
@@ -21,7 +21,7 @@
 [Slickdeals] 글 25개
 [Slickdeals] 아마존 딜 1개 (https://slickdeals.net/newsearch.php?q=code&searcharea=deals)
 [Slickdeals] 글 25개
-[Slickdeals] 아마존 딜 18개 (https://slickdeals.net/newsearch.php?q=code&searcharea=deals)
+[Slickdeals] 아마존 딜 17개 (https://slickdeals.net/newsearch.php?q=code&searcharea=deals)
 [Slickdeals] 글 25개
 [Slickdeals] 아마존 딜 0개 (https://slickdeals.net/newsearch.php?q=coupon%20code&searcha)
 [Slickdeals] 글 25개
@@ -45,7 +45,7 @@
 [Slickdeals] 글 25개
 [Slickdeals] 아마존 딜 20개 (https://slickdeals.net/newsearch.php?q=clip%20coupon&searcha)
 [Slickdeals] 글 25개
-[Slickdeals] 아마존 딜 23개 (https://slickdeals.net/newsearch.php?q=clip%20coupon&searcha)
+[Slickdeals] 아마존 딜 22개 (https://slickdeals.net/newsearch.php?q=clip%20coupon&searcha)
 [Slickdeals] 글 25개
 [Slickdeals] 아마존 딜 12개 (https://slickdeals.net/newsearch.php?q=50%25%20off%20code&se)
 [Slickdeals] 글 25개
@@ -251,7 +251,7 @@
 [Slickdeals] 글 25개
 [Slickdeals] 아마존 딜 1개 (https://slickdeals.net/newsearch.php?q=code%20amazon&searcha)
 [Slickdeals] 글 25개
-[Slickdeals] 아마존 딜 12개 (https://slickdeals.net/newsearch.php?q=code%20amazon&searcha)
+[Slickdeals] 아마존 딜 13개 (https://slickdeals.net/newsearch.php?q=code%20amazon&searcha)
 [Slickdeals] 글 25개
 [Slickdeals] 아마존 딜 0개 (https://slickdeals.net/newsearch.php?q=coupon%20code%20amazo)
 [Slickdeals] 글 25개
@@ -280,7 +280,7 @@
 [KrazyCouponLady] 글 1700개
 [KrazyCouponLady] 아마존 딜 0개 (https://thekrazycouponlady.com/rss)
 [KrazyCouponLady] 피드 실패: HTTP Error 404: Not Found
-[RainingHotCoupons] 피드 실패: HTTP Error 403: Forbidden
+[RainingHotCoupons] 피드 실패: mismatched tag: line 93, column 2
 [DealsFinders] 글 10개
 [DealsFinders] 아마존 딜 0개 (https://dealsfinders.com/feed/)
 [TheSavvyCouple] 글 11개
@@ -298,8 +298,7 @@
 [9to5Toys] 아마존 딜 8개 (https://9to5toys.com/guides/amazon/feed/)
 [PassionForSavings] 글 35개
 [PassionForSavings] 아마존 딜 9개 (https://passionforsavings.com/feed/)
-[LivingRichWithCoupons] 글 45개
-[LivingRichWithCoupons] 아마존 딜 0개 (https://www.livingrichwithcoupons.com/feed)
+[LivingRichWithCoupons] 피드 실패: mismatched tag: line 93, column 2
 [TheFreebieGuy] 글 40개
 [TheFreebieGuy] 아마존 딜 0개 (https://thefreebieguy.com/feed/)
 [MojoSavings] 글 40개
@@ -376,16 +375,24 @@
 [Slickdeals] 아마존 딜 0개 (https://slickdeals.net/newsearch.php?q=jumiso&searcharea=dea)
 나눠서 확인한 상품 페이지: 0개
 차트 빈 페이지 gp/bestsellers/grocery/16310231?pg=2 (3781자)
-차트 gp/bestsellers/grocery/16310231?pg=2: 50개
+차트 빈 페이지 gp/bestsellers/grocery/16310231?pg=2 (3781자)
+차트 빈 페이지 gp/bestsellers/grocery/16310231?pg=2 (3781자)
+차트 gp/bestsellers/grocery/16310231?pg=2: 0개
 차트 빈 페이지 gp/bestsellers/fashion?pg=2 (3781자)
 차트 빈 페이지 gp/bestsellers/fashion?pg=2 (3781자)
-차트 gp/bestsellers/fashion?pg=2: 52개
+차트 빈 페이지 gp/bestsellers/fashion?pg=2 (3781자)
+차트 gp/bestsellers/fashion?pg=2: 0개
 차트 빈 페이지 gp/bestsellers/fashion/1040660?pg=2 (3781자)
 차트 빈 페이지 gp/bestsellers/fashion/1040660?pg=2 (3781자)
-차트 gp/bestsellers/fashion/1040660?pg=2: 50개
-차트 gp/bestsellers/fashion/679337011?pg=2: 52개
+차트 빈 페이지 gp/bestsellers/fashion/1040660?pg=2 (3781자)
+차트 gp/bestsellers/fashion/1040660?pg=2: 0개
+차트 gp/bestsellers/fashion/679337011?pg=2: 50개
+차트 빈 페이지 gp/bestsellers/fashion/15743631?pg=2 (3781자)
 차트 gp/bestsellers/fashion/15743631?pg=2: 52개
-차트 gp/bestsellers/home-garden?pg=2: 50개
+차트 빈 페이지 gp/bestsellers/home-garden?pg=2 (3781자)
+차트 빈 페이지 gp/bestsellers/home-garden?pg=2 (3781자)
+차트 빈 페이지 gp/bestsellers/home-garden?pg=2 (3781자)
+차트 gp/bestsellers/home-garden?pg=2: 0개
 차트로 감시 목록 추가: 0개 (전체 6528개)
 짧은 링크 https://link.amazon/B0dCXK3Mv → https://www.amazon.com/dp/B00ICT8JRC/ref=cm_sw_r_as_gl_api_gl_i_C2PR739Q2H8PSB51HKXP?linkCode=ml1&tag=mikookzip-20&linkI
 [PICK] 내 추천 딜 1개
@@ -393,7 +400,7 @@
 [인스타템] 37개 중 지금 할인 중 13개
 [지켜보는 상품] 사이트에서 추가한 상품 6개
 [지켜보는 상품] 7개 중 지금 할인 중 4개
-아마존 확인: 6개 (8초), 남은 것 2494개
+아마존 확인: 3개 (2초), 남은 것 2497개
 번역 실패 (gemini-flash-latest): HTTP Error 402: Payment Required
 번역 실패 (gemini-flash-lite-latest): HTTP Error 402: Payment Required
 번역 실패 (gemini-flash-latest): HTTP Error 402: Payment Required
@@ -420,18 +427,18 @@
 번역 실패 (gemini-flash-lite-latest): HTTP Error 402: Payment Required
 번역/분류: 0개
 사이트에 보이는 딜: 167
-빠진 이유: {"지금은 할인 아님": 27, "AI 판정 대기": 479, "카테고리 제외": 568, "딜 글에 정가/할인가 없음": 44, "별점 4.0 미만 또는 리뷰 50개 미만": 323, "할인 없음": 464, "정가 부풀리기 의심": 54, "중복": 26, "할인 작음": 58, "트렌디하지 않은 패션": 4, "코드 할인 금액 모름": 8, "인기 생활템 아님": 3, "정기배송 할인이라 제외": 1}
+빠진 이유: {"지금은 할인 아님": 27, "카테고리 제외": 569, "정가 부풀리기 의심": 55, "딜 글에 정가/할인가 없음": 44, "AI 판정 대기": 476, "별점 4.0 미만 또는 리뷰 50개 미만": 319, "할인 없음": 459, "중복": 26, "할인 작음": 58, "트렌디하지 않은 패션": 4, "코드 할인 금액 모름": 8, "인기 생활템 아님": 3, "정기배송 할인이라 제외": 1}
 
-링크추적 577015자, 아마존 18개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20611263-airkit-women-s-rfid-blocki
+링크추적 580663자, 아마존 18개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/20611263-airkit-women-s-rfid-blocki
 링크추적 915894자, 아마존 0개 []: https://www.dealnews.com/Case-It-The-Classic-Laptop-Backpack
-링크추적 944084자, 아마존 18개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/19751925-1-69-oz-gangnam-glow-cica-
-링크추적 582227자, 아마존 18개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/19670457-donginbi-red-ginseng-essen
-링크추적 678064자, 아마존 45개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/19666098-medicube-zero-pore-pad-2-0
-링크추적 603464자, 아마존 45개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/19664184-prime-0-70-ounce-laneige-h
-링크추적 633540자, 아마존 27개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/19620570-0-70-ounce-laneige-lip-sle
-링크추적 582224자, 아마존 15개 ['amazon.com/medicube-N...B0DY7GDR', 'amazon.com/medicube-N...B0DY7GDR']: https://slickdeals.net/f/19498005-medicube-pdrn-toner-salmon
-링크추적 587357자, 아마존 12개 ['amazon.com', 'amazon.com']: https://slickdeals.net/f/19497945-s-s-medicube-deep-vitamin-
-링크추적 583067자, 아마존 12개 ['amazon.com', 'amazon.com']: https://slickdeals.net/f/19491069-anua-heartleaf-70-soothing
+링크추적 947749자, 아마존 18개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/19751925-1-69-oz-gangnam-glow-cica-
+링크추적 585850자, 아마존 18개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/19670457-donginbi-red-ginseng-essen
+링크추적 681714자, 아마존 45개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/19666098-medicube-zero-pore-pad-2-0
+링크추적 607170자, 아마존 45개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/19664184-prime-0-70-ounce-laneige-h
+링크추적 637196자, 아마존 27개 ['amazon.com]', 'amazon.com]']: https://slickdeals.net/f/19620570-0-70-ounce-laneige-lip-sle
+링크추적 585824자, 아마존 15개 ['amazon.com/medicube-N...B0DY7GDR', 'amazon.com/medicube-N...B0DY7GDR']: https://slickdeals.net/f/19498005-medicube-pdrn-toner-salmon
+링크추적 591013자, 아마존 12개 ['amazon.com', 'amazon.com']: https://slickdeals.net/f/19497945-s-s-medicube-deep-vitamin-
+링크추적 586671자, 아마존 12개 ['amazon.com', 'amazon.com']: https://slickdeals.net/f/19491069-anua-heartleaf-70-soothing
 링크추적 403: https://dealsfinders.com/flowy-boho-midi-dress-amazon-deal/
 링크추적 403: https://dealsfinders.com/reoria-womens-halter-tank-top-sale/
 
