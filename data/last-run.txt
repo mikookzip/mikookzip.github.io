@@ -9,7 +9,7 @@
 [Reddit] 피드 실패: HTTP Error 404: Not Found
 [Reddit] 피드 실패: HTTP Error 429: Too Many Requests
 [Slickdeals] 글 25개
-[Slickdeals] 아마존 딜 8개 (https://slickdeals.net/newsearch.php?mode=popdeals&searchare)
+[Slickdeals] 아마존 딜 11개 (https://slickdeals.net/newsearch.php?mode=popdeals&searchare)
 [Slickdeals] 글 25개
 [Slickdeals] 아마존 딜 4개 (https://slickdeals.net/newsearch.php?q=promo%20code&searchar)
 [Slickdeals] 글 25개
@@ -41,11 +41,11 @@
 [Slickdeals] 글 25개
 [Slickdeals] 아마존 딜 25개 (https://slickdeals.net/newsearch.php?q=amazon%20code&searcha)
 [Slickdeals] 글 25개
-[Slickdeals] 아마존 딜 14개 (https://slickdeals.net/newsearch.php?q=clip%20coupon&searcha)
+[Slickdeals] 아마존 딜 13개 (https://slickdeals.net/newsearch.php?q=clip%20coupon&searcha)
 [Slickdeals] 글 25개
-[Slickdeals] 아마존 딜 17개 (https://slickdeals.net/newsearch.php?q=clip%20coupon&searcha)
+[Slickdeals] 아마존 딜 19개 (https://slickdeals.net/newsearch.php?q=clip%20coupon&searcha)
 [Slickdeals] 글 25개
-[Slickdeals] 아마존 딜 21개 (https://slickdeals.net/newsearch.php?q=clip%20coupon&searcha)
+[Slickdeals] 아마존 딜 20개 (https://slickdeals.net/newsearch.php?q=clip%20coupon&searcha)
 [Slickdeals] 글 25개
 [Slickdeals] 아마존 딜 17개 (https://slickdeals.net/newsearch.php?q=50%25%20off%20code&se)
 [Slickdeals] 글 25개
@@ -57,7 +57,7 @@
 [Slickdeals] 글 25개
 [Slickdeals] 아마존 딜 20개 (https://slickdeals.net/newsearch.php?q=amazon&searcharea=dea)
 [Slickdeals] 글 25개
-[Slickdeals] 아마존 딜 23개 (https://slickdeals.net/newsearch.php?q=amazon&searcharea=dea)
+[Slickdeals] 아마존 딜 24개 (https://slickdeals.net/newsearch.php?q=amazon&searcharea=dea)
 [Slickdeals] 글 25개
 [Slickdeals] 아마존 딜 21개 (https://slickdeals.net/newsearch.php?q=skincare%20amazon&sea)
 [Slickdeals] 글 25개
@@ -263,7 +263,7 @@
 [Slickdeals] 글 25개
 [Slickdeals] 아마존 딜 3개 (https://slickdeals.net/newsearch.php?q=amazon%20promo&search)
 [Slickdeals] 글 25개
-[Slickdeals] 아마존 딜 7개 (https://slickdeals.net/newsearch.php?q=amazon%20promo&search)
+[Slickdeals] 아마존 딜 6개 (https://slickdeals.net/newsearch.php?q=amazon%20promo&search)
 [Slickdeals] 글 25개
 [Slickdeals] 아마존 딜 0개 (https://slickdeals.net/newsearch.php?q=promo%20code&forumcho)
 [Slickdeals] 글 25개
@@ -294,7 +294,7 @@
 [Kollel Budget] 피드 실패: HTTP Error 403: Forbidden
 [9to5Toys] 글 50개
 짧은 링크 https://link.amazon/B0bBBkYnU → https://www.amazon.com/Kindle-Seaglass-Green-Aluminum-32GB/dp/B0FZD5SKRS?pf_rd_r=RKXTW9GVCJNASX39QENE&pf_rd_p=1abbdcb3-d
-[9to5Toys] 아마존 딜 21개 (https://9to5toys.com/feed/)
+[9to5Toys] 아마존 딜 20개 (https://9to5toys.com/feed/)
 [9to5Toys] 글 50개
 [9to5Toys] 아마존 딜 11개 (https://9to5toys.com/guides/amazon/feed/)
 [PassionForSavings] 글 35개
@@ -379,18 +379,11 @@
 차트 빈 페이지 gp/new-releases/grocery (3781자)
 차트 빈 페이지 gp/new-releases/grocery (3781자)
 차트 gp/new-releases/grocery: 0개
-차트 빈 페이지 gp/bestsellers/grocery/16322721 (3781자)
-차트 빈 페이지 gp/bestsellers/grocery/16322721 (3781자)
-차트 빈 페이지 gp/bestsellers/grocery/16322721 (3781자)
-차트 gp/bestsellers/grocery/16322721: 0개
-차트 빈 페이지 gp/bestsellers/grocery/16310231 (3781자)
-차트 빈 페이지 gp/bestsellers/grocery/16310231 (3781자)
-차트 빈 페이지 gp/bestsellers/grocery/16310231 (3781자)
-차트 gp/bestsellers/grocery/16310231: 0개
+차트 gp/bestsellers/grocery/16322721: 50개
+차트 gp/bestsellers/grocery/16310231: 50개
 차트 빈 페이지 gp/bestsellers/fashion (3781자)
 차트 빈 페이지 gp/bestsellers/fashion (3781자)
-차트 빈 페이지 gp/bestsellers/fashion (3781자)
-차트 gp/bestsellers/fashion: 0개
+차트 gp/bestsellers/fashion: 50개
 차트 빈 페이지 gp/movers-and-shakers/fashion (3781자)
 차트 빈 페이지 gp/movers-and-shakers/fashion (3781자)
 차트 빈 페이지 gp/movers-and-shakers/fashion (3781자)
@@ -406,7 +399,7 @@
 [인스타템] 37개 중 지금 할인 중 13개
 [지켜보는 상품] 사이트에서 추가한 상품 6개
 [지켜보는 상품] 7개 중 지금 할인 중 4개
-아마존 확인: 3개 (7초), 남은 것 2497개
+아마존 확인: 3개 (2초), 남은 것 2497개
 번역 실패 (gemini-flash-latest): HTTP Error 402: Payment Required
 번역 실패 (gemini-flash-lite-latest): HTTP Error 402: Payment Required
 번역 실패 (gemini-flash-latest): HTTP Error 402: Payment Required
@@ -433,9 +426,10 @@
 번역 실패 (gemini-flash-lite-latest): HTTP Error 402: Payment Required
 번역/분류: 0개
 사이트에 보이는 딜: 165
-빠진 이유: {"지금은 할인 아님": 27, "중복": 25, "딜 글에 정가/할인가 없음": 234, "카테고리 제외": 963, "AI 판정 대기": 416, "정가 부풀리기 의심": 178, "별점 4.0 미만 또는 리뷰 50개 미만": 209, "정기배송 할인이라 제외": 26, "인기 생활템 아님": 6, "할인 없음": 353, "할인 작음": 23, "트렌디하지 않은 패션": 5, "할인율 과장 의심 (70% 초과)": 1, "코드 할인 금액 모름": 1}
+빠진 이유: {"지금은 할인 아님": 27, "중복": 25, "별점 4.0 미만 또는 리뷰 50개 미만": 207, "딜 글에 정가/할인가 없음": 235, "카테고리 제외": 964, "AI 판정 대기": 416, "정가 부풀리기 의심": 177, "정기배송 할인이라 제외": 26, "인기 생활템 아님": 6, "할인 없음": 351, "할인 작음": 23, "트렌디하지 않은 패션": 5, "할인율 과장 의심 (70% 초과)": 1, "코드 할인 금액 모름": 1}
 
-링크추적 922283자, 아마존 0개 []: https://www.dealnews.com/Refurb-Lenovo-Idea-Pad-Slim-5-i-Cor
+링크추적 922286자, 아마존 0개 []: https://www.dealnews.com/Refurb-Lenovo-Idea-Pad-Slim-5-i-Cor
+링크추적 403: https://dealsfinders.com/boho-stall-fabric-shower-curtain-36-x-72/
 링크추적 403: https://dealsfinders.com/nyx-make-em-wonder-liquid-foundation/
 링크추적 403: https://dealsfinders.com/czwz-24pcs-mini-multicolor-pens/
 
@@ -448,3 +442,4 @@ DealNews: Campbell's 18-oz. Chunky Soup Cans for 3 for $5 + free shipp | https:/
 DealNews: Woot January Best Sellers: Up to 94% off + free shipping w/  | https://www.dealnews.com/Woot-January-Best-Sellers-Up-to-94-off-free-shipping-w-Prime/22556534.html?iref=rss
 DealNews: Lenny & Larry's Protein Cookie Deals at Amazon: Extra 30% of | https://www.dealnews.com/Lenny-Larrys-Protein-Cookie-Deals-at-Amazon-Extra-30-off-w-Sub-Save-free-shipping-w-Prime/22559
 DealNews: Athmile Men's Wide Toe Box Barefoot Sneakers for $16 + free  | https://www.dealnews.com/Athmile-Mens-Wide-Toe-Box-Barefoot-Sneakers-for-16-free-shipping-w-Prime/22559506.html?iref=rss
+DealNews: Vevor 2.2-Cu. Ft. Fingerprint Safe for $137 + free shipping  | https://www.dealnews.com/products/Vevor/Vevor-2-2-Cu-Ft-Fingerprint-Safe/578893.html?iref=rss
